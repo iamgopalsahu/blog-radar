@@ -22,7 +22,8 @@ MAX_PER_BLOG = 30
 TIMEOUT = 20
 UA = "Mozilla/5.0 (compatible; BlogRadar/1.0; +https://github.com)"
 COMMON = ["feed", "rss", "feed.xml", "rss.xml", "atom.xml", "index.xml", "feed/", "rss/"]
-LINE = re.compile(r"^\s*[*-]\s+(.+?)\s+(https?://\S+)\s*$")
+LINE = re.compile(r"^\s*[*-]\s+(.+?)\s+(https?://.*)$")
+URL = re.compile(r"https?://[^\s,]+")
 
 sess = requests.Session()
 sess.headers["User-Agent"] = UA
@@ -37,9 +38,13 @@ def load_sources():
     out, seen = [], set()
     for line in text.splitlines():
         m = LINE.match(line)
-        if m and m.group(2) not in seen:
-            seen.add(m.group(2))
-            out.append({"name": m.group(1).strip(), "url": m.group(2).rstrip(")")})
+        if not m:
+            continue
+        for u in URL.findall(m.group(2)):  # handles "A, B" and trailing notes
+            u = u.rstrip(").")
+            if u not in seen:
+                seen.add(u)
+                out.append({"name": m.group(1).strip(), "url": u})
     return out
 
 
