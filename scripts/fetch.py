@@ -358,11 +358,29 @@ def scrape(url, name, known):
 
 FEEDLY = "https://cloud.feedly.com/v3"
 _feedly_slots = threading.Semaphore(3)  # be gentle: at most 3 concurrent requests
+_feedly_state = {"limited": 0, "tripped_until": 0.0}  # circuit breaker: stop hammering a rate-limiting service
+SECOND_PASS_BUDGET = 240  # seconds
+
+
+def _feedly_get(url):
+    """GET against the feed service. After repeated 429s, back off for a while instead of retrying."""
+    if time.monotonic() < _feedly_state["tripped_until"]:
+        raise ValueError("feed service is rate-limiting; skipped")
+    r = sess.get(url, timeout=TIMEOUT)
+    note(str(r.status_code))
+    if r.status_code == 429:
+        _feedly_state["limited"] += 1
+        if _feedly_state["limited"] >= 3:
+            _feedly_state["tripped_until"] = time.monotonic() + 60
+            _feedly_state["limited"] = 0
+    else:
+        _feedly_state["limited"] = 0
+    return r
 
 
 def _feedly_stream(feed_id):
     with _feedly_slots:
-        r = get(f"{FEEDLY}/streams/contents?count={MAX_PER_BLOG}&streamId={requests.utils.quote(feed_id, safe='')}")
+        r = _feedly_get(f"{FEEDLY}/streams/contents?count={MAX_PER_BLOG}&streamId={requests.utils.quote(feed_id, safe='')}")
     r.raise_for_status()
     return r.json().get("items", [])
 
@@ -378,7 +396,7 @@ def feedly_posts(url, name, overrides, directory):
     else:
         try:
             with _feedly_slots:
-                r = get(f"{FEEDLY}/search/feeds?count=8&query={requests.utils.quote(url, safe='')}")
+                r = _feedly_get(f"{FEEDLY}/search/feeds?count=8&query={requests.utils.quote(url, safe='')}")
             r.raise_for_status()
             want = site_key(host)
             res = [x for x in r.json().get("results", []) if want in (x.get("website") or x.get("feedId", "")).lower()]
@@ -508,7 +526,14 @@ def main():
     failed = [st for st in statuses if not st["ok"]]
     if failed:
         print(f"::group::Second pass for {len(failed)} failed blogs (slow, one at a time)", flush=True)
+        t_pass = time.monotonic()
         for st in failed:
+            if time.monotonic() - t_pass > SECOND_PASS_BUDGET:
+                print("  time budget used up; remaining blogs stay failed this run", flush=True)
+                break
+            wait = _feedly_state["tripped_until"] - time.monotonic()
+            if wait > 0:
+                time.sleep(min(wait, 30))
             time.sleep(1.5)
             _tl.diag = []
             try:
