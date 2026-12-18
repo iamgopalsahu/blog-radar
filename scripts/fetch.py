@@ -74,9 +74,6 @@ def candidates(url):
     base = url if url.endswith("/") else url + "/"
     for c in COMMON:
         yield urljoin(base, c)
-    root = f"{p.scheme}://{p.netloc}/"
-    for c in COMMON[:4]:
-        yield root + c
 
 
 def discover(url):
@@ -150,15 +147,25 @@ def main():
     feeds = load("feeds.json", {})
     old = {p["id"]: p for p in load("posts.json", {"posts": []})["posts"]}
     sources = load_sources()
-    print(f"{len(sources)} blogs", file=sys.stderr)
 
     statuses, fetched = [], []
+    t0 = time.time()
+    print(f"Fetching {len(sources)} blogs ({len(feeds)} feeds cached)", flush=True)
+    print("::group::Fetching blogs", flush=True)
     with cf.ThreadPoolExecutor(16) as ex:
-        for st, posts, fu in ex.map(lambda s: work(s, feeds), sources):
+        futs = [ex.submit(work, s, feeds) for s in sources]
+        for n, fut in enumerate(cf.as_completed(futs), 1):
+            st, posts, fu = fut.result()
             statuses.append(st)
             fetched += posts
             if fu:
                 feeds[st["url"]] = fu
+            res = f"{len(posts)} posts" if st["ok"] else f"FAILED: {st.get('error')}"
+            print(f"[{n}/{len(sources)}] {st['name']} - {res}", flush=True)
+    print("::endgroup::", flush=True)
+    for st in sorted(statuses, key=lambda x: x["name"]):
+        if not st["ok"]:
+            print(f"::warning title=No feed for {st['name']}::{st.get('error')} ({st['url']})", flush=True)
     ts = now()
     merged = dict(old)
     for p in fetched:
@@ -174,7 +181,18 @@ def main():
     json.dump({"generated": ts.isoformat(), "sources": statuses}, open(os.path.join(DATA, "status.json"), "w"), indent=0)
     json.dump(feeds, open(os.path.join(DATA, "feeds.json"), "w"), indent=0, sort_keys=True)
     ok = sum(s["ok"] for s in statuses)
-    print(f"{ok}/{len(statuses)} blogs ok, {len(posts)} posts kept", file=sys.stderr)
+    new = sum(1 for p in posts if p["first_seen"] == ts.isoformat())
+    secs = time.time() - t0
+    print(f"Done in {secs:.0f}s: {ok}/{len(statuses)} blogs ok, {new} new posts, {len(posts)} posts kept", flush=True)
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a") as f:
+            f.write(f"## Blog refresh\n\n| | |\n|--|--|\n| Blogs with a working feed | {ok} / {len(statuses)} |\n"
+                    f"| New posts this run | {new} |\n| Posts kept | {len(posts)} |\n| Duration | {secs:.0f}s |\n")
+            bad = [s for s in statuses if not s["ok"]]
+            if bad:
+                f.write("\n### Blogs without a working feed\n\n| Blog | Reason |\n|--|--|\n")
+                f.writelines(f"| [{s['name']}]({s['url']}) | {s.get('error')} |\n" for s in sorted(bad, key=lambda x: x["name"]))
 
 
 if __name__ == "__main__":
