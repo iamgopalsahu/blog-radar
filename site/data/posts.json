@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-18T11:28:16.958407+00:00",
+"generated": "2026-12-18T11:57:25.485737+00:00",
 "posts": [
 {
 "id": "https://status.coinbase.com/incidents/djgtrkkpk9mt",
@@ -7,7 +7,175 @@
 "title": "Scheduled Maintenance: Coinbase.com",
 "summary": "THIS IS A SCHEDULED EVENT Dec 19 , 07:00 - 11:00 PST Nov 25 , 08:49 PST Scheduled - Coinbase will undergo scheduled maintenance at approximately 7:00 AM PT / 10:00 AM ET on Saturday, December 19th. We expect this to take up to four hours; however, the estimated duration is…",
 "published": null,
-"first_seen": "2026-12-18T11:28:16.958407+00:00"
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50950109",
+"source": "Algolia",
+"title": "8 Years with Gleam",
+"summary": "",
+"published": "2026-12-18T11:44:14+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50950106",
+"source": "Algolia",
+"title": "Predictions",
+"summary": "",
+"published": "2026-12-18T11:44:01+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50950095",
+"source": "Algolia",
+"title": "My new job is figuring out my new job",
+"summary": "",
+"published": "2026-12-18T11:42:29+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50950087",
+"source": "Algolia",
+"title": "The Dawn of Liquid Software",
+"summary": "",
+"published": "2026-12-18T11:41:56+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50950084",
+"source": "Algolia",
+"title": "Eterna Rank #1",
+"summary": "",
+"published": "2026-12-18T11:41:50+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50950065",
+"source": "Algolia",
+"title": "Ethereum researchers found 'more devastating' attack on EC cryptography",
+"summary": "",
+"published": "2026-12-18T11:38:58+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50950056",
+"source": "Algolia",
+"title": "Today is my last day at Anthropic",
+"summary": "",
+"published": "2026-12-18T11:38:29+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50950055",
+"source": "Algolia",
+"title": "Why AI agents stall on real websites: five rounds of field testing",
+"summary": "",
+"published": "2026-12-18T11:38:15+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50950051",
+"source": "Algolia",
+"title": "Stasi files: the biggest jigsaw puzzle",
+"summary": "",
+"published": "2026-12-18T11:37:52+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50950043",
+"source": "Algolia",
+"title": "The Future of Editors",
+"summary": "",
+"published": "2026-12-18T11:36:01+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50950037",
+"source": "Algolia",
+"title": "Cross-Site WebSocket Hijacking in the RongYuan Unified Keyboard Driver",
+"summary": "",
+"published": "2026-12-18T11:35:39+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50950030",
+"source": "Algolia",
+"title": "Show HN: Isolyn, an execution engine that refuses work it can't isolate",
+"summary": "",
+"published": "2026-12-18T11:35:03+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50950007",
+"source": "Algolia",
+"title": "Quantum superposition of Santa Claus [video]",
+"summary": "",
+"published": "2026-12-18T11:31:35+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50950000",
+"source": "Algolia",
+"title": "IP address retention by ISPs approved in Germany",
+"summary": "",
+"published": "2026-12-18T11:30:32+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50949990",
+"source": "Algolia",
+"title": "Akse 0.3 – Open-source 3D modeller for kids",
+"summary": "",
+"published": "2026-12-18T11:28:52+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50949988",
+"source": "Algolia",
+"title": "Show HN: Zipsite, free 100mb static site hosting in the EU for personal projects",
+"summary": "Hello HN!In ~ 2001 there was a small Software shop in Vienna (Software Dschungel) that offered 100mb free web space for anyone who asked for one and it lead me down a path to learn HTML and do many websites for my hobbies and friends.Out of everything happening now with LLMs I…",
+"published": "2026-12-18T11:27:50+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50949984",
+"source": "Algolia",
+"title": "New Gemini Agent",
+"summary": "",
+"published": "2026-12-18T11:27:22+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50949972",
+"source": "Algolia",
+"title": "Open source SDR 4G software suite",
+"summary": "",
+"published": "2026-12-18T11:26:35+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50949970",
+"source": "Algolia",
+"title": "Show HN: Call Lock, an app that scores crypto calls against hourly prices",
+"summary": "I built this for a Solana hackathon. It reads public calls from X and Telegram, takes the first full hourly close after each post as the entry, and never fills gaps in the price data. On 93 calls from three big accounts, 2 hit 2x. Write-up with the details:…",
+"published": "2026-12-18T11:26:27+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50949962",
+"source": "Algolia",
+"title": "The bots are quite persistent",
+"summary": "",
+"published": "2026-12-18T11:26:04+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50949956",
+"source": "Algolia",
+"title": "Show HN: Steerable – Remote desktop for your Mac",
+"summary": "",
+"published": "2026-12-18T11:24:58+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
 },
 {
 "id": "https://news.ycombinator.com/item?id=50949923",
@@ -3986,6 +4154,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://www.mongodb.com/company/research/distributed-systems-research-group/lets-not-waste-time-on-excessive-benchmarking",
+"source": "MongoDB",
+"title": "Let's Not Waste Time on Excessive Benchmarking",
+"summary": "There's an arms race in database research. Every year, papers have more and more benchmarks. Researchers are spending more effort, writing more words, and making more charts about benchmarking. This has gone far past the point of diminishing returns: much of this work is wasted…",
+"published": "2026-12-15T16:06:14+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
 "id": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
 "source": "Troy Hunt",
 "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
@@ -4056,6 +4232,14 @@
 "summary": "",
 "published": "2026-12-15T15:47:52+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://www.mongodb.com/company/research/beyond-text-editing-source-code-algebra-for-coding-agents",
+"source": "MongoDB",
+"title": "Beyond Text Editing: Source Code Algebra for Coding Agents",
+"summary": "At MongoDB, we've always understood the importance of supporting developers as they evolve their code and data. Now our researchers are rethinking one of the most basic assumptions in software development: that source code should be edited as text. Source code algebra is a new…",
+"published": "2026-12-15T15:47:46+00:00",
+"first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
 "id": "https://huggingface.co/blog/ibm-research/rad-tfm",
@@ -4690,12 +4874,28 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://www.mongodb.com/company/research/how-to-test-mongodb-drivers-conform-to-a-dozen-specs",
+"source": "MongoDB",
+"title": "How to test that a dozen MongoDB drivers, in a dozen languages, conform to a dozen specs",
+"summary": "At MongoDB, we develop a dozen client libraries (\"drivers\") in a dozen programming languages. A few drivers are wrappers around shared cores written in C or Java, but mostly they're rewrites in their target languages: the JavaScript Driver is pure JavaScript, the Rust Driver is…",
+"published": "2026-12-14T20:56:14+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
 "id": "https://status.coinbase.com/incidents/xs8hs31w8674",
 "source": "Coinbase",
 "title": "Coinbase Support and Help Center",
 "summary": "Dec 14 , 12:52 PST Resolved - This incident has been resolved. Dec 14 , 12:52 PST Monitoring - A fix has been implemented and we are monitoring the results. Dec 14 , 12:52 PST Identified - The issue has been identified and a fix is being implemented. Dec 14 , 12:14 PST…",
 "published": "2026-12-14T20:52:49+00:00",
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
+},
+{
+"id": "https://www.mongodb.com/company/research/introducing-aptmql-bench-text-to-mql-benchmark",
+"source": "MongoDB",
+"title": "Introducing AptMQL-Bench: A Text-to-MQL Benchmark",
+"summary": "Large language models increasingly sit between people and their data, whether answering questions in a chat interface or acting as agents that query databases directly. Either way, the model must reliably translate a request into the query language the database speaks. For SQL,…",
+"published": "2026-12-14T20:50:59+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
 },
 {
 "id": "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027",
@@ -4792,14 +4992,6 @@
 "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
 "published": "2026-12-14T18:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://www.mongodb.com/company/research/beyond-text-editing-source-code-algebra-for-coding-agents",
-"source": "MongoDB",
-"title": "Beyond Text Editing: Source Code Algebra for Coding Agents",
-"summary": "At MongoDB, we've always understood the importance of supporting developers as they evolve their code and data. Now our researchers are rethinking one of the most basic assumptions in software development: that source code should be edited as text. Source code algebra is a new…",
-"published": "2026-12-14T17:37:49+00:00",
-"first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
 "id": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
@@ -9266,6 +9458,14 @@
 "first_seen": "2026-12-18T11:15:56.083191+00:00"
 },
 {
+"id": "https://www.mongodb.com/company/blog/technical/connecting-atlas-managed-mcp-aws-quick-step-by-step-guide",
+"source": "MongoDB",
+"title": "Connecting MongoDB Atlas Managed MCP to AWS Quick: A Step-by-Step Guide",
+"summary": "Operational questions often start in the same place: an order changed status, an event arrived, or a customer record was updated in MongoDB Atlas. Bringing MongoDB Atlas Managed MCP Server into AWS Quick gives teams a conversational way to investigate that live data through an…",
+"published": "2026-12-02T21:44:53+00:00",
+"first_seen": "2026-12-18T11:21:58.422498+00:00"
+},
+{
 "id": "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
 "source": "Databricks",
 "title": "Incremental rewind with Spark Declarative Pipelines",
@@ -9472,14 +9672,6 @@
 "summary": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared…",
 "published": "2026-12-02T15:00:42+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://www.mongodb.com/company/blog/technical/connecting-atlas-managed-mcp-aws-quick-step-by-step-guide",
-"source": "MongoDB",
-"title": "Connecting MongoDB Atlas Managed MCP to AWS Quick: A Step-by-Step Guide",
-"summary": "Operational questions often start in the same place: an order changed status, an event arrived, or a customer record was updated in MongoDB Atlas. Bringing MongoDB Atlas Managed MCP Server into AWS Quick gives teams a conversational way to investigate that live data through an…",
-"published": "2026-12-02T15:00:04+00:00",
-"first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
 "id": "https://www.mongodb.com/company/blog/innovation/how-unblocked-runs-search-reranking-agent-queries-on-mongodb",
@@ -12270,7 +12462,7 @@
 "source": "MongoDB",
 "title": "How to Align Modern Payment Platforms with PCI DSS Using MongoDB Enterprise Advanced",
 "summary": "Payment platforms operate in a demanding environment. They must protect payment account data and support the teams that authorize transactions, investigate suspicious activity, and resolve exceptions. The more people and systems that can see sensitive data, the harder it is to…",
-"published": "2026-11-19T15:00:01+00:00",
+"published": "2026-11-19T15:00:02+00:00",
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
@@ -12578,6 +12770,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://www.mongodb.com/company/blog/product-release-announcements/bring-live-atlas-data-into-microsoft-365-copilot",
+"source": "MongoDB",
+"title": "Bring Live MongoDB Atlas Data Into Microsoft 365 Copilot",
+"summary": "The federated Copilot connector for MongoDB Atlas gives organizations a governed way to bring live operational data into the flow of work across Copilot experiences. To operate efficiently, businesses require timely information about the systems that underpin their…",
+"published": "2026-11-18T18:05:02+00:00",
+"first_seen": "2026-12-18T11:57:25.485737+00:00"
+},
+{
 "id": "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault",
 "source": "HashiCorp",
 "title": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
@@ -12592,6 +12792,14 @@
 "summary": "The people closest to a business problem often know what needs to change, but haven’t always had the tools to change it themselves. AI is giving more of them the ability to turn that knowledge into working software, shortening the distance between identifying a problem and…",
 "published": "2026-11-18T17:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://www.mongodb.com/company/blog/product-release-announcements/build-once-grow-freely-search-vector-search-on-atlas-infinite",
+"source": "MongoDB",
+"title": "Build Once, Grow Freely: Search and Vector Search on Atlas Infinite",
+"summary": "Enterprise workloads are getting bigger, more variable, and harder to predict, especially as agentic applications introduce spiky, unpredictable demand. Most data platforms weren't built for this reality—to cope with demand, they bolt AI services onto aging architecture, leaving…",
+"published": "2026-11-18T16:40:36+00:00",
+"first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
 "id": "https://www.zillow.com/research/october-2026-new-construction/",
@@ -13070,14 +13278,6 @@
 "source": "MongoDB",
 "title": "Agentic Treasury: How AI Agents Turn Cash Blind Spots Into Real-Time, Governed Action",
 "summary": "At 8 a.m., a $4 million payroll is due, but an expected customer payment hasn’t arrived. Leafy International’s treasury agent spots the gap in live payment data. It checks current balances and recommends a cash sweep from an overnight deposit. It’s enough to fund payroll while…",
-"published": "2026-11-17T15:00:03+00:00",
-"first_seen": "2026-12-18T11:21:58.422498+00:00"
-},
-{
-"id": "https://www.mongodb.com/company/blog/product-release-announcements/build-once-grow-freely-search-vector-search-on-atlas-infinite",
-"source": "MongoDB",
-"title": "Build Once, Grow Freely: Search and Vector Search on Atlas Infinite",
-"summary": "Enterprise workloads are getting bigger, more variable, and harder to predict, especially as agentic applications introduce spiky, unpredictable demand. Most data platforms weren't built for this reality—to cope with demand, they bolt AI services onto aging architecture, leaving…",
 "published": "2026-11-17T15:00:03+00:00",
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
 },

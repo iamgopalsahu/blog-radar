@@ -208,6 +208,7 @@
 "https://www.joshwcomeau.com/": "https://www.joshwcomeau.com/rss.xml",
 "https://www.kalzumeus.com/": "https://www.kalzumeus.com/feed/articles/",
 "https://www.microsoft.com/en-us/research/blog/": "https://www.microsoft.com/en-us/research/feed/",
+"https://www.mongodb.com/blog": "https://www.mongodb.com/blog/rss",
 "https://www.netlify.com/blog/": "https://www.netlify.com/feed.xml",
 "https://www.perplexity.ai/hub": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_perplexity_hub.xml",
 "https://www.pinecone.io/blog/": "https://www.pinecone.io/blog/feed",
