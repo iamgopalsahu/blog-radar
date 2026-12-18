@@ -1,0 +1,22 @@
+{
+  "_comment": "Masterlist blog URL -> known feed URL. Tried before auto-discovery; wrong entries are harmless (discovery still runs).",
+  "https://www.anthropic.com/research": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
+  "https://www.anthropic.com/engineering": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml",
+  "https://cohere.com/blog": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml",
+  "https://cursor.com/blog": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cursor.xml",
+  "https://ai.meta.com/blog/": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_meta_ai.xml",
+  "https://www.perplexity.ai/hub": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_perplexity_hub.xml",
+  "https://openai.com/research/": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_openai_research.xml",
+  "https://x.ai/news": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_xainews.xml",
+  "https://thinkingmachines.ai/blog/": "https://thinkingmachines.ai/blog/index.xml",
+  "https://martinfowler.com/": "https://martinfowler.com/feed.atom",
+  "https://rachelbythebay.com/w/": "https://rachelbythebay.com/w/atom.xml",
+  "https://xeiaso.net/blog/": "https://xeiaso.net/blog.rss",
+  "https://copyconstruct.medium.com/": "https://copyconstruct.medium.com/feed",
+  "https://blog.cloudera.com/": "https://blog.cloudera.com/feed/",
+  "https://engineering.linkedin.com/": "https://engineering.linkedin.com/blog.rss.html",
+  "https://www.uber.com/en-IN/blog/bangalore/engineering/": "https://www.uber.com/blog/engineering/rss/",
+  "https://www.reddit.com/r/RedditEng/": "https://www.reddit.com/r/RedditEng/.rss",
+  "https://instagram-engineering.com/": "https://engineering.fb.com/feed/",
+  "https://www.theguardian.com/info/series/engineering-blog": "https://www.theguardian.com/info/series/engineering-blog/rss"
+}

@@ -18,6 +18,8 @@ input[type=search]{flex:1;min-width:160px}
 button{cursor:pointer}button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
 main{padding:12px 16px 60px}
 .day{margin:20px 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.day b{color:var(--ink)}.day i{font-style:normal;opacity:.7}
+.when{color:var(--ink)}
 .post{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0}
 .post.read{opacity:.55}
 .meta{font-size:12px;color:var(--mute);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
@@ -37,6 +39,7 @@ details{margin-top:30px;color:var(--mute);font-size:13px}
 <input type="search" id="q" placeholder="Search titles & summaries…">
 <select id="src"><option value="">All blogs</option></select>
 <select id="range"><option value="1">Last day</option><option value="7" selected>Last 7 days</option><option value="30">Last 30 days</option><option value="0">Everything</option></select>
+<input type="date" id="day" title="Show only posts published on this day">
 <button id="fNew" title="Posts first seen since your last visit">New</button>
 <button id="fUnread">Unread</button>
 <button id="fSaved">Saved</button>
@@ -53,20 +56,26 @@ const lastVisit=+localStorage.getItem('br.visit')||0;
 const save=()=>{localStorage.setItem('br.read',JSON.stringify(read));localStorage.setItem('br.saved',JSON.stringify(saved))};
 const ago=d=>{const s=(Date.now()-d)/864e5;return s<1?'today':s<2?'yesterday':Math.floor(s)+'d ago'};
 const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmtDay=t=>new Date(t).toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+const dayKey=t=>new Date(t).toISOString().slice(0,10);
 function render(){
-  const q=$('#q').value.toLowerCase(), src=$('#src').value, days=+$('#range').value;
-  const cut=days?Date.now()-days*864e5:0;
-  const vis=posts.filter(p=>p.t>=cut&&(!src||p.source===src)&&(!q||(p.title+p.summary+p.source).toLowerCase().includes(q))
+  const q=$('#q').value.toLowerCase(), src=$('#src').value, days=+$('#range').value, one=$('#day').value;
+  const cut=days&&!one?Date.now()-days*864e5:0;
+  const vis=posts.filter(p=>p.t>=cut&&(!one||(p.dated&&dayKey(p.t)===one))&&(!src||p.source===src)&&(!q||(p.title+p.summary+p.source).toLowerCase().includes(q))
     &&(!f.new||p.seen>lastVisit)&&(!f.unread||!read[p.id])&&(!f.saved||saved[p.id]));
-  let html='',day='';
-  for(const p of vis){
-    const d=new Date(p.t).toDateString();
-    if(d!==day){day=d;html+=`<div class="day">${d}</div>`}
-    html+=`<div class="post ${read[p.id]?'read':''}" data-id="${esc(p.id)}">
-      <div class="meta">${p.seen>lastVisit&&lastVisit?'<span class="badge">NEW</span>':''}<b>${esc(p.source)}</b><span>${ago(p.t)}</span></div>
+  const groups=new Map();
+  for(const p of vis){const k=p.dated?dayKey(p.t):'undated';(groups.get(k)||groups.set(k,[]).get(k)).push(p)}
+  let html='';
+  for(const [k,items] of groups){
+    html+=`<div class="day"><b>${k==='undated'?'No publish date found':fmtDay(items[0].t)}</b> <i>· ${items.length} post${items.length>1?'s':''}</i></div>`;
+    for(const p of items){
+      const when=p.dated?`<span class="when">${dayKey(p.t)}</span> · ${ago(p.t)}`:`first seen ${dayKey(p.seen)}`;
+      html+=`<div class="post ${read[p.id]?'read':''}" data-id="${esc(p.id)}">
+      <div class="meta">${p.seen>lastVisit&&lastVisit?'<span class="badge">NEW</span>':''}<b>${esc(p.source)}</b><span>${when}</span></div>
       <a class="t" href="${esc(p.id)}" target="_blank" rel="noopener">${esc(p.title)}</a>
       <div class="sum">${esc(p.summary)}</div>
       <div class="acts"><button data-a="read">${read[p.id]?'Mark unread':'Mark read'}</button><button data-a="save">${saved[p.id]?'★ Saved':'☆ Save'}</button></div></div>`;
+    }
   }
   $('#list').innerHTML=html||'<div class="empty">Nothing here. Try a wider date range.</div>';
   $('#list')._vis=vis;
@@ -81,10 +90,10 @@ $('#list').addEventListener('click',e=>{
 $('#markAll').onclick=()=>{$('#list')._vis.forEach(p=>read[p.id]=1);save();render()};
 for(const [id,k] of [['fNew','new'],['fUnread','unread'],['fSaved','saved']])
   $('#'+id).onclick=e=>{f[k]=!f[k];e.target.classList.toggle('on',f[k]);render()};
-['q','src','range'].forEach(i=>$('#'+i).addEventListener('input',render));
+['q','src','range','day'].forEach(i=>$('#'+i).addEventListener('input',render));
 Promise.all([fetch('data/posts.json').then(r=>r.json()),fetch('data/status.json').then(r=>r.json())]).then(([d,s])=>{
-  posts=d.posts.map(p=>({...p,t:Date.parse(p.published||p.first_seen),seen:Date.parse(p.first_seen)}));
-  posts.sort((a,b)=>b.t-a.t);
+  posts=d.posts.map(p=>({...p,dated:!!p.published,t:Date.parse(p.published||p.first_seen),seen:Date.parse(p.first_seen)}));
+  posts.sort((a,b)=>(b.dated-a.dated)||(b.t-a.t));
   [...new Set(posts.map(p=>p.source))].sort().forEach(n=>$('#src').add(new Option(n,n)));
   const ok=s.sources.filter(x=>x.ok).length;
   $('#stamp').textContent=`updated ${new Date(d.generated).toLocaleString()} · ${ok}/${s.sources.length} blogs`;

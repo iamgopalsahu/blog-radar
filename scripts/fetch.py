@@ -5,11 +5,12 @@ Source list format (one per line):  * Company Name https://blog.example.com/
 Outputs site/data/posts.json and site/data/status.json.
 """
 import concurrent.futures as cf
-import json, os, re, sys, time, datetime as dt
+import collections, json, os, re, sys, threading, time, datetime as dt
 from urllib.parse import urljoin, urlparse
 
 import feedparser, requests
 from bs4 import BeautifulSoup
+from dateutil import parser as dateparser
 
 SOURCE_URL = os.environ.get(
     "SOURCES_URL",
@@ -21,13 +22,54 @@ KEEP_DAYS = int(os.environ.get("KEEP_DAYS", "120"))
 MAX_PER_BLOG = 30
 TIMEOUT = (5, 12)   # connect, read seconds
 BLOG_BUDGET = 40    # max seconds spent hunting for one blog's feed
-UA = "Mozilla/5.0 (compatible; BlogRadar/1.0; +https://github.com)"
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 BlogRadar/1.1"
+# Public directories of known-good feed URLs, hosted on GitHub (not subject to the blocking/rate limits
+# that blog sites apply to GitHub runners).
+FEED_DIRECTORIES = [
+    "https://raw.githubusercontent.com/kilimchoi/engineering-blogs/master/engineering_blogs.opml",
+]
+SHARED_HOSTS = {"medium.com", "github.com", "reddit.com", "substack.com", "tumblr.com", "blogspot.com", "wordpress.com"}
+SCRAPE_BUDGET = 60   # max seconds scraping one blog's listing + post pages
+MAX_SCRAPED = 20     # posts taken from a scraped listing
+MAX_BACKFILL = 25    # undated feed posts looked up per blog per run
 COMMON = ["feed", "rss", "feed.xml", "rss.xml", "atom.xml", "index.xml", "feed/", "rss/"]
 LINE = re.compile(r"^\s*[*-]\s+(.+?)\s+(https?://.*)$")
 URL = re.compile(r"https?://[^\s,]+")
 
 sess = requests.Session()
-sess.headers["User-Agent"] = UA
+sess.headers.update({
+    "User-Agent": UA,
+    "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.8, text/html;q=0.7, */*;q=0.5",
+    "Accept-Language": "en-US,en;q=0.9",
+})
+_tl = threading.local()  # per-blog log of HTTP outcomes, summarised into the failure reason
+
+
+def note(msg):
+    d = getattr(_tl, "diag", None)
+    if d is not None:
+        d.append(msg)
+
+
+def get(url):
+    """GET with one polite retry on 429/503. Records the outcome for diagnostics."""
+    for attempt in (1, 2):
+        try:
+            r = sess.get(url, timeout=TIMEOUT, allow_redirects=True)
+        except requests.RequestException as ex:
+            note(type(ex).__name__)
+            raise
+        if r.status_code in (429, 503) and attempt == 1:
+            ra = r.headers.get("Retry-After", "")
+            time.sleep(min(int(ra), 8) if ra.isdigit() else 3)
+            continue
+        note(str(r.status_code))
+        return r
+
+
+def diag_summary():
+    c = collections.Counter(getattr(_tl, "diag", []))
+    return ", ".join(f"{k}x{v}" for k, v in c.most_common(4)) or "no response"
 
 
 def now():
@@ -50,9 +92,11 @@ def load_sources():
 
 
 def parse(url):
-    r = sess.get(url, timeout=TIMEOUT, allow_redirects=True)
+    r = get(url)
     r.raise_for_status()
     f = feedparser.parse(r.content)
+    if not f.entries:
+        note("not-a-feed")
     return f if f.entries else None
 
 
@@ -65,7 +109,7 @@ def candidates(url):
         yield f"https://{host}/feed"
     yield url  # the URL may itself be a feed
     try:  # <link rel="alternate"> autodiscovery
-        r = sess.get(url, timeout=TIMEOUT)
+        r = get(url)
         soup = BeautifulSoup(r.text, "html.parser")
         for l in soup.find_all("link", rel=lambda v: v and "alternate" in v):
             if l.get("href") and any(t in (l.get("type") or "") for t in ("rss", "atom", "xml")):
@@ -78,6 +122,7 @@ def candidates(url):
 
 
 def discover(url):
+    """Find a working feed for a blog page. Returns (parsed feed, feed url) or (None, None)."""
     tried, start = set(), time.monotonic()
     for c in candidates(url):
         if c in tried:
@@ -86,19 +131,81 @@ def discover(url):
             break
         tried.add(c)
         try:
-            if parse(c):
-                return c
+            f = parse(c)
+            if f:
+                return f, c
         except (requests.ConnectionError, requests.Timeout):
             break  # host is down or blocking us; more guesses won't help
         except Exception:
             continue
-    return None
+    return None, None
+
+
+def load_directory():
+    """[(host, path segments, feed url)] from the public OPML directories."""
+    import xml.etree.ElementTree as ET
+    out = []
+    for u in FEED_DIRECTORIES:
+        try:
+            r = requests.get(u, timeout=30)
+            r.raise_for_status()
+            for o in ET.fromstring(r.content).iter("outline"):
+                x, h = o.get("xmlUrl"), o.get("htmlUrl") or o.get("xmlUrl")
+                if x and h:
+                    p = urlparse(h)
+                    out.append((p.netloc.lower().removeprefix("www."), [s for s in p.path.split("/") if s], x))
+        except Exception as ex:
+            print(f"::warning::could not load feed directory {u}: {ex}", flush=True)
+    return out
+
+
+def directory_feed(url, directory):
+    p = urlparse(url)
+    host = p.netloc.lower().removeprefix("www.")
+    segs = [s for s in p.path.split("/") if s]
+    best, best_score = None, -1
+    for h, hs, x in directory:
+        if h != host:
+            continue
+        score = 0
+        for a, b in zip(segs, hs):
+            if a.lower() != b.lower():
+                break
+            score += 1
+        if host in SHARED_HOSTS and (score < 1 or (hs and score < len(hs))):
+            continue  # shared hosts: the first path segment (the publication) must match exactly
+        if score >= 1 or not hs or not segs:
+            if score > best_score:
+                best, best_score = x, score
+    return best
+
+
+def find_feed(url, feeds, overrides, directory):
+    for fu, how in ((feeds.get(url), "cached"), (overrides.get(url), "override"), (directory_feed(url, directory), "directory")):
+        if fu:
+            try:
+                f = parse(fu)
+                if f:
+                    return f, fu, how
+            except Exception:
+                pass
+    f, fu = discover(url)
+    return (f, fu, "discovered") if f else (None, None, None)
+
+
+def valid_date(d):
+    if d is None:
+        return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=dt.timezone.utc)
+    d = d.astimezone(dt.timezone.utc)
+    return d if dt.datetime(1995, 1, 1, tzinfo=dt.timezone.utc) <= d <= now() + dt.timedelta(days=1) else None
 
 
 def entry_date(e):
     for k in ("published_parsed", "updated_parsed"):
         if e.get(k):
-            return dt.datetime(*e[k][:6], tzinfo=dt.timezone.utc)
+            return valid_date(dt.datetime(*e[k][:6], tzinfo=dt.timezone.utc))
     return None
 
 
@@ -107,38 +214,182 @@ def clean(html, n=280):
     return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
 
 
-def work(src, feeds):
+# ---------------------------------------------------------------- post pages
+
+def _find_key(data, key):
+    if isinstance(data, dict):
+        if isinstance(data.get(key), str):
+            return data[key]
+        data = list(data.values())
+    if isinstance(data, list):
+        for v in data:
+            r = _find_key(v, key)
+            if r:
+                return r
+    return None
+
+
+DATE_META = ("article:published_time", "og:article:published_time", "datePublished", "date", "pubdate",
+             "publish-date", "publishdate", "DC.date.issued", "dcterms.created", "sailthru.date", "parsely-pub-date")
+
+
+def page_info(html):
+    """Title, description and publication date of a post page, from its own metadata."""
+    soup = BeautifulSoup(html, "html.parser")
+
+    def meta(*names):
+        for n in names:
+            for attr in ("property", "name", "itemprop"):
+                t = soup.find("meta", attrs={attr: n})
+                if t and t.get("content", "").strip():
+                    return t["content"].strip()
+
+    title = meta("og:title", "twitter:title") or (soup.title.get_text(strip=True) if soup.title else None)
+    desc = meta("og:description", "description", "twitter:description")
+    raw = meta(*DATE_META)
+    if not raw:
+        for sc in soup.find_all("script", type="application/ld+json"):
+            try:
+                raw = _find_key(json.loads(sc.string or ""), "datePublished")
+            except Exception:
+                continue
+            if raw:
+                break
+    if not raw:
+        t = soup.find("time", attrs={"datetime": True})
+        raw = t["datetime"] if t else None
+    d = None
+    if raw:
+        try:
+            d = valid_date(dateparser.parse(raw))
+        except Exception:
+            d = None
+    return title, desc, d
+
+
+def post_page(url):
+    r = get(url)
+    r.raise_for_status()
+    return page_info(r.text)
+
+
+# ---------------------------------------------------------------- HTML fallback
+
+SKIP_PATH = re.compile(r"/(tag|tags|category|categories|author|authors|topic|topics|page|search|feed|rss|about|careers|jobs|contact)(/|$)", re.I)
+SKIP_EXT = re.compile(r"\.(png|jpe?g|gif|svg|webp|pdf|zip|css|js|xml|json)$", re.I)
+
+
+def site_key(host):
+    parts = host.lower().split(".")
+    return ".".join(parts[-2:])
+
+
+def listing_links(html, base):
+    """Candidate post links from a blog listing page, best guesses first."""
+    soup = BeautifulSoup(html, "html.parser")
+    bp = urlparse(base)
+    anchors = [a for art in soup.find_all("article") for a in art.find_all("a", href=True)]
+    if len(anchors) < 3:
+        anchors = [a for h in soup.find_all(["h1", "h2", "h3", "h4"]) for a in h.find_all("a", href=True)]
+    if len(anchors) < 3:
+        anchors = soup.find_all("a", href=True)
+    out, seen = [], set()
+    base_path = bp.path.rstrip("/")
+    for a in anchors:
+        u = urljoin(base, a["href"]).split("#")[0]
+        pu = urlparse(u)
+        if pu.scheme not in ("http", "https") or site_key(pu.netloc) != site_key(bp.netloc):
+            continue
+        path = pu.path.rstrip("/")
+        if not path or path == base_path or SKIP_PATH.search(path) or SKIP_EXT.search(path) or pu.query and "p=" not in pu.query:
+            continue
+        last = path.rsplit("/", 1)[-1]
+        under = base_path and path.startswith(base_path + "/")
+        slugish = "-" in last and len(last) > 12
+        if not (under or slugish):
+            continue
+        if u not in seen:
+            seen.add(u)
+            out.append(u)
+    return out
+
+
+def scrape(url, name, known):
+    """For blogs without a feed: read the listing page, then each post page's own metadata."""
+    start = time.monotonic()
+    r = get(url)
+    r.raise_for_status()
+    links = listing_links(r.text, r.url)[:MAX_SCRAPED]
+    if len(links) < 2:
+        raise ValueError(f"no post links found on page ({diag_summary()})")
+    posts = []
+    for link in links:
+        prev = known.get(link)
+        if prev and prev.get("published"):  # already have its date; no need to fetch again
+            posts.append({k: prev[k] for k in ("id", "source", "title", "summary", "published")})
+            continue
+        if time.monotonic() - start > SCRAPE_BUDGET:
+            break
+        try:
+            title, desc, d = post_page(link)
+        except Exception:
+            continue
+        if not title:
+            continue
+        posts.append({"id": link, "source": name, "title": clean(title, 200), "summary": clean(desc),
+                      "published": d.isoformat() if d else None})
+    if len(posts) < 2:
+        raise ValueError(f"post pages unreadable ({diag_summary()})")
+    return posts
+
+
+# ---------------------------------------------------------------- per blog
+
+def work(src, feeds, overrides, directory, known):
     name, url = src["name"], src["url"]
     st = {"name": name, "url": url, "ok": False}
+    _tl.diag = []
     try:
-        feed_url = feeds.get(url)
-        f = None
-        if feed_url:
-            try:
-                f = parse(feed_url)
-            except Exception:
-                f = None
-        if not f:
-            feed_url = discover(url)
-            f = parse(feed_url) if feed_url else None
-        if not f:
-            st["error"] = "no feed found"
+        f, feed_url, how = find_feed(url, feeds, overrides, directory)
+        if f:
+            posts = []
+            for e in f.entries[:MAX_PER_BLOG]:
+                link = e.get("link")
+                if not link:
+                    continue
+                d = entry_date(e)
+                posts.append({
+                    "id": link, "source": name, "title": clean(e.get("title"), 200) or link,
+                    "summary": clean(e.get("summary") or (e.get("content") or [{}])[0].get("value")),
+                    "published": d.isoformat() if d else None,
+                })
+            # Undated feed items: take the date from the post page itself.
+            looked = 0
+            for p in posts:
+                if p["published"]:
+                    continue
+                prev = known.get(p["id"])
+                if prev and prev.get("published"):
+                    p["published"] = prev["published"]
+                elif looked < MAX_BACKFILL:
+                    looked += 1
+                    try:
+                        _, _, d = post_page(p["id"])
+                        p["published"] = d.isoformat() if d else None
+                    except Exception:
+                        pass
+            st.update(ok=True, method=how, feed=feed_url, count=len(posts))
+            return st, posts, feed_url
+        # No feed anywhere: fall back to reading the HTML listing.
+        try:
+            posts = scrape(url, name, known)
+            st.update(ok=True, method="scraped", count=len(posts))
+            return st, posts, None
+        except Exception as ex:
+            st["error"] = f"no feed ({diag_summary()}); scrape failed: {str(ex)[:100]}"
             return st, [], None
-        posts = []
-        for e in f.entries[:MAX_PER_BLOG]:
-            link = e.get("link")
-            if not link:
-                continue
-            d = entry_date(e)
-            posts.append({
-                "id": link, "source": name, "title": clean(e.get("title"), 200) or link,
-                "summary": clean(e.get("summary") or (e.get("content") or [{}])[0].get("value")),
-                "published": d.isoformat() if d else None,
-            })
-        st.update(ok=True, feed=feed_url, count=len(posts))
-        return st, posts, feed_url
     except Exception as ex:
-        st["error"] = str(ex)[:150]
+        st["error"] = f"{str(ex)[:120]} ({diag_summary()})"
         return st, [], None
 
 
@@ -150,22 +401,25 @@ def main():
         except Exception:
             return default
     feeds = load("feeds.json", {})
+    overrides = {k: v for k, v in json.load(open(os.path.join(os.path.dirname(__file__), "feed_overrides.json"))).items() if not k.startswith("_")}
     old = {p["id"]: p for p in load("posts.json", {"posts": []})["posts"]}
     sources = load_sources()
+    directory = load_directory()
+    print(f"Feed directory: {len(directory)} known feeds; overrides: {len(overrides)}", flush=True)
 
     statuses, fetched = [], []
     t0 = time.time()
     print(f"Fetching {len(sources)} blogs ({len(feeds)} feeds cached)", flush=True)
     print("::group::Fetching blogs", flush=True)
     with cf.ThreadPoolExecutor(32) as ex:
-        futs = [ex.submit(work, s, feeds) for s in sources]
+        futs = [ex.submit(work, s, feeds, overrides, directory, old) for s in sources]
         for n, fut in enumerate(cf.as_completed(futs), 1):
             st, posts, fu = fut.result()
             statuses.append(st)
             fetched += posts
             if fu:
                 feeds[st["url"]] = fu
-            res = f"{len(posts)} posts" if st["ok"] else f"FAILED: {st.get('error')}"
+            res = f"{len(posts)} posts via {st['method']}" if st["ok"] else f"FAILED: {st.get('error')}"
             print(f"[{n}/{len(sources)}] {st['name']} - {res}", flush=True)
     print("::endgroup::", flush=True)
     for st in sorted(statuses, key=lambda x: x["name"]):
