@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-18T10:31:25.313746+00:00",
+"generated": "2026-12-18T11:05:06.637904+00:00",
 "posts": [
 {
 "id": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
@@ -514,6 +514,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd?source=rss-ef81ef829bcb------2",
+"source": "Pininterest",
+"title": "Reinforcement Learning for Smarter, Safer Auto-Bidding at Pinterest",
+"summary": "Authors : Yichu Zhou| Machine Learning Engineer II, ATG Applied Sciences; Qinyi Chen | Machine Learning Engineer II, Ads Bidding and Intelligence; Fei Feng | Sr. Machine Learning Engineer, Ads Bidding and Intelligence Auto-bidding is a core control loop in modern advertising…",
+"published": "2026-12-17T18:01:02+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
 "id": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
 "source": "NVIDIA",
 "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
@@ -834,6 +842,22 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://medium.com/myntra-engineering/ads-rank-series-part-1-decoupling-banner-ranking-onto-a-sub-50-ms-gpu-serving-stack-bc6650ff826e?source=rss----7484818e9f88---4",
+"source": "Myntra",
+"title": "Ads Rank Series — Part 1: Decoupling Banner Ranking onto a Sub-50 ms GPU Serving Stack",
+"summary": "Why the first step toward better banners for window shoppers was to change nothing about how banners were ranked. A shopper who opens our homepage with nothing particular in mind gives a ranker very little to work with. There is no query. There is a scroll, a pause, perhaps a…",
+"published": "2026-12-17T10:19:17+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
+"id": "https://medium.com/myntra-engineering/from-120-engineer-days-to-7-upgrading-production-ranking-pipelines-to-spark-4-0-99afad0cc18c?source=rss----7484818e9f88---4",
+"source": "Myntra",
+"title": "From 120 Engineer-Days to 7: Upgrading Production Pipelines to Spark 4.0",
+"summary": "From 120 Engineer-Days to 7: Upgrading Production Pipelines to Spark 4.0 with Zero Output Regressions The careful way to upgrade a pipeline fleet, one job at a time, is the way that breaks it. Every night, before the first window shopper opens the app, dozens of pipelines…",
+"published": "2026-12-17T10:18:47+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
 "id": "https://allenai.org/blog/molmo3-vllm",
 "source": "Allen Institute for AI",
 "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -1152,6 +1176,14 @@
 "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
 "published": "2026-12-16T17:31:44+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://grafana.com/blog/grafana-assistant-s-new-built-in-skills-reduce-the-context-switching-to-better-fit-how-you-work/",
+"source": "Grafana",
+"title": "Grafana Assistant's new built-in skills: reduce the context switching to better fit how you work",
+"summary": "Organizations use Grafana for a wide range of use cases today, which means the way you work in the platform depends on the questions you need to answer, the data sources you use, and the way your team works. As a result, what you find often shapes what you want to do next. You…",
+"published": "2026-12-16T17:27:43+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://eng.lyft.com/the-long-way-back-to-industry-ac6a1aa221b7?source=rss----25cd379abb8---4",
@@ -3474,6 +3506,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss-ef81ef829bcb------2",
+"source": "Pininterest",
+"title": "Building an internal data science agent at Pinterest",
+"summary": "Rahul Chaudhary, Sr. Data Scientist Pinterest is a data-driven company. Teams across the business rely on data to make decisions every day, but getting a trustworthy answer has often meant having a data science partner or deep knowledge of SQL and our data warehouse. To close…",
+"published": "2026-12-11T20:01:01+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
 "id": "https://openai.com/index/introducing-gpt-6-3-astra",
 "source": "OpenAI News",
 "title": "Introducing GPT‑6.3 Astra",
@@ -3970,6 +4010,22 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+"source": "Grafana",
+"title": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
+"summary": "LGTM, meet your model. Whether you're building a dashboard or investigating an incident, sometimes the hard part is knowing where to begin. But in today's AI era, you shouldn't have to dig around to understand which services are involved or what telemetry is available. That's…",
+"published": "2026-12-10T16:54:10+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
+"id": "https://grafana.com/blog/introducing-gavel-1/",
+"source": "Grafana",
+"title": "Introducing Grafana Gavel-1: a decision model for observing your AI agents in Grafana Cloud and beyond",
+"summary": "Traditional system failures are often hard to miss, with floods of alerts and a cascade of user complaints. But that's not always the case with AI agents, which can confidently churn out bad responses without ever throwing an error. It's that quiet failure mode that presents a…",
+"published": "2026-12-10T16:54:05+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
 "id": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
 "source": "Databricks",
 "title": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
@@ -4442,6 +4498,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/",
+"source": "Grafana",
+"title": "Human review in Agent Observability: new functionality for when a judge isn't enough",
+"summary": "Agent Observability in Grafana Cloud shows what your AI agents do in production: their conversations, their costs, and the quality of their answers. To measure quality, you can evaluate live traffic with LLM judges, rules such as a regex or a JSON schema, or scores that your own…",
+"published": "2026-12-09T19:12:32+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
 "id": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
 "source": "Facebook",
 "title": "Battery Life Engineering for AI Glasses",
@@ -4584,6 +4648,14 @@
 "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
 "published": "2026-12-09T16:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://grafana.com/blog/grafana-13-4-release-all-the-latest-features/",
+"source": "Grafana",
+"title": "Grafana 13.4 release: easier dashboard editing, new ways to work with Grafana Assistant, and more",
+"summary": "Grafana 13.4 is here, delivering updates that make it easier to create, edit, and manage dashboards, whether you're building visualizations yourself or working with Grafana Assistant. Below are just some of the highlights from this release. You can explore all the updates in the…",
+"published": "2026-12-09T15:25:20+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
@@ -5226,6 +5298,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2",
+"source": "Pininterest",
+"title": "How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments",
+"summary": "Zehao Xu | Sr Data Scientist; Kevin O’Sullivan | Staff Data Scientist; Attila Dobi | Sr. Staff Data Scientist; Aravindh Manickavasagam | Staff Technical Program Manager; Tony Paek | Manager II; Data Scientist By calibrating once with labels we already produce and reusing that…",
+"published": "2026-12-07T20:01:01+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
 "id": "https://tailscale.com/blog/windows-gui-features-1106",
 "source": "Tailscale",
 "title": "Tailscale 1.106: A window into windows on Windows",
@@ -5858,6 +5938,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://grafana.com/blog/save-the-date-grafanacon-2027-is-coming-to-new-york-city-in-april-/",
+"source": "Grafana",
+"title": "Save the date: GrafanaCON 2027 is coming to New York City in April!",
+"summary": "New York is the city that never sleeps, which makes it a fitting home for a community that's always on call. GrafanaCON 2027 is coming to New York City, April 27-29, 2027 . Join us at Convene Brookfield Place in Lower Manhattan for our flagship community conference, where you…",
+"published": "2026-12-03T19:36:44+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
 "id": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
 "source": "Databricks",
 "title": "Build end-to-end ML workflows with Genie Code",
@@ -6162,6 +6250,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs/",
+"source": "Grafana",
+"title": "agento11y: open source safety and observability for local coding agents, by Grafana Labs",
+"summary": "If there was an incident at your company where an agent leaked credentials or took down production, could you immediately confirm the agent wasn’t yours? Could you verify which projects your agent touched, which commands they ran, which tools, skills, or MCP servers they reached…",
+"published": "2026-12-02T17:03:57+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
 "id": "https://www.databricks.com/blog/scaling-oncology-data-extraction-databricks",
 "source": "Databricks",
 "title": "Scaling oncology data extraction with Databricks",
@@ -6312,6 +6408,14 @@
 "summary": "SaaS platforms now hold your most sensitive data and run AI agents that can reach your crown jewels and production environments. Wiz brings them into the Security Graph alongside your cloud, so teams can find the toxic combinations that cross between SaaS and cloud.",
 "published": "2026-12-02T13:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://medium.com/myntra-engineering/which-items-deserve-a-shelf-predicting-sell-through-for-quick-commerce-dark-stores-46775ea0e044?source=rss----7484818e9f88---4",
+"source": "Myntra",
+"title": "Which Items Deserve a Shelf? Predicting Sell-Through for Quick-Commerce Dark Stores",
+"summary": "This is the first post in our series on machine learning for quick commerce division of Myntra. We begin with the foundational question every dark store intelligence system has to answer — which items deserve the few slots on its shelf ? Later posts will build on it with the…",
+"published": "2026-12-02T12:57:08+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://mistral.ai/news/keyrings-textorca-watermark/",
@@ -6528,6 +6632,14 @@
 "summary": "Logical replication is now available for all Heroku Postgres Advanced databases. You can use it to send ongoing row changes from a publisher database to a subscriber database, or to receive changes from an external Postgres database. This is one of the most requested…",
 "published": "2026-12-01T21:27:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss-ef81ef829bcb------2",
+"source": "Pininterest",
+"title": "Shared Pools, Individual Limits: How Pinterest Budgets AI Tools",
+"summary": "Author: Tan Wang | Staff Software Engineer, Agent Platform Introduction At Pinterest, we want engineers to leverage AI and have the flexible funding to do so. Builders need budget to develop, test, and iterate on our products, without needing to wait for one of their managers to…",
+"published": "2026-12-01T20:31:01+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
@@ -8274,6 +8386,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://grafana.com/blog/from-ai-agents-to-fishing-dashboards-the-latest-stories-from-unprompted/",
+"source": "Grafana",
+"title": "From AI agents to fishing dashboards: The latest stories from Unprompted, the Grafana Labs engineering blog",
+"summary": "Some of the best technical insights come from sharing what you've built and what you've learned along the way. That's one of the core ideas behind Unprompted , the blog we launched on Medium earlier this year to give Grafana Labs engineers and our broader OSS community a space…",
+"published": "2026-11-20T15:07:25+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
 "id": "https://tailscale.com/blog/iwo-secure-remote-access",
 "source": "Tailscale",
 "title": "Working remotely, staying connected: why digital security matters in the outdoors",
@@ -8434,12 +8554,28 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://grafana.com/blog/grafana-labs-ebc1/",
+"source": "Grafana",
+"title": "Grafana Labs’ First Executive Briefing Center Coming to Ginza",
+"summary": "Grafana Labs does not have a headquarters office. Since its founding in 2014, it has been fully remote-first. It began with three co-founders living on different continents, and today our team spans more than 50 countries. From day one, the organization was designed with the…",
+"published": "2026-11-19T16:32:02+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
 "id": "https://www.pinecone.io/blog/cost-usage-export/",
 "source": "Pinecone",
 "title": "Pinecone now exports cost and usage data in FOCUS format",
 "summary": "The Cost and Usage Export API provides Pinecone cost and usage data in FOCUS, so finance teams can see spend by project and index in their FinOps reports.",
 "published": "2026-11-19T16:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://grafana.com/blog/bring-charts-queries-and-context-into-one-shareable-document-introducing-grafana-notebooks/",
+"source": "Grafana",
+"title": "Bring charts, queries, and context into one shareable document: Introducing Grafana Notebooks",
+"summary": "A teammate asks why you think a deployment caused checkout failures. You have an error-rate chart in your dashboard, a query that narrows the failures to one payment provider, and an explanation you've been exploring with Grafana Assistant . To bring your teammate up to speed,…",
+"published": "2026-11-19T15:22:49+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://www.netlify.com/blog/where-apps-come-to-life/",
@@ -9034,6 +9170,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/",
+"source": "Microsoft Azure",
+"title": "Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent",
+"summary": "Today, we are announcing Microsoft IQ, the enterprise context management platform that helps organizations create their own IQ. What sets an organization apart is everything around the model: its own intelligence. The post Introducing the new Microsoft IQ: Putting your…",
+"published": "2026-11-17T18:05:00+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
 "id": "https://medium.com/airbnb-engineering/de-identifying-text-at-scale-how-airbnb-protects-personal-data-in-ai-training-32f3ff8ff7d0?source=rss----53c7c27702d5---4",
 "source": "Airbnb",
 "title": "De-identifying text at scale: How Airbnb protects personal data in AI training",
@@ -9280,6 +9424,14 @@
 "summary": "HCP Platform continues to enhance identity management, governance, and administrative workflows, helping organizations securely adopt and operate HashiCorp products at scale.",
 "published": "2026-11-16T17:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://medium.com/pinterest-engineering/rebuilding-guardian-how-pinterest-upgraded-its-real-time-abuse-platform-to-modern-infrastructure-56e45ee8f471?source=rss-ef81ef829bcb------2",
+"source": "Pininterest",
+"title": "Rebuilding Guardian: How Pinterest Upgraded Its Real-Time Abuse Platform to Modern Infrastructure…",
+"summary": "Rebuilding Guardian: How Pinterest Upgraded Its Real-Time Abuse Platform to Modern Infrastructure at Scale Authors : Sharon Xie, Sr. Staff Software Engineer | Zhenxiao Luo, Sr Staff Software Engineer |Yi Pan, Principal Software Engineer | Vikram Deshpande, Sr. Engineering…",
+"published": "2026-11-16T16:01:02+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://research.checkpoint.com/2026/16th-november-threat-intelligence-report/",
@@ -9592,6 +9744,14 @@
 "summary": "Everybody's resume is perfect now, so how do you find the perfect teammate?",
 "published": "2026-11-12T16:16:25+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://medium.com/pinterest-engineering/how-pinterest-improved-analytics-agent-compliance-with-loop-engineering-d3c52d0abaa2?source=rss-ef81ef829bcb------2",
+"source": "Pininterest",
+"title": "How Pinterest Improved Analytics Agent Compliance with Loop Engineering",
+"summary": "Skyler Zheng | Software Engineer II; Chris Moradi | Staff Data Scientist; Lu Liu | Staff Software Engineer; Aman Gairola | Manager II; Michael Chau | Manager II The Compliance Problem Compliance means following the right steps at the right time Pinterest’s Analytics Agent helps…",
+"published": "2026-11-12T16:01:05+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://www.pinecone.io/blog/integrated-embedding-google/",
@@ -10226,6 +10386,22 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
+"source": "Microsoft Azure",
+"title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
+"summary": "Microsoft and fal partner to expand video generation in Microsoft Foundry, helping developers bring creative ideas into enterprise applications. The post Building the next generation of multimodal AI experiences with fal in Microsoft Foundry appeared first on Microsoft Azure…",
+"published": "2026-11-06T19:08:44+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
+"id": "https://medium.com/pinterest-engineering/safe-and-efficient-multi-epoch-embedding-training-103bec2abc83?source=rss-ef81ef829bcb------2",
+"source": "Pininterest",
+"title": "Safe and Efficient Multi-Epoch Embedding Training",
+"summary": "Authors: Shruthi Hariharan | Machine Learning Engineer II; Konish Dutta | Machine Learning Engineer II; Abhinav Naikawadi | Sr. Machine Learning Engineer; Zhihua Zhang | Machine Learning Engineer II; Rakshita Nagalla | Sr. Machine Learning Engineer; Kousik Rajesh* | Machine…",
+"published": "2026-11-06T16:01:03+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
 "id": "https://www.pinecone.io/blog/webinar-recap-data-to-vectors-to-context/",
 "source": "Pinecone",
 "title": "Webinar Recap: From Data to Vectors to Context",
@@ -10328,6 +10504,14 @@
 "summary": "AI credentials can easily spread across development workflows. Learn how Vault Radar and Vault help teams find, remediate, and securely manage them.",
 "published": "2026-11-05T17:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://wandb.ai/wandb_fc/brc-fe/reports/Federated-Authentication-to-CoreWeave-Kubernetes-with-an-External-OIDC-Provider--VmlldzoxODE0NDE2Nw",
+"source": "Weights & Biases",
+"title": "Federated Authentication to CoreWeave Kubernetes with an External OIDC Provider",
+"summary": "How to configure CoreWeave Kubernetes Service for external OIDC authentication, then use kubelogin so kubectl users can sign in through Google OAuth or another identity provider.",
+"published": "2026-11-05T16:50:52+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
@@ -10472,6 +10656,14 @@
 "summary": "Data Mining & Modeling",
 "published": "2026-11-04T18:07:05+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://medium.com/pinterest-engineering/scaling-model-evaluation-at-pinterest-with-ray-part-4-4a96cd12cc11?source=rss-ef81ef829bcb------2",
+"source": "Pininterest",
+"title": "Scaling Model Evaluation at Pinterest with Ray (Part 4)",
+"summary": "Vishnu Arun | Tech Lead, Feature Importance Platform; Anderson Lam | Sr Software Engineer; Andrew Qiu | Machine Learning Engineer I; Helena Xu | Data Scientist I; Tianyou Wang | Data Scientist II Introduction In our multi-part blog series, we have discussed why we chose Ray as a…",
+"published": "2026-11-04T16:01:04+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://www.confluent.io/blog/2026-q4-confluent-bundle-launch/",
@@ -10752,6 +10944,30 @@
 "summary": "Somebody at Gusto asked, during one of our internal AI AMAs, whether /login was costing them tokens. The answer came back yes, relayed into our Claude Code channel a few minutes later: /login \"is an LLM call, which will take more time and end up with unnecessary token use,\" so…",
 "published": "2026-11-02T21:04:05+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://medium.com/myntra-engineering/how-we-load-test-700-independently-owned-services-without-touching-production-5a48f6bf89ce?source=rss----7484818e9f88---4",
+"source": "Myntra",
+"title": "How We Load-Test 700+ Independently-Owned Services Without Touching Production",
+"summary": "The problem with testing at scale, the routing trick that solved it, and the UI that made it something any team could use on their own At Myntra, reliability on a sale day is the priority. When marquee events like Big Fashion Festival (BFF), End of Reason Sale (EORS), or Myntra…",
+"published": "2026-11-02T14:01:26+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
+"id": "https://medium.com/myntra-engineering/load-testing-without-touching-production-header-based-routing-with-linkerd-4d0442c27a73?source=rss----7484818e9f88---4",
+"source": "Myntra",
+"title": "Load Testing Without Touching Production: Header-Based Routing with Linkerd",
+"summary": "How we built a parallel load-test environment for 700+ independently-owned microservices, without standing up a second cluster This is the deep dive into our routing internals. If you haven’t read the overview yet — covering the problem, the high-level architecture, and the UI…",
+"published": "2026-11-02T14:01:13+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
+"id": "https://medium.com/myntra-engineering/from-kubectl-and-slack-threads-to-one-click-building-a-self-serve-nfr-environment-b1b3c42b173b?source=rss----7484818e9f88---4",
+"source": "Myntra",
+"title": "From kubectl and Slack Threads to One Click: Building a Self-Serve NFR Environment",
+"summary": "How we turned a manual, easy-to-break load-test setup into a UI any engineering manager can run themselves Part 1 covers why the old kubectl-and-Slack process for NFR testing didn’t scale. This piece is about what replaced it. We support 700+ NFR-deployable services , and a…",
+"published": "2026-11-02T14:01:01+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://neon.com/blog/managed-better-auth-oauth-provider-mcp",
@@ -12002,6 +12218,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://medium.com/pinterest-engineering/introducing-modulelens-zooming-into-pytorch-modules-for-human-and-agentic-engineering-b7e9be9d29f8?source=rss-ef81ef829bcb------2",
+"source": "Pininterest",
+"title": "Introducing ModuleLens: Zooming into PyTorch Modules for Human and Agentic Engineering",
+"summary": "Lida Li, Sr. Staff Software Engineer, Product ML Infra Introduction Modern recommendation systems, including those used for ads ranking and content discovery, have grown substantially in scale and complexity. This growth stems from both increasingly large model architectures.…",
+"published": "2026-10-19T15:01:04+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
 "id": "https://modal.com/blog/nvidia-vera-sandboxes",
 "source": "Modal",
 "title": "NVIDIA Vera CPUs double throughput for Modal Sandboxes",
@@ -12120,6 +12344,14 @@
 "summary": "General Science",
 "published": "2026-10-16T18:11:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://medium.com/@Pinterest_Engineering/open-source-profiler-on-an-internet-scale-fleet-pinterest-and-intel-partnership-on-gprofiler-8fcb387d899c?source=rss-ef81ef829bcb------2",
+"source": "Pininterest",
+"title": "Open Source Profiler on an Internet Scale Fleet: Pinterest and Intel Partnership on gProfiler",
+"summary": "Ambud Sharma | Principal Engineer, Pinterest; Prashant Patel | Staff Engineer, Pinterest; David Westbrook | Sr. Engineering Manager, Pinterest; Rogerio Gelamo | Solutions Architect, Intel; Min Yeol Lim | SW Engineer, Intel ; Keith Sundberg | Solutions Architect, Intel ; Danil…",
+"published": "2026-10-16T15:01:03+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://engineering.atspotify.com/2026/10/advancing-generative-recommendation-inference-our-collaboration-with-nvidia-on-tensorrt-llm/",
@@ -13474,6 +13706,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://wandb.ai/ai-team-articles/gpt-2.5/reports/Comparing-Modern-Transformer-Architectures-at-GPT-2-Scale-with-ARIA-and-W-B--VmlldzoxODAwMDI2Mw",
+"source": "Weights & Biases",
+"title": "Comparing Modern Transformer Architectures at GPT-2 Scale with ARIA and WB",
+"summary": "",
+"published": "2026-09-24T23:54:00+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
 "id": "https://engineering.zalando.com/posts/2026/09/agentic-platform-open-sourcing-agentic-identity-broker.html",
 "source": "Zalando",
 "title": "Agentic Platform: Open-Sourcing the Agentic Identity Broker",
@@ -13488,6 +13728,14 @@
 "summary": "Generative AI",
 "published": "2026-09-24T19:40:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://wandb.ai/ai-team-articles/jev-as-evals/reports/Tutorial-Jev-as-a-Judge-for-LLM-Evals---VmlldzoxODAwMTA4OA",
+"source": "Weights & Biases",
+"title": "Tutorial: Jev-as-a-Judge for LLM Evals",
+"summary": "The comprehensive guide on What is Jev and using a system decision model as a judge for LLM evals using Jev and W&B Weave.",
+"published": "2026-09-24T10:24:00+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://snyk.io/blog/vulnerability-backlog-attack-surface/",
@@ -13576,6 +13824,14 @@
 "summary": "Meaningful AI gains depend on rethinking workflows, measuring real outcomes, and keeping human judgment at the center of how work gets done.",
 "published": "2026-09-23T07:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://wandb.ai/ai-team-articles/gpt-2.5/reports/Dense-vs-Paper-Inspired-Sparse-Transformers-A-Three-Hour-OpenWebText-Benchmark--VmlldzoxNzk5OTQyNA",
+"source": "Weights & Biases",
+"title": "Dense vs. Paper-Inspired Sparse Transformers: A Three-Hour OpenWebText Benchmark",
+"summary": "A reproducible comparison of Kimi K3-, GLM-5.3-, and DeepSeek-V4-inspired transformer variants against a dense GPT-2 baseline, using completed W&B runs on shared data and hardware.",
+"published": "2026-09-23T02:24:00+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://redis.io/blog/stay-up-when-a-region-goes-down-highly-available-redis-for-python-applications/",
@@ -14096,6 +14352,14 @@
 "summary": "To celebrate the relentless passion and invaluable contributions of leaders in software quality, BrowserStack is proud to honour Icons of Quality.",
 "published": "2026-09-14T12:02:58+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://wandb.ai/ai-team-articles/llm-evaluation/reports/RAG-pipeline-tutorial-Common-pitfalls-and-how-to-fix-them---VmlldzoxNzE2MTA0OA",
+"source": "Weights & Biases",
+"title": "RAG pipeline tutorial: Common pitfalls (and how to fix them)",
+"summary": "RAG tutorial: build a LangChain Q&A pipeline over your docs—chunking, embeddings, retrieval, citations, and Weave evaluation, pitfalls fixed.",
+"published": "2026-09-14T04:19:58+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://charity.wtf/p/confessions-of-an-unrepentant-slop",
@@ -14746,6 +15010,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://wandb.ai/wandb_fc/mlnews/reports/Nvidia-reportedly-agrees-to-purchase-Hugging-Face-for-13B---VmlldzoxNzgxODg4Mw",
+"source": "Weights & Biases",
+"title": "Nvidia reportedly agrees to purchase Hugging Face for $13B",
+"summary": "",
+"published": "2026-08-27T17:57:48+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
 "id": "https://muratbuffalo.blogspot.com/2026/08/composition-and-modular-verification-of.html",
 "source": "Murat Demirbas",
 "title": "Composition and Modular Verification of TLA+ specs",
@@ -14768,6 +15040,14 @@
 "summary": "Weaviate 1.39 promotes the Boost API and MMR diversity selection to GA, previews 4-bit Rotational Quantization, and ships an experimental Search REST API.",
 "published": "2026-08-27T00:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://wandb.ai/ai-team-articles/Human-in-the-loop%20AI%20for%20customer%20service%20with%20LangGraph%20and%20W%26B%20Weave/reports/Tutorial-Human-in-the-loop-AI-for-customer-service-with-LangGraph-and-W-B-Weave--VmlldzoxNzA0MjQyMQ",
+"source": "Weights & Biases",
+"title": "Tutorial: Human-in-the-loop AI for customer service with LangGraph and W&B Weave",
+"summary": "Build a human-in-the-loop customer service workflow with LangGraph and W&B Weave: risk-scored AI replies that auto-send or pause for human review, with evaluation and dashboards.",
+"published": "2026-08-26T18:23:00+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://www.chargebee.com/blog/subscription-pricing-strategies/",
@@ -14824,6 +15104,14 @@
 "summary": "Join the OpenAI WebMCP Challenge with Netlify. Build an agent-native web app with WebMCP and compete for $5,000 in prizes and 3 million Netlify credits.",
 "published": "2026-08-25T22:46:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://wandb.ai/ai-team-articles/guardrails/reports/AI-Guardrails-for-LLM-applications-and-Agents-Mechanisms-trade-offs-and-implementation-patterns--VmlldzoxNzc5NjkzOQ",
+"source": "Weights & Biases",
+"title": "AI Guardrails for LLM applications and Agents: Mechanisms, trade-offs, and implementation patterns",
+"summary": "A comprehensive guide to what AI Guardrails actually do, where they cost you, and when to skip them entirely.",
+"published": "2026-08-25T21:34:00+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://medium.com/airbnb-engineering/project-lighthouse-part-3-introducing-project-lighthouse-anonymize-74f8b26653fb?source=rss----53c7c27702d5---4",
@@ -14936,6 +15224,14 @@
 "summary": "I am a distributed systems researcher. I mostly read and write about distributed systems and lightweight formal methods. But as my blog definition says, the blog is about \"distributed systems broadly defined and other curiosities\". The last two years, LLMs were unavoidably the…",
 "published": "2026-08-23T18:38:54+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://wandb.ai/ai-team-articles/llm-tracing-tutorial-weave/reports/LLM-tracing-tutorial-Debug-monitor-and-evaluate-an-agent-with-W-B-Weave--VmlldzoxNzc3MzAxMg",
+"source": "Weights & Biases",
+"title": "LLM tracing tutorial: Debug, monitor, and evaluate an agent with W&B Weave",
+"summary": "",
+"published": "2026-08-23T02:36:00+00:00",
+"first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
 "id": "https://magazine.sebastianraschka.com/p/claude-watermarking",
