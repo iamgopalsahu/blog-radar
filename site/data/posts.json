@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-18T11:21:58.422498+00:00",
+"generated": "2026-12-18T11:28:16.958407+00:00",
 "posts": [
 {
 "id": "https://status.coinbase.com/incidents/djgtrkkpk9mt",
@@ -7,7 +7,39 @@
 "title": "Scheduled Maintenance: Coinbase.com",
 "summary": "THIS IS A SCHEDULED EVENT Dec 19 , 07:00 - 11:00 PST Nov 25 , 08:49 PST Scheduled - Coinbase will undergo scheduled maintenance at approximately 7:00 AM PT / 10:00 AM ET on Saturday, December 19th. We expect this to take up to four hours; however, the estimated duration is…",
 "published": null,
-"first_seen": "2026-12-18T11:21:58.422498+00:00"
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50949923",
+"source": "Algolia",
+"title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+"summary": "",
+"published": "2026-12-18T11:19:43+00:00",
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50949918",
+"source": "Algolia",
+"title": "Claude Code LSP: non-IDE dependent LSP integration for coding agents",
+"summary": "",
+"published": "2026-12-18T11:18:54+00:00",
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50949907",
+"source": "Algolia",
+"title": "You Don't Need HTML",
+"summary": "",
+"published": "2026-12-18T11:17:54+00:00",
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50949898",
+"source": "Algolia",
+"title": "Show HN: Every licensed wedding venue in England and Wales, from a gov register",
+"summary": "",
+"published": "2026-12-18T11:16:45+00:00",
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
 },
 {
 "id": "https://se-research.bytedance.com/blogs/trae-on-swe-bench-verified-71",
@@ -1066,6 +1098,22 @@
 "first_seen": "2026-12-18T11:15:56.083191+00:00"
 },
 {
+"id": "https://status.coinbase.com/incidents/tj28vdjjnpky",
+"source": "Coinbase",
+"title": "Delayed Sends and Receives - Solana",
+"summary": "Dec 18 , 03:15 PST Resolved - This incident has been resolved. Dec 18 , 03:04 PST Investigating - We are aware that some users may be experiencing delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We are working on…",
+"published": "2026-12-18T11:15:49+00:00",
+"first_seen": "2026-12-18T11:21:58.422498+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50949872",
+"source": "Algolia",
+"title": "EmacsWASM – Emacs in the Browser",
+"summary": "",
+"published": "2026-12-18T11:14:23+00:00",
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
+},
+{
 "id": "https://news.ycombinator.com/item?id=50949847",
 "source": "Algolia",
 "title": "The Software That Wouldn't Exist",
@@ -1103,14 +1151,6 @@
 "title": "Show HN: Extracting the Library of Congress' Newspapers",
 "summary": "Hello HN,This is a followup to my post from 7 months ago: https://news.ycombinator.com/item?id=47984614I've still been cracking away at extracting old newspapers. I learned a lot from the first attempt, and the feedback from this community was invaluable.The major update and…",
 "published": "2026-12-18T11:05:17+00:00",
-"first_seen": "2026-12-18T11:21:58.422498+00:00"
-},
-{
-"id": "https://status.coinbase.com/incidents/tj28vdjjnpky",
-"source": "Coinbase",
-"title": "Delayed Sends and Receives - Solana",
-"summary": "Dec 18 , 03:04 PST Investigating - We are aware that some users may be experiencing delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We are working on this issue and will provide updates as the situation changes.…",
-"published": "2026-12-18T11:04:25+00:00",
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
@@ -13266,6 +13306,14 @@
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
+"id": "https://www.splunk.com/en_us/blog/platform/observability-at-your-fingertips-directly-from-splunk-platform-for-free.html",
+"source": "Splunk",
+"title": "Observability at Your Fingertips Directly From Splunk Platform—for Free | Splunk",
+"summary": "Splunk Cloud admins can provision Observability Cloud Free Edition from the Splunk Cloud UI and explore logs, metrics, and traces together.",
+"published": "2026-11-17T00:00:00+00:00",
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
+},
+{
 "id": "https://www.heroku.com/blog/heroku-at-kubecon-recap-meeting-builders-where-they-build/",
 "source": "Heroku",
 "title": "Heroku at KubeCon Recap: Meeting Builders Where They Build",
@@ -14402,6 +14450,14 @@
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
+"id": "https://www.splunk.com/en_us/blog/observability/show-what-your-agents-are-worth-with-tokenomics.html",
+"source": "Splunk",
+"title": "Show What Your Agents Are Worth With Tokenomics | Splunk",
+"summary": "Tokenomics by Splunk, soon on AWS Marketplace, helps finance and engineering see what AI agents return for the tokens spent.",
+"published": "2026-11-10T00:00:00+00:00",
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
+},
+{
 "id": "https://stackoverflow.blog/2026/11/09/never-share-your-password-again-the-oauth-2-0-solution/",
 "source": "Stackoverflow",
 "title": "Never Share Your Password Again — The OAuth 2.0 Solution",
@@ -14792,6 +14848,14 @@
 "summary": "How to configure CoreWeave Kubernetes Service for external OIDC authentication, then use kubelogin so kubectl users can sign in through Google OAuth or another identity provider.",
 "published": "2026-11-05T16:50:52+00:00",
 "first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
+"id": "https://forge.coreweave.com/wandb/wandb_fc/brc-fe/reports/Federated-Authentication-to-CoreWeave-Kubernetes-with-an-External-OIDC-Provider--VmlldzoxODE0NDE2Nw",
+"source": "Weights & Biases",
+"title": "Federated Authentication to CoreWeave Kubernetes with an External OIDC Provider",
+"summary": "How to configure CoreWeave Kubernetes Service for external OIDC authentication, then use kubelogin so kubectl users can sign in through Google OAuth or another identity provider.",
+"published": "2026-11-05T16:50:52+00:00",
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
 },
 {
 "id": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
@@ -19730,6 +19794,14 @@
 "first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
+"id": "https://forge.coreweave.com/wandb/ai-team-articles/gpt-2.5/reports/Comparing-Modern-Transformer-Architectures-at-GPT-2-Scale-with-ARIA-and-W-B--VmlldzoxODAwMDI2Mw",
+"source": "Weights & Biases",
+"title": "Comparing Modern Transformer Architectures at GPT-2 Scale with ARIA and W&B",
+"summary": "",
+"published": "2026-09-24T23:54:00+00:00",
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
+},
+{
 "id": "https://engineering.zalando.com/posts/2026/09/agentic-platform-open-sourcing-agentic-identity-broker.html",
 "source": "Zalando",
 "title": "Agentic Platform: Open-Sourcing the Agentic Identity Broker",
@@ -19776,6 +19848,14 @@
 "summary": "The comprehensive guide on What is Jev and using a system decision model as a judge for LLM evals using Jev and W&B Weave.",
 "published": "2026-09-24T10:24:00+00:00",
 "first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
+"id": "https://forge.coreweave.com/wandb/ai-team-articles/jev-as-evals/reports/Tutorial-Jev-as-a-Judge-for-LLM-Evals---VmlldzoxODAwMTA4OA",
+"source": "Weights & Biases",
+"title": "Tutorial: Jev-as-a-Judge for LLM Evals",
+"summary": "The comprehensive guide on What is Jev and using a system decision model as a judge for LLM evals using Jev and W&B Weave.",
+"published": "2026-09-24T10:24:00+00:00",
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
 },
 {
 "id": "https://snyk.io/blog/vulnerability-backlog-attack-surface/",
@@ -19936,6 +20016,14 @@
 "summary": "A reproducible comparison of Kimi K3-, GLM-5.3-, and DeepSeek-V4-inspired transformer variants against a dense GPT-2 baseline, using completed W&B runs on shared data and hardware.",
 "published": "2026-09-23T02:24:00+00:00",
 "first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
+"id": "https://forge.coreweave.com/wandb/ai-team-articles/gpt-2.5/reports/Dense-vs-Paper-Inspired-Sparse-Transformers-A-Three-Hour-OpenWebText-Benchmark--VmlldzoxNzk5OTQyNA",
+"source": "Weights & Biases",
+"title": "Dense vs. Paper-Inspired Sparse Transformers: A Three-Hour OpenWebText Benchmark",
+"summary": "A reproducible comparison of Kimi K3-, GLM-5.3-, and DeepSeek-V4-inspired transformer variants against a dense GPT-2 baseline, using completed W&B runs on shared data and hardware.",
+"published": "2026-09-23T02:24:00+00:00",
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
 },
 {
 "id": "https://redis.io/blog/stay-up-when-a-region-goes-down-highly-available-redis-for-python-applications/",
@@ -21570,6 +21658,14 @@
 "first_seen": "2026-12-18T11:15:56.083191+00:00"
 },
 {
+"id": "https://www.splunk.com/en_us/blog/platform/escaping-the-cloud-walled-garden.html",
+"source": "Splunk",
+"title": "Escaping the Cloud Walled Garden | Splunk",
+"summary": "Cisco Data Fabric links machine data across clouds so teams can search it in place, without copying it into another pipeline first.",
+"published": "2026-09-01T00:00:00+00:00",
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
+},
+{
 "id": "http://blog.quarkslab.com/chamilo-lms-its-raining-0days-hallelujah-its-raining-0days.html",
 "source": "Quarkslab",
 "title": "Chamilo LMS... It's raining 0days, hallelujah, it's raining 0days",
@@ -21778,6 +21874,14 @@
 "first_seen": "2026-12-18T11:05:06.637904+00:00"
 },
 {
+"id": "https://forge.coreweave.com/wandb/ai-team-articles/Human-in-the-loop%20AI%20for%20customer%20service%20with%20LangGraph%20and%20W%26B%20Weave/reports/Tutorial-Human-in-the-loop-AI-for-customer-service-with-LangGraph-and-W-B-Weave--VmlldzoxNzA0MjQyMQ",
+"source": "Weights & Biases",
+"title": "Tutorial: Human-in-the-loop AI for customer service with LangGraph and W&B Weave",
+"summary": "Build a human-in-the-loop customer service workflow with LangGraph and W&B Weave: risk-scored AI replies that auto-send or pause for human review, with evaluation and dashboards.",
+"published": "2026-08-26T18:23:00+00:00",
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
+},
+{
 "id": "https://www.uber.com/us/en/blog/efficient-software-factory/",
 "source": "Uber",
 "title": "Running a Software Factory Efficiently at Uber Scale",
@@ -21864,6 +21968,14 @@
 "summary": "A comprehensive guide to what AI Guardrails actually do, where they cost you, and when to skip them entirely.",
 "published": "2026-08-25T21:34:00+00:00",
 "first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
+"id": "https://forge.coreweave.com/wandb/ai-team-articles/guardrails/reports/AI-Guardrails-for-LLM-applications-and-Agents-Mechanisms-trade-offs-and-implementation-patterns--VmlldzoxNzc5NjkzOQ",
+"source": "Weights & Biases",
+"title": "AI Guardrails for LLM applications and Agents: Mechanisms, trade-offs, and implementation patterns",
+"summary": "A comprehensive guide to what AI Guardrails actually do, where they cost you, and when to skip them entirely.",
+"published": "2026-08-25T21:34:00+00:00",
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
 },
 {
 "id": "https://medium.com/walmartglobaltech/stop-reacting-to-data-problems-heres-the-architecture-that-prevents-them-a274d54f624b?source=rss----905ea2b3d4d1---4",
@@ -22016,6 +22128,14 @@
 "summary": "",
 "published": "2026-08-23T02:36:00+00:00",
 "first_seen": "2026-12-18T11:05:06.637904+00:00"
+},
+{
+"id": "https://forge.coreweave.com/wandb/ai-team-articles/llm-tracing-tutorial-weave/reports/LLM-tracing-tutorial-Debug-monitor-and-evaluate-an-agent-with-W-B-Weave--VmlldzoxNzc3MzAxMg",
+"source": "Weights & Biases",
+"title": "LLM tracing tutorial: Debug, monitor, and evaluate an agent with W&B Weave",
+"summary": "",
+"published": "2026-08-23T02:36:00+00:00",
+"first_seen": "2026-12-18T11:28:16.958407+00:00"
 },
 {
 "id": "https://www.splunk.com/en_us/blog/artificial-intelligence/agent-evaluation-framework.html",
