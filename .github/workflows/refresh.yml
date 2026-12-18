@@ -20,6 +20,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,7 +41,13 @@ jobs:
           else
             git diff --cached --stat
             git commit -m "Refresh posts $(date -u +%F)"
-            git push
+            ok=0
+            for i in 1 2 3 4 5; do
+              if git pull --rebase origin main && git push; then ok=1; break; fi
+              git rebase --abort 2>/dev/null || true
+              echo "Push attempt $i failed; retrying..."; sleep $((i*4))
+            done
+            [ "$ok" = 1 ] || { echo "::error::Could not push after 5 attempts"; exit 1; }
             echo "Pushed $(git rev-parse --short HEAD)."
           fi
       - uses: actions/configure-pages@v5

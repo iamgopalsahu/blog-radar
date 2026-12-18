@@ -19,7 +19,8 @@ SOURCE_FILE = os.environ.get("SOURCES_FILE")  # local override (testing)
 DATA = os.path.join(os.path.dirname(__file__), "..", "site", "data")
 KEEP_DAYS = int(os.environ.get("KEEP_DAYS", "120"))
 MAX_PER_BLOG = 30
-TIMEOUT = 20
+TIMEOUT = (5, 12)   # connect, read seconds
+BLOG_BUDGET = 40    # max seconds spent hunting for one blog's feed
 UA = "Mozilla/5.0 (compatible; BlogRadar/1.0; +https://github.com)"
 COMMON = ["feed", "rss", "feed.xml", "rss.xml", "atom.xml", "index.xml", "feed/", "rss/"]
 LINE = re.compile(r"^\s*[*-]\s+(.+?)\s+(https?://.*)$")
@@ -77,14 +78,18 @@ def candidates(url):
 
 
 def discover(url):
-    tried = set()
+    tried, start = set(), time.monotonic()
     for c in candidates(url):
         if c in tried:
             continue
+        if time.monotonic() - start > BLOG_BUDGET:
+            break
         tried.add(c)
         try:
             if parse(c):
                 return c
+        except (requests.ConnectionError, requests.Timeout):
+            break  # host is down or blocking us; more guesses won't help
         except Exception:
             continue
     return None
@@ -152,7 +157,7 @@ def main():
     t0 = time.time()
     print(f"Fetching {len(sources)} blogs ({len(feeds)} feeds cached)", flush=True)
     print("::group::Fetching blogs", flush=True)
-    with cf.ThreadPoolExecutor(16) as ex:
+    with cf.ThreadPoolExecutor(32) as ex:
         futs = [ex.submit(work, s, feeds) for s in sources]
         for n, fut in enumerate(cf.as_completed(futs), 1):
             st, posts, fu = fut.result()
