@@ -503,6 +503,24 @@ def main():
             res = f"{len(posts)} posts via {st['method']}" if st["ok"] else f"FAILED: {st.get('error')}"
             print(f"[{n}/{len(sources)}] {st['name']} - {res}", flush=True)
     print("::endgroup::", flush=True)
+
+    # Second pass: the feed service rate-limits bursts, so retry what failed one at a time.
+    failed = [st for st in statuses if not st["ok"]]
+    if failed:
+        print(f"::group::Second pass for {len(failed)} failed blogs (slow, one at a time)", flush=True)
+        for st in failed:
+            time.sleep(1.5)
+            _tl.diag = []
+            try:
+                posts, fid = feedly_posts(st["url"], st["name"], overrides, directory)
+            except Exception as ex:
+                print(f"  still failing: {st['name']} - {str(ex)[:90]}", flush=True)
+                continue
+            st.update(ok=True, method="feed-service", feed=fid, count=len(posts))
+            st.pop("error", None)
+            fetched += posts
+            print(f"  recovered: {st['name']} - {len(posts)} posts", flush=True)
+        print("::endgroup::", flush=True)
     for st in sorted(statuses, key=lambda x: x["name"]):
         if not st["ok"]:
             print(f"::warning title=No feed for {st['name']}::{st.get('error')} ({st['url']})", flush=True)
