@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blog Radar</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1c1c1a;--mute:#6b6b66;--line:#e4e4df;--acc:#2f5fd0;--new:#d9480f}
+@media(prefers-color-scheme:dark){:root{--bg:#161615;--card:#1f1f1d;--ink:#ecece8;--mute:#9a9a93;--line:#333330;--acc:#7aa2ff;--new:#ff9462}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px}
+.wrap{max-width:860px;margin:0 auto}
+h1{font-size:18px;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+h1 small{font-weight:400;color:var(--mute);font-size:12px}
+.bar{display:flex;gap:8px;flex-wrap:wrap}
+input,select,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+input[type=search]{flex:1;min-width:160px}
+button{cursor:pointer}button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+main{padding:12px 16px 60px}
+.day{margin:20px 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.post{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0}
+.post.read{opacity:.55}
+.meta{font-size:12px;color:var(--mute);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.badge{background:var(--new);color:#fff;border-radius:4px;padding:0 5px;font-weight:600}
+.post a.t{color:var(--ink);font-weight:600;font-size:16px;text-decoration:none}
+.post a.t:hover{color:var(--acc)}
+.sum{color:var(--mute);margin:4px 0 8px}
+.acts{display:flex;gap:6px}.acts button{font-size:12px;padding:2px 8px}
+.empty{color:var(--mute);text-align:center;padding:40px}
+details{margin-top:30px;color:var(--mute);font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Blog Radar <small id="stamp"></small></h1>
+<div class="bar">
+<input type="search" id="q" placeholder="Search titles & summaries…">
+<select id="src"><option value="">All blogs</option></select>
+<select id="range"><option value="1">Last day</option><option value="7" selected>Last 7 days</option><option value="30">Last 30 days</option><option value="0">Everything</option></select>
+<button id="fNew" title="Posts first seen since your last visit">New</button>
+<button id="fUnread">Unread</button>
+<button id="fSaved">Saved</button>
+<button id="markAll">Mark visible read</button>
+</div></div></header>
+<main><div class="wrap">
+<div id="list"></div>
+<details><summary>Blogs without a working feed</summary><div id="broken"></div></details>
+</div></main>
+<script>
+const $=s=>document.querySelector(s), LS=k=>JSON.parse(localStorage.getItem(k)||'{}');
+let read=LS('br.read'), saved=LS('br.saved'), posts=[], f={new:false,unread:false,saved:false};
+const lastVisit=+localStorage.getItem('br.visit')||0;
+const save=()=>{localStorage.setItem('br.read',JSON.stringify(read));localStorage.setItem('br.saved',JSON.stringify(saved))};
+const ago=d=>{const s=(Date.now()-d)/864e5;return s<1?'today':s<2?'yesterday':Math.floor(s)+'d ago'};
+const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function render(){
+  const q=$('#q').value.toLowerCase(), src=$('#src').value, days=+$('#range').value;
+  const cut=days?Date.now()-days*864e5:0;
+  const vis=posts.filter(p=>p.t>=cut&&(!src||p.source===src)&&(!q||(p.title+p.summary+p.source).toLowerCase().includes(q))
+    &&(!f.new||p.seen>lastVisit)&&(!f.unread||!read[p.id])&&(!f.saved||saved[p.id]));
+  let html='',day='';
+  for(const p of vis){
+    const d=new Date(p.t).toDateString();
+    if(d!==day){day=d;html+=`<div class="day">${d}</div>`}
+    html+=`<div class="post ${read[p.id]?'read':''}" data-id="${esc(p.id)}">
+      <div class="meta">${p.seen>lastVisit&&lastVisit?'<span class="badge">NEW</span>':''}<b>${esc(p.source)}</b><span>${ago(p.t)}</span></div>
+      <a class="t" href="${esc(p.id)}" target="_blank" rel="noopener">${esc(p.title)}</a>
+      <div class="sum">${esc(p.summary)}</div>
+      <div class="acts"><button data-a="read">${read[p.id]?'Mark unread':'Mark read'}</button><button data-a="save">${saved[p.id]?'★ Saved':'☆ Save'}</button></div></div>`;
+  }
+  $('#list').innerHTML=html||'<div class="empty">Nothing here. Try a wider date range.</div>';
+  $('#list')._vis=vis;
+}
+$('#list').addEventListener('click',e=>{
+  const post=e.target.closest('.post');if(!post)return;const id=post.dataset.id,a=e.target.dataset.a;
+  if(a==='read')read[id]?delete read[id]:read[id]=1;
+  else if(a==='save')saved[id]?delete saved[id]:saved[id]=1;
+  else if(e.target.classList.contains('t'))read[id]=1;else return;
+  save();render();
+});
+$('#markAll').onclick=()=>{$('#list')._vis.forEach(p=>read[p.id]=1);save();render()};
+for(const [id,k] of [['fNew','new'],['fUnread','unread'],['fSaved','saved']])
+  $('#'+id).onclick=e=>{f[k]=!f[k];e.target.classList.toggle('on',f[k]);render()};
+['q','src','range'].forEach(i=>$('#'+i).addEventListener('input',render));
+Promise.all([fetch('data/posts.json').then(r=>r.json()),fetch('data/status.json').then(r=>r.json())]).then(([d,s])=>{
+  posts=d.posts.map(p=>({...p,t:Date.parse(p.published||p.first_seen),seen:Date.parse(p.first_seen)}));
+  posts.sort((a,b)=>b.t-a.t);
+  [...new Set(posts.map(p=>p.source))].sort().forEach(n=>$('#src').add(new Option(n,n)));
+  const ok=s.sources.filter(x=>x.ok).length;
+  $('#stamp').textContent=`updated ${new Date(d.generated).toLocaleString()} · ${ok}/${s.sources.length} blogs`;
+  $('#broken').innerHTML=s.sources.filter(x=>!x.ok).map(x=>`<div><a href="${esc(x.url)}">${esc(x.name)}</a> — ${esc(x.error||'')}</div>`).join('')||'None 🎉';
+  render();
+  localStorage.setItem('br.visit',Date.now()); // next visit's "New" = posts first seen after this
+});
+</script>
+</body>
+</html>
