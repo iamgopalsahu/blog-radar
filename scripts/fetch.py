@@ -331,7 +331,7 @@ def scrape(url, name, known):
     links = listing_links(r.text, r.url)[:MAX_SCRAPED]
     if len(links) < 2:
         raise ValueError(f"no post links found on page ({diag_summary()})")
-    posts = []
+    posts, undated, fetched = [], 0, 0
     for link in links:
         prev = known.get(link)
         if prev and prev.get("published"):  # already have its date; no need to fetch again
@@ -343,12 +343,14 @@ def scrape(url, name, known):
             title, desc, d = post_page(link)
         except Exception:
             continue
+        fetched += 1
         if not title or not d:  # a post we can't date can't be tagged; likely not a real post
+            undated += 1
             continue
         posts.append({"id": link, "source": name, "title": clean(title, 200), "summary": clean(desc),
                       "published": d.isoformat()})
     if len(posts) < 2:
-        raise ValueError(f"fewer than 2 dated posts found ({diag_summary()})")
+        raise ValueError(f"fewer than 2 dated posts found ({len(links)} links, {fetched} pages read, {undated} without a date)")
     return posts
 
 
@@ -358,28 +360,51 @@ FEEDLY = "https://cloud.feedly.com/v3"
 _feedly_slots = threading.Semaphore(3)  # be gentle: at most 3 concurrent requests
 
 
-def feedly_posts(url, name):
+def _feedly_stream(feed_id):
+    with _feedly_slots:
+        r = get(f"{FEEDLY}/streams/contents?count={MAX_PER_BLOG}&streamId={requests.utils.quote(feed_id, safe='')}")
+    r.raise_for_status()
+    return r.json().get("items", [])
+
+
+def feedly_posts(url, name, overrides, directory):
     """For blogs that block GitHub's servers: read their feed through Feedly's public API, whose
     servers (not ours) fetch the blog. Returns posts with the publisher's own dates."""
     p = urlparse(url)
     host = p.netloc.lower()
+    ids = []
     if host.endswith("medium.com") and (host != "medium.com" or p.path.strip("/")):
-        feed_id = f"feed/https://medium.com/feed/{p.path.strip('/')}" if host == "medium.com" else f"feed/https://{host}/feed"
+        ids.append(f"feed/https://medium.com/feed/{p.path.strip('/')}" if host == "medium.com" else f"feed/https://{host}/feed")
     else:
-        with _feedly_slots:
-            r = get(f"{FEEDLY}/search/feeds?count=8&query={requests.utils.quote(url, safe='')}")
-        r.raise_for_status()
-        res = r.json().get("results", [])
-        want = site_key(host)
-        res = [x for x in res if want in (x.get("website") or x.get("feedId", "")).lower()] or []
-        if not res:
-            raise ValueError("feed service knows no feed for this site")
-        feed_id = max(res, key=lambda x: x.get("lastUpdated") or 0)["feedId"]
-    with _feedly_slots:
-        r = get(f"{FEEDLY}/streams/contents?count={MAX_PER_BLOG}&streamId={requests.utils.quote(feed_id, safe='')}")
-    r.raise_for_status()
+        try:
+            with _feedly_slots:
+                r = get(f"{FEEDLY}/search/feeds?count=8&query={requests.utils.quote(url, safe='')}")
+            r.raise_for_status()
+            want = site_key(host)
+            res = [x for x in r.json().get("results", []) if want in (x.get("website") or x.get("feedId", "")).lower()]
+            ids += [x["feedId"] for x in sorted(res, key=lambda x: -(x.get("lastUpdated") or 0))[:2]]
+        except Exception:
+            pass
+        # Search found nothing: hand Feedly likely feed URLs and let its servers try them.
+        base = url if url.endswith("/") else url + "/"
+        guesses = [overrides.get(url), directory_feed(url, directory)] + [urljoin(base, c) for c in COMMON[:5]]
+        ids += [f"feed/{g}" for g in guesses if g]
+    items, feed_id, tried = [], None, set()
+    for fid in ids:
+        if fid in tried:
+            continue
+        tried.add(fid)
+        try:
+            items = _feedly_stream(fid)
+        except Exception:
+            continue
+        if items:
+            feed_id = fid
+            break
+    if not items:
+        raise ValueError(f"feed service has no feed for this site (tried {len(tried)})")
     posts = []
-    for it in r.json().get("items", []):
+    for it in items:
         link = it.get("canonicalUrl") or (it.get("alternate") or [{}])[0].get("href")
         ms = it.get("published")
         if not link or not ms:
@@ -388,8 +413,8 @@ def feedly_posts(url, name):
         body = (it.get("summary") or it.get("content") or {}).get("content", "")
         posts.append({"id": link, "source": name, "title": clean(it.get("title"), 200) or link,
                       "summary": clean(body), "published": d.isoformat() if d else None})
-    if len(posts) < 1:
-        raise ValueError("feed service returned no posts")
+    if not posts:
+        raise ValueError("feed service returned no dated posts")
     return posts, feed_id
 
 
@@ -438,7 +463,7 @@ def work(src, feeds, overrides, directory, known):
         except Exception as ex:
             scrape_err = str(ex)[:90]
         try:
-            posts, fid = feedly_posts(url, name)
+            posts, fid = feedly_posts(url, name, overrides, directory)
             st.update(ok=True, method="feed-service", feed=fid, count=len(posts))
             return st, posts, None
         except Exception as ex:
