@@ -1,21 +1,357 @@
 {
-"generated": "2026-12-19T10:59:27.108876+00:00",
+"generated": "2026-12-20T11:03:26.193626+00:00",
 "posts": [
+{
+"id": "https://news.ycombinator.com/item?id=50975483",
+"source": "Algolia",
+"title": "Show HN: SnapVerto – on-device OCR translator for screenshots and camera text",
+"summary": "",
+"published": "2026-12-20T10:50:21+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975462",
+"source": "Algolia",
+"title": "Show HN: PokeSuite – Free Pokémon randomizer, 3D pack simulator and spin wheel",
+"summary": "",
+"published": "2026-12-20T10:45:35+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975461",
+"source": "Algolia",
+"title": "Manjul Bhargava: What Is the Birch and Swinnerton-Dyer Conjecture? [video]",
+"summary": "",
+"published": "2026-12-20T10:45:04+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975459",
+"source": "Algolia",
+"title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+"summary": "",
+"published": "2026-12-20T10:44:30+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975457",
+"source": "Algolia",
+"title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+"summary": "",
+"published": "2026-12-20T10:44:11+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975447",
+"source": "Algolia",
+"title": "Why Developers Stopped Using Soap [video]",
+"summary": "",
+"published": "2026-12-20T10:43:01+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975418",
+"source": "Algolia",
+"title": "I built a Smart TV Remote app for Android – looking for brutally honest feedback",
+"summary": "",
+"published": "2026-12-20T10:39:54+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975403",
+"source": "Algolia",
+"title": "TestGuru Achieved 2.0 GHz (500 ps Clock Period) on picorv32",
+"summary": "",
+"published": "2026-12-20T10:36:57+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975400",
+"source": "Algolia",
+"title": "Quantum Computing as a Future Career",
+"summary": "Hello! I was thinking of doing Masters in QST. But I am not sure if the future for it is good enough, although the job trends show increase. I am not sure if it would be sustained.I have genuine interest in the field, although I come from a SWE background and have intermediate…",
+"published": "2026-12-20T10:36:39+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975399",
+"source": "Algolia",
+"title": "Show HN: I built a narrative game about running a thrift shop in early 2000s",
+"summary": "We use optical illusion-style puzzles to reflect the characters’ psychology.",
+"published": "2026-12-20T10:36:39+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975389",
+"source": "Algolia",
+"title": "Decompiling My First PlayStation Game",
+"summary": "",
+"published": "2026-12-20T10:35:25+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975388",
+"source": "Algolia",
+"title": "Model Checking GenServers with Lynx",
+"summary": "",
+"published": "2026-12-20T10:35:11+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975384",
+"source": "Algolia",
+"title": "Chinese Researcher Stirs Encryption Fears with Claim of AI Breakthrough",
+"summary": "",
+"published": "2026-12-20T10:34:49+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975381",
+"source": "Algolia",
+"title": "Rushing Toward the AI Wave",
+"summary": "",
+"published": "2026-12-20T10:34:16+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975364",
+"source": "Algolia",
+"title": "After opening up (follow up on \"how and why AI affected my mental health\")",
+"summary": "",
+"published": "2026-12-20T10:32:08+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975347",
+"source": "Algolia",
+"title": "Trump aims to cement lax methane rules for oil and gas",
+"summary": "",
+"published": "2026-12-20T10:30:06+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975333",
+"source": "Algolia",
+"title": "Show HN: Hypura – Run 33.6GB Qwen4 and 48K Gemma4 on 24GB Apple Silicon",
+"summary": "",
+"published": "2026-12-20T10:27:58+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975324",
+"source": "Algolia",
+"title": "AI 10x acceleration in 2027. Why all that hype?",
+"summary": "Why is this article so suddenly everywhere now? AI influencers posting it continuously. I don’t see the full picture",
+"published": "2026-12-20T10:26:03+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975293",
+"source": "Algolia",
+"title": "40C3 – Schedule Calendar",
+"summary": "",
+"published": "2026-12-20T10:20:00+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975289",
+"source": "Algolia",
+"title": "Google confirms sign-in requirement for extensive search results",
+"summary": "",
+"published": "2026-12-20T10:19:42+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975286",
+"source": "Algolia",
+"title": "A programmer is furious Omarchy Linux has packaged his GPL-licensed software",
+"summary": "",
+"published": "2026-12-20T10:19:25+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975282",
+"source": "Algolia",
+"title": "Tern – A Neoterminal for the Electron-Weary",
+"summary": "",
+"published": "2026-12-20T10:19:11+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975274",
+"source": "Algolia",
+"title": "Deloitte says a cyberattack exposed payroll records belonging to 390K employees",
+"summary": "",
+"published": "2026-12-20T10:18:11+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975239",
+"source": "Algolia",
+"title": "Ganymede-flow-CLI for controlled agentic flows",
+"summary": "",
+"published": "2026-12-20T10:11:39+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975228",
+"source": "Algolia",
+"title": "PaperSign – Self-hosted document signing",
+"summary": "",
+"published": "2026-12-20T10:10:32+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975226",
+"source": "Algolia",
+"title": "Anthropic GDPR Toolkit",
+"summary": "",
+"published": "2026-12-20T10:10:13+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975211",
+"source": "Algolia",
+"title": "No Thanks",
+"summary": "",
+"published": "2026-12-20T10:06:38+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975210",
+"source": "Algolia",
+"title": "Building a DVD Player for the Sega Genesis [video]",
+"summary": "",
+"published": "2026-12-20T10:06:31+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975202",
+"source": "Algolia",
+"title": "Kottke – The Best Books of 2026",
+"summary": "",
+"published": "2026-12-20T10:04:35+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=50975194",
+"source": "Algolia",
+"title": "Civilization Is Forgetting What It Is For",
+"summary": "",
+"published": "2026-12-20T10:01:59+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day",
+"source": "Wix",
+"title": "How We Made Millions of Wix Businesses Discoverable by AI Agents in a Single Day",
+"summary": "Building the Web Ready for AI Agents  AI agents can write code, analyze data, and solve complex problems. But ask one to book a service, reorder supplies, or manage an account on your behalf, and suddenly it's back to clicking buttons, filling out forms, and hoping the website…",
+"published": "2026-12-20T08:29:22.245000+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/teamwork/page-led-meetings#comment-36180",
+"source": "Atlassian",
+"title": "Comment on New research: better meetings start with a page by Meetings That Change Nothing: A Communication Audit",
+"summary": "[…] Team Anywhere Lab (2024). Research on page-led meetings and meeting outcomes. Survey of 5,000 knowledge […]",
+"published": "2026-12-20T07:21:31+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/how-we-build/disrupting-contagious-interview#comment-36179",
+"source": "Atlassian",
+"title": "Comment on From fake interviews to malicious repositories: Disrupting Contagious Interview by Redis Breach: Do You Need to Change Your Signing Key? - Howto.co.ug",
+"summary": "[…] this to fake job interview scams. I found no source that does. Atlassian’s write-up on the Contagious Interview campaign is a separate topic, though still useful reading for […]",
+"published": "2026-12-20T06:11:00+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/how-we-build/the-future-of-product-craft#comment-36178",
+"source": "Atlassian",
+"title": "Comment on The future of product craft: Why AI-native PMs build better products, not just work faster by Ten 2027 Predictions for AI and Product Management - Concepts and Beyond",
+"summary": "[…] points measure output, and AI has made output cheap. Atlassian’s State of Teams 2026 report calls the result an “AI fragmentation tax”: each person moves faster with AI while […]",
+"published": "2026-12-20T06:02:25+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+"source": "Simon Willison",
+"title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+"summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and…",
+"published": "2026-12-19T23:56:01+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/loom/increase-sales-with-video#comment-36177",
+"source": "Atlassian",
+"title": "Comment on How Qwilr Increased Sales Conversions By Up to 57% Using Loom by The B2B Video Playbook: Build Trust When Competitors Won't Record",
+"summary": "[…] follow-ups, and LinkedIn. Tools like Loom and Vidyard make recording and sharing effortless. Loom’s case study with Qwilr showed a 37 to 57% increase in sales conversions when video was added to […]",
+"published": "2026-12-19T23:47:59+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+"source": "Simon Willison",
+"title": "Quoting Maciej Cegłowski",
+"summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while…",
+"published": "2026-12-19T21:53:24+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/company-news/ai-sdlc#comment-36176",
+"source": "Atlassian",
+"title": "Comment on How we’re evolving Jira for AI-native software development by Atlassian AI Agents: Scaling Software Development Across 6,000 Engineers",
+"summary": "[…] Atlassian — How We’re Evolving Jira for AI-Native Software Development. […]",
+"published": "2026-12-19T20:35:09+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
 {
 "id": "https://status.coinbase.com/incidents/d7bz6flf43zy",
 "source": "Coinbase",
 "title": "Scheduled Maintenance - Coinbase Developer Platform Payments",
-"summary": "THIS IS A SCHEDULED EVENT Dec 19 , 07:00 - 11:00 PST Dec 18 , 14:52 PST Scheduled - Coinbase Developer Platform Payments services are set to undergo maintenance on Saturday, December 19th at approximately 7:00 AM PT. Onramp and Offramp may experience degraded performance during…",
-"published": "2026-12-19T15:00:00+00:00",
+"summary": "Dec 19 , 11:40 PST Completed - The scheduled maintenance has been completed. Dec 19 , 11:40 PST Verifying - Verification is currently underway for the maintenance items. Dec 19 , 08:46 PST Update - Update: Transfers API are also impacted by this maintenance and may experience…",
+"published": "2026-12-19T19:40:54+00:00",
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
 },
 {
 "id": "https://status.coinbase.com/incidents/djgtrkkpk9mt",
 "source": "Coinbase",
 "title": "Scheduled Maintenance: Coinbase.com",
-"summary": "THIS IS A SCHEDULED EVENT Dec 19 , 07:00 - 11:00 PST Nov 25 , 08:49 PST Scheduled - Coinbase will undergo scheduled maintenance at approximately 7:00 AM PT / 10:00 AM ET on Saturday, December 19th. We expect this to take up to four hours; however, the estimated duration is…",
-"published": "2026-12-19T15:00:00+00:00",
+"summary": "Dec 19 , 11:14 PST Update - Scheduled maintenance is still in progress. We will provide updates as necessary. Dec 19 , 11:13 PST Update - Scheduled maintenance is still in progress. We will provide updates as necessary. Dec 19 , 07:18 PST In progress - Our scheduled maintenance…",
+"published": "2026-12-19T19:14:22+00:00",
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+"source": "LangChain",
+"title": "Patterns for building persistent agents",
+"summary": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
+"published": "2026-12-19T17:04:47+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
+"source": "ByteByteGo",
+"title": "EP237: Top AI Lab Model Families",
+"summary": "Every top AI lab now offers a family of models, and most of them go beyond text.",
+"published": "2026-12-19T16:31:17+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+"source": "Sebastian Raschka",
+"title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+"summary": "December 2026 LLM Research Roundup",
+"published": "2026-12-19T12:51:30+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+"source": "Netflix",
+"title": "Generative Recommendation at Netflix with Semantic IDs",
+"summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly released show arrives with a synopsis, a cast, and…",
+"published": "2026-12-19T11:16:31+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
 },
 {
 "id": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
@@ -274,12 +610,28 @@
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
 },
 {
+"id": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+"source": "Vercel",
+"title": "Muse Glimmer 1.5 now available on AI Gateway",
+"summary": "Muse Glimmer 1.5 from Meta is now available on AI Gateway. It is a 30B dense open-weight model that improves on Muse Glimmer 1.0 at coding and multi-step agentic tasks, with shorter reasoning traces and fewer tool calls. The context window grows from 131K to 1M tokens, and video…",
+"published": "2026-12-19T00:00:00+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
 "id": "https://www.confluent.io/blog/introducing-lightning-tables/",
 "source": "Confluent",
 "title": "Introducing Lightning Tables: Just Ask the Stream",
 "summary": "Discover Lightning Tables, a managed serving layer that turns Kafka topics into read-only tables with new data queryable in 100 ms, powering real-time AI agents and apps without a second serving database.",
 "published": "2026-12-18T23:38:31+00:00",
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://careersatdoordash.com/blog/reliable-engineering-systems-intern-projects/",
+"source": "Doordash",
+"title": "2026 Summer Engineering Intern Projects – Part Two",
+"summary": ".wp-block-image.aligncenter,.wp-block-image .aligncenter{margin-left:auto!important;margin-right:auto!important;text-align:center} .wp-block-image.aligncenter img{display:block;margin-left:auto!important;margin-right:auto!important} .wp-block-image figcaption,.wp-block-table…",
+"published": "2026-12-18T23:19:08+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
 },
 {
 "id": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
@@ -304,6 +656,14 @@
 "summary": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you can also use this squid post to talk about the security…",
 "published": "2026-12-18T22:03:46+00:00",
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://careersatdoordash.com/blog/how-doordash-uses-uncertainty-to-build-better-eta-windows/",
+"source": "Doordash",
+"title": "How DoorDash Uses Uncertainty to Build Better ETA Windows",
+"summary": ".wp-block-image.aligncenter{text-align:center!important;margin-left:auto!important;margin-right:auto!important}.wp-block-image.aligncenter img{display:block!important;margin-left:auto!important;margin-right:auto!important}.wp-block-image.aligncenter…",
+"published": "2026-12-18T21:44:59+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
 },
 {
 "id": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
@@ -2421,7 +2781,7 @@
 "id": "https://zerodha.tech/projects/",
 "source": "Zerodha",
 "title": "Projects",
-"summary": "Apps libredesk ★ 3757 Go Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. GNU Affero General Public License v3.0 Last updated on December 12, 2026 oore ★ 31 Rust Self-hosted, Flutter-first mobile CI and…",
+"summary": "Apps libredesk ★ 5480 Go Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. GNU Affero General Public License v3.0 Last updated on December 19, 2026 whatomate ★ 1816 Go Whatomate is an open-source WhatsApp…",
 "published": null,
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
@@ -3152,6 +3512,14 @@
 "summary": "r aven-1 from LangChain is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results. With a 5M-token…",
 "published": "2026-12-18T00:00:00+00:00",
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+"source": "Vercel",
+"title": "Kling 4.5 Preview now available on AI Gateway",
+"summary": "Kling 4.5 Preview from Kling AI is now available on AI Gateway. It is an early release of Kling 4.5 that generates video with native audio from a text prompt, a first frame, or a first and last frame. Clips run from 3 to 45 seconds at 24 frames per second, in 1080p or as…",
+"published": "2026-12-18T00:00:00+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
 },
 {
 "id": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
@@ -17618,6 +17986,14 @@
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
+"id": "https://www.splunk.com/en_us/blog/observability/scaling-enterprise-observability-with-the-splunk-opentelemetry-collector.html",
+"source": "Splunk",
+"title": "Scaling Enterprise Observability with the Splunk OpenTelemetry Collector | Splunk",
+"summary": "The Splunk Distribution of the OpenTelemetry Collector provides a common, open-standard way to collect, process, and route telemetry across those systems.",
+"published": "2026-10-30T00:00:00+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
 "id": "https://engineering.zalando.com/posts/2026/10/upgrading-mlflow-pipelines.html",
 "source": "Zalando",
 "title": "Upgrading MLflow Pipelines Across a Python Version Boundary",
@@ -21106,6 +21482,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://www.etsy.com/codeascraft/that-which-we-can-do-sustainability-in-a-world-of-ai?_=1797754384421&utm_source=OpenGraph&utm_medium=PageTools&utm_campaign=Share",
+"source": "Etsy",
+"title": "That Which We CAN Do: Sustainability in a World of AI",
+"summary": "As computing use grows, so does its environmental footprint. While hardware and software have become significantly more efficient, AI demand is growing even faster, outpacing those efficiency gains and increasing the overall environmental impact of computing. What’s more,…",
+"published": "2026-09-29T13:25:10+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
 "id": "https://dropbox.tech/machine-learning/evolving-calendar-assistant-reclaim-to-be-ai-native",
 "source": "Dropbox",
 "title": "Evolving our calendar assistant Reclaim to be AI-native without starting over",
@@ -23759,22 +24143,6 @@
 "title": "How Claude Watermarks AI-Generated Text",
 "summary": "A 48-minute video walkthrough of token sampling, watermark detection, and removal",
 "published": "2026-08-22T11:11:39+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://www.heroku.com/blog/fine-grained-access-control-now-available-all-customers/",
-"source": "Heroku",
-"title": "Fine-Grained Access Control Now Available for All Heroku Customers",
-"summary": "Fine-Grained Access Controls is now available to all Heroku customers. Heroku’s legacy system gave you predefined roles like admin, member, or collaborator, each with a fixed bundle of permissions. It replaces that system with fine-grained roles like view, deploy, operate, and…",
-"published": "2026-08-21T17:07:29+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://tech.olx.com/does-it-matter-how-you-feed-an-agent-its-context-ee1519586520?source=rss----761b019b483f---4",
-"source": "OLX",
-"title": "Does it matter how you feed an agent its context?",
-"summary": "I gave a coding agent the same job four different ways and measured what each cost. The packaging barely mattered, but something else did. At OLX, we’ve been pushing to get AI tools into everyday engineering work. This has enabled us to have faster delivery and better test…",
-"published": "2026-08-21T13:36:56+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 }
 ]
