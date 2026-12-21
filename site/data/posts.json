@@ -1,6 +1,166 @@
 {
-"generated": "2026-12-20T11:03:26.193626+00:00",
+"generated": "2026-12-21T13:18:47.999395+00:00",
 "posts": [
+{
+"id": "https://www.atlassian.com/blog/teamwork/daci-method-for-better-project-decisions#comment-36203",
+"source": "Atlassian",
+"title": "Comment on The DACI method: how to make better decisions during projects by Como documentar decisões em equipes remotas para não repetir a mesma conversa - Agente Home Office",
+"summary": "[…] https://www.atlassian.com/blog/teamwork/daci-method-for-better-project-decisions […]",
+"published": "2026-12-21T12:48:43+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/teamwork/more-meaningful-meetings#comment-36202",
+"source": "Atlassian",
+"title": "Comment on A Trello manager’s guide to more meaningful meetings by Como fazer uma retrospectiva remota que termina com uma melhoria testável - Agente Home Office",
+"summary": "[…] https://www.atlassian.com/blog/teamwork/more-meaningful-meetings […]",
+"published": "2026-12-21T12:48:21+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/company-news/expanded-usage-based-pricing#comment-36201",
+"source": "Atlassian",
+"title": "Comment on Atlassian’s usage-based pricing: AI value with predictability and control by Atlassian Usage-Based Pricing: Rovo Credits and Limits",
+"summary": "[…] announced the change on September 1, 2026. Allowance limits and billing took effect on December 3. The model adds a usage layer on top of […]",
+"published": "2026-12-21T12:20:06+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://isc.sans.edu/diary/rss/33644",
+"source": "SANS Internet Storm Center",
+"title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
+"summary": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
+"published": "2026-12-21T12:07:47+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+"source": "Bruce Schneier",
+"title": "Meta Spies on Muse Conversations",
+"summary": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps,…",
+"published": "2026-12-21T12:02:10+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://blog.jetbrains.com/platform/2026/12/jetbrains-focus-what-changes-for-intellij-platform-plugin-developers/",
+"source": "JetBrains",
+"title": "JetBrains Focus: What Changes for IntelliJ Platform Plugin Developers",
+"summary": "In a recent general announcement, we introduced our plans for JetBrains Focus, a new desktop IDE built on the IntelliJ Platform. For years, users have asked us for a more responsive IDE and a way to work across multiple projects without opening a separate IDE for each. Those…",
+"published": "2026-12-21T11:56:19+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://securelist.com/structured-approach-to-siem-operations/122372/",
+"source": "Kaspersky Securelist",
+"title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
+"summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
+"published": "2026-12-21T10:00:34+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/loom/how-to-get-your-team-unstuck-from-constant-miscommunication#comment-36200",
+"source": "Atlassian",
+"title": "Comment on How to get your team unstuck from constant miscommunication by DISC Assessment: The Four Styles Every Leader Should Know - Chief Growth Partners",
+"summary": "[…] Misunderstandings are expensive. In a survey of 7,000 knowledge workers, 80% said that in the past month they’d spent time on work that was unnecessary or had to be redone because they misread a written message. More than one in four said they’ve wanted to quit after a…",
+"published": "2026-12-21T07:11:30+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+"source": "Vercel",
+"title": "BotID checks now include reason categories",
+"summary": "Vercel BotID now returns reason categories to help you investigate suspected bot traffic and troubleshoot unexpected blocks. Categories include ChallengeFailed , AutomationDetected , and VerifiedBot . Reason categories are available on Priority projects . You can access reason…",
+"published": "2026-12-21T07:00:00+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/teamwork/5-minute-team-building-activities-for-virtual-teams#comment-36199",
+"source": "Atlassian",
+"title": "Comment on 5-minute team building activities for virtual and hybrid squads by 5-Minute Team Building Activities Virtual - Upskill to Own",
+"summary": "[…] team-building games can range from fun icebreakers to creative challenges. Show and tell activities or virtual drawing contests are examples of games that require only a few minutes but […]",
+"published": "2026-12-21T05:52:58+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://isc.sans.edu/diary/rss/33642",
+"source": "SANS Internet Storm Center",
+"title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+"summary": "",
+"published": "2026-12-21T02:05:17+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://eng.lyft.com/time-series-or-deep-learning-real-time-forecasting-at-lyft-josh-xi-on-mlops-community-79ffa5239709?source=rss----25cd379abb8---4",
+"source": "Lyft",
+"title": "Time series vs. deep learning: how Lyft picks models for real-time forecasts",
+"summary": "Marketplace data scientist Josh Xi compares classic time series models with deep neural networks for the forecasts behind Lyft pricing and driver incentives. Lyft’s pricing and driver incentives depend on forecasts of what the marketplace will look like in the next few minutes.…",
+"published": "2026-12-21T01:27:12+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://eng.lyft.com/how-lyft-builds-ml-features-in-real-time-rakesh-kumar-on-mlops-community-521922ab7c57?source=rss----25cd379abb8---4",
+"source": "Lyft",
+"title": "Every minute counts: inside Lyft’s real-time ML feature pipeline",
+"summary": "Senior Staff Software Engineer Rakesh Kumar walks through how Lyft keeps marketplace data fresh to the minute for its ML models. Pricing, ETAs and matching all depend on what is happening in the marketplace right now. Data that is even a few minutes old can lead to worse…",
+"published": "2026-12-21T01:26:00+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://eng.lyft.com/what-its-really-like-to-do-data-science-on-lyft-s-driver-team-desmond-chan-on-mavens-of-data-bf431e5470c9?source=rss----25cd379abb8---4",
+"source": "Lyft",
+"title": "Inside Lyft’s Driver team: data science where time and place are everything",
+"summary": "Data science manager Desmond Chan talks candidly about building data products when location and time are at the center of everything. Every Lyft ride happens at a specific place and a specific time. That makes the data behind the driver experience hard to work with, and it…",
+"published": "2026-12-21T01:24:26+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4",
+"source": "Lyft",
+"title": "Why Lyft lets domain experts, not just engineers, build its AI agents",
+"summary": "ML Engineer Akshay Sharma and Staff Applied Scientist Nick Ung explain how Lyft lets non-engineers build customer-facing AI agents safely. The people who understand customer problems best are often support and product experts, not engineers. Lyft built a platform so they can…",
+"published": "2026-12-21T01:18:59+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://eng.lyft.com/sparse-data-doesnt-mean-sparse-value-lyft-pricing-on-the-analytics-power-hour-930724add57a?source=rss----25cd379abb8---4",
+"source": "Lyft",
+"title": "How Lyft turns sparse data into accurate pricing for every ride",
+"summary": "Senior Applied Scientist Alban Zammit explains how Lyft predicts demand for very specific places and times, and how that keeps drivers out of the “wild goose chase.” When Lyft’s pricing model misjudges how many riders will request in one spot, drivers get pulled from farther…",
+"published": "2026-12-21T01:00:19+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://zendesk.engineering/one-mcp-for-every-zendesk-account-d737dd0328a9?source=rss----a88376ea904a---4",
+"source": "Zendesk",
+"title": "One MCP for every Zendesk account",
+"summary": "Zendesk accounts have subdomains. If you’re setting up an AI application yourself, you’ll configure that connection in Zendesk, and eventually point your agent at https://<your-subdomain>.zendesk.com/mcp for a Model Context Protocol (MCP) connection. However, if you’re starting…",
+"published": "2026-12-20T23:01:02+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+"source": "Simon Willison",
+"title": "The Web Component (Datasette Advent Day 20)",
+"summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an…",
+"published": "2026-12-20T22:50:17+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://lethain.com/2026-in-review/",
+"source": "Will Larson (Irrational Exuberance)",
+"title": "2026 in review.",
+"summary": "This has been the most chaotic year professionally in recent memory for me,\nand I’ve learned more this year than I have in some three- or four-\nyear stretches earlier in my career. It’s also been a good family year.\nThese are my notes. Previously: 2025 , 2024 , 2023 , 2022 ,…",
+"published": "2026-12-20T15:00:00+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://lethain.com/eval-eng-perf-2026/",
+"source": "Will Larson (Irrational Exuberance)",
+"title": "Has evaluating engineering performance changed in 2026?",
+"summary": "Part of my recent talk at Linear Orbit ,\nabout everything that hasn’t changed in the past few years, focuses\non the many times I’ve had to relearn practices and tools over the course\nof my career.\nAn attendee earlier in their career sent me a follow-up question that flips the…",
+"published": "2026-12-20T13:00:00+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
 {
 "id": "https://news.ycombinator.com/item?id=50975483",
 "source": "Algolia",
@@ -306,19 +466,19 @@
 "first_seen": "2026-12-20T11:03:26.193626+00:00"
 },
 {
+"id": "https://status.coinbase.com/incidents/djgtrkkpk9mt",
+"source": "Coinbase",
+"title": "Scheduled Maintenance: Coinbase.com",
+"summary": "Dec 19 , 11:43 PST Completed - The scheduled maintenance has been completed. Dec 19 , 11:37 PST Update - The scheduled maintenance is complete, and affected services have been restored. Transactions delayed during the maintenance will continue to process. Thank you for your…",
+"published": "2026-12-19T19:43:40+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
 "id": "https://status.coinbase.com/incidents/d7bz6flf43zy",
 "source": "Coinbase",
 "title": "Scheduled Maintenance - Coinbase Developer Platform Payments",
 "summary": "Dec 19 , 11:40 PST Completed - The scheduled maintenance has been completed. Dec 19 , 11:40 PST Verifying - Verification is currently underway for the maintenance items. Dec 19 , 08:46 PST Update - Update: Transfers API are also impacted by this maintenance and may experience…",
 "published": "2026-12-19T19:40:54+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://status.coinbase.com/incidents/djgtrkkpk9mt",
-"source": "Coinbase",
-"title": "Scheduled Maintenance: Coinbase.com",
-"summary": "Dec 19 , 11:14 PST Update - Scheduled maintenance is still in progress. We will provide updates as necessary. Dec 19 , 11:13 PST Update - Scheduled maintenance is still in progress. We will provide updates as necessary. Dec 19 , 07:18 PST In progress - Our scheduled maintenance…",
-"published": "2026-12-19T19:14:22+00:00",
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
 },
 {
@@ -2802,6 +2962,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://juspay.io/blog/payment-orchestration-for-ecommerce",
+"source": "Juspay",
+"title": "Juspay | When Does an E-commerce Store Need Payment Orchestration?",
+"summary": "When does an online store need payment orchestration? Compare payment providers and calculate when a second payment route pays for itself.",
+"published": "2026-12-18T10:08:00+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
 "id": "https://auth0.com/blog/how-personal-agents-sign-in-with-poppy/",
 "source": "Auth0",
 "title": "How Personal Agents Sign In with Poppy",
@@ -4160,6 +4328,14 @@
 "summary": "Ai2 research lead Christopher Clark explains how he ported Molmo 3’s pointing and segmentation heads to vLLM and how inference infrastructure shapes model design.",
 "published": "2026-12-17T08:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://developer.chrome.com/blog/view-transitions-mock?hl=en",
+"source": "Chrome Developers",
+"title": "Polyfill view transitions with view-transitions-mock",
+"summary": "Introducing view-transitions-mock, a non-visual polyfill for Same-Document and Element-Scoped View Transitions",
+"published": "2026-12-17T08:00:00+00:00",
+"first_seen": "2026-12-21T13:18:47.999395+00:00"
 },
 {
 "id": "https://supabase.com/blog/supabase-mcp-now-supports-managed-authorization-in-chatgpt",
@@ -15733,7 +15909,7 @@
 "id": "https://www.aboutamazon.in/news/retail/alexa-for-shopping-amazon-india?utm_source=rss",
 "source": "Amazon India",
 "title": "Meet Alexa for Shopping, your personalised AI assistant on Amazon",
-"summary": "Amazon begins the roll-out of Alexa for Shopping on the Amazon Shopping app and website in India.",
+"summary": "Amazon announces Alexa for Shopping in India, on the Amazon Shopping app and Amazon.in.",
 "published": "2026-11-12T14:56:47+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
@@ -24111,38 +24287,6 @@
 "title": "Thoughts on LLMs",
 "summary": "I am a distributed systems researcher. I mostly read and write about distributed systems and lightweight formal methods. But as my blog definition says, the blog is about \"distributed systems broadly defined and other curiosities\". The last two years, LLMs were unavoidably the…",
 "published": "2026-08-23T18:38:54+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://wandb.ai/ai-team-articles/llm-tracing-tutorial-weave/reports/LLM-tracing-tutorial-Debug-monitor-and-evaluate-an-agent-with-W-B-Weave--VmlldzoxNzc3MzAxMg",
-"source": "Weights & Biases",
-"title": "LLM tracing tutorial: Debug, monitor, and evaluate an agent with W&B Weave",
-"summary": "",
-"published": "2026-08-23T02:36:00+00:00",
-"first_seen": "2026-12-18T11:05:06.637904+00:00"
-},
-{
-"id": "https://forge.coreweave.com/wandb/ai-team-articles/llm-tracing-tutorial-weave/reports/LLM-tracing-tutorial-Debug-monitor-and-evaluate-an-agent-with-W-B-Weave--VmlldzoxNzc3MzAxMg",
-"source": "Weights & Biases",
-"title": "LLM tracing tutorial: Debug, monitor, and evaluate an agent with W&B Weave",
-"summary": "",
-"published": "2026-08-23T02:36:00+00:00",
-"first_seen": "2026-12-18T11:28:16.958407+00:00"
-},
-{
-"id": "https://www.splunk.com/en_us/blog/artificial-intelligence/agent-evaluation-framework.html",
-"source": "Splunk",
-"title": "How to Build an Agent Evaluation Framework for Production AI | Splunk",
-"summary": "Learn how - Production agent evals should track both task outcomes and reasoning paths, then validate the rubric before automating the judge.",
-"published": "2026-08-23T00:00:00+00:00",
-"first_seen": "2026-12-18T11:21:58.422498+00:00"
-},
-{
-"id": "https://magazine.sebastianraschka.com/p/claude-watermarking",
-"source": "Sebastian Raschka",
-"title": "How Claude Watermarks AI-Generated Text",
-"summary": "A 48-minute video walkthrough of token sampling, watermark detection, and removal",
-"published": "2026-08-22T11:11:39+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 }
 ]
