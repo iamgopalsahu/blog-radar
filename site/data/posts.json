@@ -1,6 +1,502 @@
 {
-"generated": "2026-12-21T13:18:47.999395+00:00",
+"generated": "2026-12-22T12:56:09.585441+00:00",
 "posts": [
+{
+"id": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+"source": "Trail of Bits",
+"title": "Escaping the Lean web editor's sandbox",
+"summary": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the…",
+"published": "2026-12-22T12:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+"source": "Kaspersky Securelist",
+"title": "How I taught a fly to detect vishing emails",
+"summary": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.",
+"published": "2026-12-22T08:00:17+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://eng.lyft.com/when-simple-beats-optimal-how-lyft-designs-its-airport-marketplace-7cde95d9e4bb?source=rss----25cd379abb8---4",
+"source": "Lyft",
+"title": "When simple beats optimal: how Lyft designs its airport marketplace",
+"summary": "Staff Data Scientist Arman Jabbari talks about when a simpler solution beats the mathematically best one. Airports are one of the most demanding parts of a rideshare marketplace. Rider and driver experiences have to stay in balance, and every matching choice involves a tradeoff.…",
+"published": "2026-12-22T07:40:38+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://eng.lyft.com/from-bandits-to-production-lessons-from-lyfts-ml-infrastructure-journey-8969771ce6a8?source=rss----25cd379abb8---4",
+"source": "Lyft",
+"title": "From bandits to production: lessons from Lyft’s ML infrastructure journey",
+"summary": "Software engineers Konstantin Gizdarski and Jonas Timmermann explain how Lyft takes reinforcement learning from idea to production. Advanced techniques like reinforcement learning and contextual bandits sound great in a paper. Making them work in a live business is a different…",
+"published": "2026-12-22T07:38:42+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://eng.lyft.com/what-it-takes-to-ship-eta-models-that-30-lyft-services-depend-on-0d0dfe230422?source=rss----25cd379abb8---4",
+"source": "Lyft",
+"title": "What it takes to ship ETA models that 30 Lyft services depend on",
+"summary": "Deeksha Goyal and Michael Sun explain what it takes to change the arrival-time predictions that pricing, matching and riders all rely on. Every Lyft ride starts with an ETA. Pricing, driver matching and the arrival time riders see all depend on it, so a model change has to be…",
+"published": "2026-12-22T07:36:58+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://eng.lyft.com/from-your-eta-to-your-price-the-machine-learning-behind-every-lyft-ride-b0d2f924a224?source=rss----25cd379abb8---4",
+"source": "Lyft",
+"title": "From your ETA to your price: the machine learning behind every Lyft ride",
+"summary": "ML Engineer Rachita Naik explains where machine learning shows up in every Lyft ride, starting with the ETA you see in the app. When you request a Lyft, several ML models are already working: estimating when your driver will arrive, routing the trip and setting the price.…",
+"published": "2026-12-22T07:31:47+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://isc.sans.edu/diary/rss/33648",
+"source": "SANS Internet Storm Center",
+"title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+"summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[1]. The cutoff was first…",
+"published": "2026-12-22T06:48:16+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/",
+"source": "Confluent",
+"title": "Your Business, Always Current: Wherever It Runs",
+"summary": "Your most important systems aren't moving to the cloud. Learn how to build a Streamhouse on Confluent Platform and Private Cloud, and decide what leaves your environment.",
+"published": "2026-12-22T06:31:15+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/",
+"source": "Stackoverflow",
+"title": "Can physics fix your LLM's hallucinations?",
+"summary": "Ryan chats with Kristopher Fuhr, Chief Operating Officer at HeyDonto, and Dr. Reza Nehzati, founder/Chief Science Officer/CTO of HeyDonto, about applying Data Field Theory (DFT) to create a physics-based learning state for AI models.",
+"published": "2026-12-22T05:40:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/ai-at-work/how-amdahls-law-still-applies-to-modern-day-ai-inefficiencies#comment-36214",
+"source": "Atlassian",
+"title": "Comment on How Amdahl’s Law still applies to modern-day AI inefficiencies by AI 编程能把 200 万系统砍到 5 万吗？软件开发成本与交付真相",
+"summary": "[…] 在 2026 年 4 月的一篇分析里提到，大多数团队里 70% 到 90% […]",
+"published": "2026-12-22T04:01:54+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://isc.sans.edu/diary/rss/33646",
+"source": "SANS Internet Storm Center",
+"title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+"summary": "",
+"published": "2026-12-22T02:00:02+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/archives/atlassian_closes_60_million_investment_from_accel_partners#comment-36213",
+"source": "Atlassian",
+"title": "Comment on Atlassian Closes $60 Million Investment from Accel Partners by Startup Booted Fundraising Strategy: 2026 US Founder Guide",
+"summary": "[…] was founded in Sydney in 2002 with about $10,000 of credit card debt. In 2010, it announced a $60 million investment from Accel Partners, stating that the company had been profitable since its inception and had received no outside […]",
+"published": "2026-12-22T00:53:34+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://cohere.com/blog/from-ai-agents-to-human-agency",
+"source": "Cohere",
+"title": "From AI agents to human agency: four trends to watch in 2027",
+"summary": "2026 saw huge advances in AI agents. What will that mean for the future of work, workers, and human agency?",
+"published": "2026-12-22T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/",
+"source": "Snyk",
+"title": "pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing",
+"summary": "A hijacked GitHub account pushed a credential stealer into pymilvus 3.0.6 through the project’s trusted publishing workflow. Here’s how the attack worked, what it targeted, and why bugs in the payload may have stopped data theft.",
+"published": "2026-12-22T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+"source": "Simon Willison",
+"title": "Quoting Artificial Analysis",
+"summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the…",
+"published": "2026-12-21T23:59:32+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+"source": "Simon Willison",
+"title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+"summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free…",
+"published": "2026-12-21T23:47:39+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+"source": "Sebastian Raschka",
+"title": "Is It Still Worth Learning to Code in the Age of AI?",
+"summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+"published": "2026-12-21T23:10:40+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+"source": "Krebs on Security",
+"title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+"summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a…",
+"published": "2026-12-21T23:05:56+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+"source": "Sebastian Raschka",
+"title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+"summary": "Hi, I’m Sebastian Raschka.",
+"published": "2026-12-21T22:53:28+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+"source": "Vercel",
+"title": "Vercel CI now supports Grok Origin repositories",
+"summary": "Vercel CI now supports projects connected to Grok Origin (formerly Cursor Origin) repositories. Once enabled, Vercel CI runs your configured tasks on pushes to Origin. Results appear as a Vercel CI check on commits and pull requests. Use Origin rulesets to require the check to…",
+"published": "2026-12-21T22:50:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://engineering.salesforce.com/ai-agent-platforms-building-agents-is-easy-running-them-in-production-takes-a-platform/",
+"source": "Salesforce Engineering",
+"title": "AI Agent Platforms: Building Agents Is Easy. Running Them in Production Takes a Platform",
+"summary": "Most capable engineering teams can now build a working AI agent. Give them a model API and a few days, and they will produce an impressive demo. Coding agents such as Claude Code compress that further: one engineer can scaffold, connect and iterate on a working prototype in an…",
+"published": "2026-12-21T22:17:34+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+"source": "Unit 42 (Palo Alto Networks)",
+"title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+"summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .",
+"published": "2026-12-21T22:15:05+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/trello/butler-power-up-trello-automation#comment-36212",
+"source": "Atlassian",
+"title": "Comment on Workflow automation at your service by Project Management Automation: Tasks You Should Automate First - LinkDeVagas",
+"summary": "[…] Trello, due date commands can run as a date approaches, arrives or passes. One option is to label an overdue card, move it to […]",
+"published": "2026-12-21T21:33:49+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+"source": "Berkeley AI Research (BAIR)",
+"title": "Hardening Neural Networks for Space",
+"summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A…",
+"published": "2026-12-21T21:30:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.docker.com/blog/how-to-sandbox-claude-code/",
+"source": "Docker",
+"title": "How to Sandbox Claude Code: Run It Unattended, Safely",
+"summary": "A Claude Code sandbox lets you turn off permission prompts and step away. Learn what it has to contain and how to set one up in four commands.",
+"published": "2026-12-21T21:04:02+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+"source": "Berkeley AI Research (BAIR)",
+"title": "Learning Continually from Inference Compute",
+"summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a…",
+"published": "2026-12-21T20:54:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/",
+"source": "Docker",
+"title": "Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run",
+"summary": "Docker Sandboxes runs the same microVM on your laptop and in the cloud. Learn which agent tasks belong where, and how to move a sandbox in one command.",
+"published": "2026-12-21T20:43:27+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://martinfowler.com/fragments/2026-12-21.html",
+"source": "Martin Fowler",
+"title": "Fragments: December 21",
+"summary": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting…",
+"published": "2026-12-21T20:38:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+"source": "Simon Willison",
+"title": "Datasette Files (Datasette Advent Day 21)",
+"summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing…",
+"published": "2026-12-21T20:27:51+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/innovation/intentional-togetherness-research#comment-36210",
+"source": "Atlassian",
+"title": "Comment on Office attendance doesn’t drive team connection. So what does? by Top Corporate Retreat Locations in California & the U.S. | Simon Leadership Alliance",
+"summary": "[…] spend time between sessions. Is there a spot to have coffee or share a meal without feeling rushed? Atlassian’s own research found that team connection scores rose by an average of 27% after events that mixed important work […]",
+"published": "2026-12-21T19:37:47+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/loom/sales-pitch-examples#comment-36209",
+"source": "Atlassian",
+"title": "Comment on 15 Sales Pitch Examples to Help Win the Deal by The Sales Pitch Buyers Remember: 8 Sales Hook Examples and Triggers - Alternative Business Marketing Solutions Now",
+"summary": "[…] buyers research companies before contacting reps, so understanding their pain is crucial. Moreover, identifying prospect pain points early in the conversation helps establish a connection and demonstrates genuine […]",
+"published": "2026-12-21T19:36:44+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://live.paloaltonetworks.com/t5/general-articles/cortex-xpanse-practical-xql-guide-for-custom-widgets-dashboards/ta-p/1434744",
+"source": "Palo Alto Networks",
+"title": "Cortex Xpanse: Practical XQL Guide for Custom Widgets, Dashboards, and Reports",
+"summary": "Cortex Xpanse: Practical XQL Guide for Custom Widgets, Dashboards, and Reports Authored by Utkarsh Tewari , Staff Customer Success Engineer, Cortex Xpanse Team Overview Cortex Xpanse includes rich built-in dashboards—such as Home, Attack Surface Management, and Incident…",
+"published": "2026-12-21T18:49:09+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+"source": "Kubernetes",
+"title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+"summary": "Kubernetes has always been rather strict when it comes to backwards compatibility.\nYou can read about it in the version skew policy or in the deprecation policy .\nOn the one hand, this strong guarantee ensures that our users can always rely on\nkubectl's behavior to be consistent…",
+"published": "2026-12-21T18:30:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+"source": "Netflix",
+"title": "Building a Real-Time Ads Entity Graph",
+"summary": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts, each account holds…",
+"published": "2026-12-21T18:20:37+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+"source": "Hugging Face",
+"title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+"summary": "",
+"published": "2026-12-21T18:12:39+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+"source": "LangChain",
+"title": "Patterns for building persistent agents",
+"summary": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
+"published": "2026-12-21T17:50:40+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://www.troyhunt.com/weekly-update-535/",
+"source": "Troy Hunt",
+"title": "Weekly Update 535: Live From Oslo With Stefán",
+"summary": "Every year - at least once - we spend some time with Stefán planning how to best run Have I Been Pwned. A really dominant theme throughout the official 2026 HIBP All Hands Offsite (ugh!) was how we're using AI to build code. That's the dominant",
+"published": "2026-12-21T17:40:04+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.heroku.com/blog/pqc-readiness-how-post-quantum-tls-protects-your-heroku-apps/",
+"source": "Heroku",
+"title": "PQC Readiness: How Post-Quantum TLS Protects Your Heroku Apps",
+"summary": "The transition to post-quantum cryptography (PQC) is already underway. NIST finalized the ML-KEM standard (FIPS 203) in 2024, and Go 1.24 and OpenSSL 3.5 shipped support in 2025. The libraries powering most internet traffic are already moving to quantum-safe encryption. That…",
+"published": "2026-12-21T17:39:20+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+"source": "GitHub",
+"title": "Highlights from Git 2.98",
+"summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+"published": "2026-12-21T17:30:16+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
+"source": "Check Point Research",
+"title": "21st December– Threat Intelligence Report",
+"summary": "For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17…",
+"published": "2026-12-21T17:23:50+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.snowflake.com/content/snowflake-site/global/en/blog/ai-trends",
+"source": "Snowflake",
+"title": "AI Trends for 2027: What Data Teams Need to Know",
+"summary": "Six AI trends for 2027 backed by 2026 data: agents in production, data readiness, a wider data stack, new data team roles, AI cost and runtime governance.",
+"published": "2026-12-21T17:20:45+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
+"source": "Stackoverflow",
+"title": "So Your Agent Is Testing Its Own Assumptions",
+"summary": "",
+"published": "2026-12-21T17:17:53+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+"source": "Hugging Face",
+"title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+"summary": "",
+"published": "2026-12-21T17:08:49+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.zoho.com/blog/marketplace/app-spotlight-springverify-for-zoho-people.html",
+"source": "Zoho",
+"title": "App Spotlight: SpringVerify for Zoho People",
+"summary": "App Spotlight brings you hand-picked solutions that enhance your Zoho apps and tools. Visit Zoho Marketplace to explore all of our apps, integrations, and extensions.Seamlessly collect and validate your employee's documents right within Zoho People with SpringVerify, an AI-first…",
+"published": "2026-12-21T17:01:42+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+"source": "Instagram",
+"title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+"summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our…",
+"published": "2026-12-21T17:00:08+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.netlify.com/blog/how-i-tested-an-ai-assistant-before-shipping-it/",
+"source": "Netlify",
+"title": "How I tested an AI assistant before shipping it",
+"summary": "How João tested an AI assistant using Netlify Functions, AI Gateway, and Deploy Previews, with fixture checks, a regression test, and one live request.",
+"published": "2026-12-21T17:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://scale.com/blog/building-global-infrastructure-ai-testing",
+"source": "Scale AI",
+"title": "Advancing Independent AI Testing Worldwide",
+"summary": "Scale AI’s partnerships with national AI safety institutions demonstrate why independent evaluations and sustained government testing capacity matter.",
+"published": "2026-12-21T17:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
+"source": "Databricks",
+"title": "Production ML for the agentic era: 2026 in review",
+"summary": "As frontier models become more capable and widely available, one of the most durable...",
+"published": "2026-12-21T16:45:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://clickhouse.com/blog/chmig-migrating-the-unmigrateable",
+"source": "ClickHouse",
+"title": "chmig: Migrating the unmigrateable",
+"summary": "Heroku no longer gives access to its WAL bucket, the easy way to migrate off it. chmig is a new open-source tool that migrates Postgres off locked-down platforms with low downtime, using triggers instead of logical replication, in four commands.",
+"published": "2026-12-21T16:10:56+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/",
+"source": "Stackoverflow",
+"title": "Getting ready for 2026 results: A look back on Developer Survey findings",
+"summary": "Before the new results drop, let's see what  previous years looked like.",
+"published": "2026-12-21T16:07:31+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://medium.com/@Pinterest_Engineering/building-a-more-adaptive-and-engaging-ads-retrieval-system-at-pinterest-30d15a0336d7?source=rss-ef81ef829bcb------2",
+"source": "Pininterest",
+"title": "Building a More Adaptive and Engaging Ads Retrieval System at Pinterest",
+"summary": "Authors: Jitong Qi, Richard Huang, Yu Liu, Yang Liu, Lei Yao, Yinan Li, Yufeng Su, Huiqin Xin | Machine Learning Engineers at Pinterest Candidate generations shape the whole ads retrieval and ranking funnel at Pinterest. It selects a small set of ads from a much larger pool…",
+"published": "2026-12-21T16:01:02+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+"source": "GitHub",
+"title": "These are the Copilot skills GitHub employees use every day",
+"summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+"published": "2026-12-21T16:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://blog.postman.com/keep-your-postman-workspace-in-sync-on-every-merge/",
+"source": "Postman",
+"title": "Keep Your Postman Workspace in Sync on Every Merge",
+"summary": "Keep your Postman workspace in sync with your repo. A terminal-first workflow with the Postman CLI and GitHub Actions that pushes on every merge to main. The post Keep Your Postman Workspace in Sync on Every Merge appeared first on Postman Blog .",
+"published": "2026-12-21T16:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html",
+"source": "Murat Demirbas",
+"title": "Specular: Push-Button Model Checking of Real-World Systems",
+"summary": "Concurrent and distributed systems (today this is almost any software system) fail in subtle ways. Concurrency is tricky and coordination is hard. If you are too strict, you will kill the performance, and if you are too loose, you will have bugs. Moreover, there are faults,…",
+"published": "2026-12-21T15:50:17+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://blog.jetbrains.com/idea/2026/12/dcevm-change-the-class-keep-the-process/",
+"source": "JetBrains",
+"title": "DCEVM: Change the Class, Keep the Process",
+"summary": "In a previous article about IntelliJ IDEA’s debug agent, we looked at how it bakes the logpoints into the executable code to make them fast and spare you and your agent long compilations and deployments. However, this leaves a broader question: How much of the code can change…",
+"published": "2026-12-21T15:29:30+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://blog.jetbrains.com/ai/2026/12/bridging-the-frontier-with-efficiency-self-hosting-junie-lite/",
+"source": "JetBrains",
+"title": "Bridging the Frontier With Efficiency: Self-Hosting Junie Lite",
+"summary": "TL;DR: The story of how we bootstrapped the free Junie Lite tier using the open Qwen3.6-27B model on our own infrastructure. Read about optimized routing, caching, and especially speculative decoding, and how combined optimizations let us increase throughput by roughly 3.3×…",
+"published": "2026-12-21T15:01:01+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.mongodb.com/company/blog/innovation/agentic-smart-payment-routing-part-ii-card-routing-cascading-failover",
+"source": "MongoDB",
+"title": "Agentic Smart Payment Routing With MongoDB / Part II: Card Routing and Cascading Failover",
+"summary": "Sure, making an online payment tends to look like a very simple process to the customer. They click a checkout button in their cart and, assuming their method of payment has funds, everything goes through in seconds. But behind the scenes, much more is going on. Behind that…",
+"published": "2026-12-21T15:00:04+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://notesontheweekahead.podbean.com/e/four-banks-and-the-outlook-for-2027/",
+"source": "JP Morgan Chase",
+"title": "Four Banks and the Outlook for 2027",
+"summary": "My father’s father, Joseph Kelly, was a lovely man, but a little on the old-fashioned and serious side. A gifted sketch artist, he would sharpen his pencils by whittling away at them with his penknife rather than using a pencil sharpener.",
+"published": "2026-12-21T14:46:58+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://building.nu.com/toronto-nu-one-year-of-building-the-purple-future-from-canada/",
+"source": "Nubank",
+"title": "Toronto & Nu: One year of building the purple future from Canada",
+"summary": "How Nubank's Toronto tech hub grew to more than 100 people in its first year, how the team works today, and the answers to the questions candidates ask us most often The post Toronto & Nu: One year of building the purple future from Canada appeared first on Building Nubank .",
+"published": "2026-12-21T14:16:20+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://blog.cloudflare.com/global-rate-limiting/",
+"source": "Cloudflare",
+"title": "Introducing global rate limiting",
+"summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+"published": "2026-12-21T14:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://openai.com/index/voyager",
+"source": "OpenAI News",
+"title": "Introducing OpenAI Voyager",
+"summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+"published": "2026-12-21T14:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+"source": "Vercel",
+"title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+"summary": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, so you no longer have to store cloud access keys as CI secrets. Tag a task with ci:oidc:aws , ci:oidc:gcp , or ci:oidc:azure . Before the task runs, Vercel CI exchanges its token for that…",
+"published": "2026-12-21T13:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
 {
 "id": "https://www.atlassian.com/blog/teamwork/daci-method-for-better-project-decisions#comment-36203",
 "source": "Atlassian",
@@ -34,12 +530,36 @@
 "first_seen": "2026-12-21T13:18:47.999395+00:00"
 },
 {
+"id": "https://www.zillow.com/research/negotiate-away-high-rates/",
+"source": "Zillow",
+"title": "The Big Opportunity for Buyers in This Market: Use the Slower Market to Your Advantage and Negotiate Away the Effect of Higher Mortgage Rates",
+"summary": "As falling sales and rising inventory give sellers reason to accept lower prices, buyers can negotiate a bigger discount to bring monthly payments within their budget",
+"published": "2026-12-21T12:03:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
 "id": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
 "source": "Bruce Schneier",
 "title": "Meta Spies on Muse Conversations",
 "summary": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps,…",
 "published": "2026-12-21T12:02:10+00:00",
 "first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://neon.com/blog/build-your-python-backend-on-neon",
+"source": "Neon",
+"title": "Build your Python backend on Neon",
+"summary": "You can now deploy Python applications to Neon Functions. Python 3.14 joins Node.js as a native runtime, so you can build your entire backend in Python or mix and match JavaScript, TypeScript, and Python in the same Neon project.",
+"published": "2026-12-21T12:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://neon.com/blog/geospatial-data-in-postgres",
+"source": "Neon",
+"title": "Geospatial Data in Postgres",
+"summary": "Rows and columns work fine until you need to put your data on a map. Standard scalar columns sort cleanly in a B-tree index, while geospatial data represents points, lines, and polygons in multi-dimensional space tied to locations on Earth.",
+"published": "2026-12-21T12:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
 },
 {
 "id": "https://blog.jetbrains.com/platform/2026/12/jetbrains-focus-what-changes-for-intellij-platform-plugin-developers/",
@@ -50,12 +570,36 @@
 "first_seen": "2026-12-21T13:18:47.999395+00:00"
 },
 {
+"id": "https://paytm.com/blog/digital-gold/how-to-turn-your-2027-resolutions-into-a-savings-plan-with-paytm-gold/",
+"source": "Paytm",
+"title": "How to Turn Your 2027 Resolutions Into a Savings Plan With Paytm Gold | Paytm Blog",
+"summary": "",
+"published": "2026-12-21T11:21:42+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://paytm.com/blog/digital-gold/gold-sip-before-or-after-salary-day-how-to-plan-your-paytm-gold-savings-2/",
+"source": "Paytm",
+"title": "Gold SIP Before or After Salary Day? How to Plan Your Paytm Gold Savings | Paytm Blog",
+"summary": "Should your Gold SIP run before or after payday? Learn how to budget for a Paytm Gold SIP, choose a schedule and plan for separate goals with Multi SIP.",
+"published": "2026-12-21T11:02:15+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
 "id": "https://securelist.com/structured-approach-to-siem-operations/122372/",
 "source": "Kaspersky Securelist",
 "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
 "summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
 "published": "2026-12-21T10:00:34+00:00",
 "first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://www.snowflake.com/content/snowflake-site/global/en/blog/mcp-gateway-governed-tools-snowflake-ai",
+"source": "Snowflake",
+"title": "MCP Gateway: Connect Once, Use Everywhere | Snowflake",
+"summary": "Cortex AI Gateway brings governed MCP tools to CoCo, CoWork, Cortex Agents and Automations. Connect once, use everywhere with RBAC and tracing.",
+"published": "2026-12-21T08:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
 },
 {
 "id": "https://www.atlassian.com/blog/loom/how-to-get-your-team-unstuck-from-constant-miscommunication#comment-36200",
@@ -74,12 +618,108 @@
 "first_seen": "2026-12-21T13:18:47.999395+00:00"
 },
 {
+"id": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+"source": "Vercel",
+"title": "Debug request latency with vercel httpstat",
+"summary": "You can now check how quickly your deployment responds with the Vercel CLI and curl . With CLI 69.5.0 or later, run this from a linked project directory: If the standalone httpstat tool isn’t installed, the CLI automatically uses curl . Its output shows the HTTP status code and…",
+"published": "2026-12-21T07:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://openai.com/index/gpt-ada-physics",
+"source": "OpenAI News",
+"title": "GPT-Ada helps physicists make progress on decades-old problems",
+"summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+"published": "2026-12-21T06:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://zapier.com/blog/best-url-shorteners",
+"source": "Zapier",
+"title": "The 7 best URL shorteners in 2027",
+"summary": "A good URL shortener doesn't just take a long and unwieldy URL and turn it into a shorter link anymore. That's a problem that was solved years ago. Instead, link shorteners allow you to create branded links and QR codes that are easier for your users and customers to follow,…",
+"published": "2026-12-21T06:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://zapier.com/blog/photoshop-alternatives-best-free-photo-editors",
+"source": "Zapier",
+"title": "Photoshop alternatives: The 7 best free photo editors in 2027",
+"summary": "Adobe Photoshop is the Kleenex of photo editing: so ubiquitous it's both a noun and a verb (and has been in the dictionary since 2008). When talking about photo editing, people say, \"Just Photoshop it!\" Photoshop has been the industry standard for decades, but there are plenty…",
+"published": "2026-12-21T06:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://zapier.com/blog/ai-personal-assistant",
+"source": "Zapier",
+"title": "The 10 best AI personal assistant apps in 2027",
+"summary": "I have a tiny, extremely specific fantasy that involves opening my laptop, typing a sentence like \"please make this week less stupid,\" and watching my emails, calendar, and assorted loose ends quietly sort themselves out. I am not there yet. My inbox is a raccoon den with…",
+"published": "2026-12-21T06:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://zapier.com/blog/best-todo-list-apps",
+"source": "Zapier",
+"title": "The 6 best to do list apps in 2027",
+"summary": "There are tons of different to-do list apps. Trying them all would be a massive task, and I know because I did it. (And have the checked-off to-dos to prove it.) Why are there so many apps for something easily done with sticky notes or any other scrap of paper? Because managing…",
+"published": "2026-12-21T06:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
 "id": "https://www.atlassian.com/blog/teamwork/5-minute-team-building-activities-for-virtual-teams#comment-36199",
 "source": "Atlassian",
 "title": "Comment on 5-minute team building activities for virtual and hybrid squads by 5-Minute Team Building Activities Virtual - Upskill to Own",
 "summary": "[…] team-building games can range from fun icebreakers to creative challenges. Show and tell activities or virtual drawing contests are examples of games that require only a few minutes but […]",
 "published": "2026-12-21T05:52:58+00:00",
 "first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://openai.com/index/next-generation-game-development",
+"source": "OpenAI News",
+"title": "The next generation of game development",
+"summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+"published": "2026-12-21T05:44:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://zapier.com/blog/best-email-newsletter-software",
+"source": "Zapier",
+"title": "The best email newsletter platforms and software in 2027",
+"summary": "Changes happening across search algorithms, AI engines, and social media feeds make one thing crystal clear: it's never been more important for businesses to own the channels where they communicate with customers. Email is one such channel—and it's stood the test of time. Today,…",
+"published": "2026-12-21T05:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://zapier.com/blog/google-antigravity",
+"source": "Zapier",
+"title": "What is Google Antigravity? And how to use it",
+"summary": "As of late, my go-to work environments have been Google and Claude. Would I prefer to stick to one environment altogether? Yes. But up until recently, Google didn't have an easy way for someone with limited coding skills to handle some of the coding work Claude allowed me to do…",
+"published": "2026-12-21T05:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://zapier.com/blog/automate-google-ai-studio",
+"source": "Zapier",
+"title": "Gemini automation: How to use the Zapier Gemini integration (Gemini 3.8 Flash, Gemini Enterprise, and more)",
+"summary": "Anyone who lives in the Google ecosystem has probably used Gemini for a quick draft or a fast answer. (Or if you're like me, you've been driven to your limit by the Google Docs popups encouraging you to use AI whenever your cursor strays too close to the bottom of the screen.)…",
+"published": "2026-12-21T05:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://zapier.com/blog/ai-models-on-zapier",
+"source": "Zapier",
+"title": "Which AI models can you automate on Zapier? (OpenAI, Anthropic, Google, Moonshot AI, Z.ai, and more)",
+"summary": "Staying up to date on the latest AI models is like trying to keep my house vacuumed in the height of my dog's shedding season (a losing battle). New AI models drop practically every week, and it's not exactly obvious which ones deserve a spot in your workflows. This guide is…",
+"published": "2026-12-21T05:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://zapier.com/blog/google-gemini",
+"source": "Zapier",
+"title": "What is Google Gemini?",
+"summary": "Google has been in its \"Gemini era\" for a couple years now, and while the confusing rebrandings have slowed, everything else continues to improve at a rapid pace. Gemini is the name Google gave to its current generation family of multimodal AI models, but in typical Google…",
+"published": "2026-12-21T04:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
 },
 {
 "id": "https://isc.sans.edu/diary/rss/33642",
@@ -130,6 +770,166 @@
 "first_seen": "2026-12-21T13:18:47.999395+00:00"
 },
 {
+"id": "https://www.anthropic.com/research/aligning-claude",
+"source": "Anthropic Research",
+"title": "Sharing our current approach to aligning Claude",
+"summary": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.anthropic.com/research/ai-changing-ai-research",
+"source": "Anthropic Research",
+"title": "How AI is changing AI research",
+"summary": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://blog.developer.adobe.com/en/publish/2026/12/how-adobe-acrobat-brings-creative-tools-into-the-pdf-workflow-with-the-adobe-express-embed-sdk",
+"source": "Adobe",
+"title": "How Adobe Acrobat Brings Creative Tools into the PDF Workflow with the Adobe Express Embed SDK",
+"summary": "Let users edit and generate images in your own app without building the tools. See how Acrobat hands each task to the SDK and takes the result back.",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.elastic.co/blog/nspm-19-requirements-and-deadlines",
+"source": "Elastic",
+"title": "NSPM-19 readiness: Requirements, deadlines, and next steps",
+"summary": "On December 11, the White House issued National Security Presidential Memorandum 19 (NSPM-19), Strengthening American Cybersecurity in the Era of Super Intelligence. Learn about the memo's requirements, deadlines, and next steps.",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.fastly.com/blog/how-europes-leading-publishers-stay-fast-protected-news-breaks/",
+"source": "Fastly",
+"title": "How Europe's Leading Publishers Stay Fast and Protected When the News Breaks",
+"summary": "Discover how leading European news publishers Bonnier News, Die Zeit, and Le Monde stay fast and protected from traffic surges with Fastly.",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+"source": "Google Developers",
+"title": "Using decision models with A2UI",
+"summary": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads",
+"source": "Modal",
+"title": "Modal-Bench: measuring coding agent performance on production cloud workloads",
+"summary": "Modal-Bench is an open-source benchmark that measures how well AI coding agents build, deploy, and operate production cloud workloads on Modal.",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://developer.okta.com/blog/2026/12/21/okta-developer-connect-bengaluru-2026-recap/",
+"source": "Okta",
+"title": "Okta Developer Connect Bengaluru 2026 Recap",
+"summary": "A recap of Okta Developer Connect Bengaluru 2026, where developers explored why identity is the missing control plane for AI agents.",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+"source": "OpenAI News",
+"title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+"summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://openai.com/index/introducing-gpt-6-2-cyber",
+"source": "OpenAI News",
+"title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+"summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.together.ai/blog/skypilot-gpu-clusters",
+"source": "Together AI",
+"title": "Together AI adds native SkyPilot support for GPU Clusters",
+"summary": "We're excited to announce native SkyPilot support on Together GPU Clusters. Frontier AI teams can now connect a Together cluster to SkyPilot with one command and run training, RL, batch inference, and serving on it in minutes.",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.together.ai/blog/zero-data-retention",
+"source": "Together AI",
+"title": "How we manage the lifecycle of ZDR prompts",
+"summary": "We believe an inference platform should offer control over the data that is sent to and from the models. For this reason, we offer Zero Data Retention support with our inference endpoints.",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+"source": "Vercel",
+"title": "Vercel Schedules now supports the Container Runtime",
+"summary": "Vercel Schedules can now run commands directly in a container. You can schedule scripts and binaries written in any language without setting up an HTTP server. To define a static schedule in vercel.json , specify the path to your Dockerfile, the command to run, and a cron…",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
+"source": "Vercel",
+"title": "GPT-Live 1.2 now available on AI Gateway",
+"summary": "GPT-Live 1.2 from OpenAI is now available on AI Gateway. GPT-Live 1.2 is a full-duplex voice model that listens while it speaks, letting callers pause, interrupt, or add detail mid-reply. Compared with GPT-Live 1.1, it improves reasoning and instruction following (including…",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://vercel.com/changelog/chat-sdk-opentelemetry",
+"source": "Vercel",
+"title": "Chat SDK now supports OpenTelemetry",
+"summary": "Chat SDK now supports opt-in OpenTelemetry traces and metrics to help you investigate slow bot responses and failed handlers. Spans cover webhook handling, event processing, handlers, locks, deduplication, and outgoing posts. Metrics track message counts, handler timings and…",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+"source": "Vercel",
+"title": "SubQ Savant 1.5 now available on AI Gateway",
+"summary": "SubQ Savant 1.5 from Subquadratic is now available on AI Gateway . It is a long-context reasoning model for agentic coding and large-scale reasoning work, with a 4M-token context window. Savant 1.5 keeps the context window and list price of Savant 1.4, but it is better at…",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
+"source": "Vercel",
+"title": "Deepgram now available on AI Gateway",
+"summary": "Deepgram is now available on AI Gateway, adding six audio models across four capabilities: recorded speech-to-text, real-time streaming transcription with built-in turn detection, batch text-to-speech, and streaming conversational speech. Building voice agents and audio…",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+"source": "Vercel",
+"title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available on AI Gateway",
+"summary": "Claude Opus 5.6 and Claude Sonnet 5.6 from Anthropic are now available on AI Gateway at the same per-token pricing as Opus 5.5 and Sonnet 5.5, with batch processing support ( -batch ) included at launch. Claude Opus 5.6: Improves on Opus 5.5 on complex engineering,…",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python",
+"source": "Vercel",
+"title": "Vercel Schedules SDK is now available in Python",
+"summary": "Vercel Schedules SDK is now available in Python in public beta, allowing you to define static and dynamic schedules. How you define a schedule determines what it can target: Static schedules deploy with your code and can run Python functions directly. Dynamic schedules are…",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://xeiaso.net/blog/2026/anubis-v2-hcl/",
+"source": "Xe Iaso",
+"title": "Proposal for Anubis v2's configuration parser via HCL",
+"summary": "Sometimes if you really want to know what's wrong with a design, post it to your blog and let the angry tweets tell you what's wrong.",
+"published": "2026-12-21T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
 "id": "https://zendesk.engineering/one-mcp-for-every-zendesk-account-d737dd0328a9?source=rss----a88376ea904a---4",
 "source": "Zendesk",
 "title": "One MCP for every Zendesk account",
@@ -144,6 +944,222 @@
 "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an…",
 "published": "2026-12-20T22:50:17+00:00",
 "first_seen": "2026-12-21T13:18:47.999395+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+"source": "LangChain",
+"title": "raven-1: a model for evaluating agent trajectories",
+"summary": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/agents-are-going-async",
+"source": "LangChain",
+"title": "Agents Are Going Async",
+"summary": "Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/building-persistent-agents",
+"source": "LangChain",
+"title": "Building Persistent Agents",
+"summary": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/langsmith-tool-gateway",
+"source": "LangChain",
+"title": "LangSmith Tool Gateway: Secure, governed tool use for agents",
+"summary": "LangSmith Tool Gateway, now in Public Beta, handles credentials, identity, and access for every agent tool call, with policies, approvals, and traces.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/context-engineering-challenges-late-2026",
+"source": "LangChain",
+"title": "New context engineering challenges in late 2026",
+"summary": "LangChain CEO Harrison Chase shares insights into the biggest harness engineering challenges with the emergence of proactive agents.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building",
+"source": "LangChain",
+"title": "Why managed agents are the next big thing in agent building",
+"summary": "Managed Agents gives developers a managed way to build, run, and deploy Deep Agents with built-in runtime, streaming, sandboxes, evals, memory, and auth.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents",
+"source": "LangChain",
+"title": "How We Optimized Browser Use for Deep Agents",
+"summary": "We compared seven browser toolsets for Deep Agents, picked Stagehand from Browserbase, and tuned it with LangSmith traces and evals. Here's what we learned.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/proactive-agents",
+"source": "LangChain",
+"title": "How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Agents",
+"summary": "Most proactive agents run on a simple cron. Learn what scheduled runs unlock, from memory to smart triage, and how to add them to Managed Agents.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/interrupt-2026-overview",
+"source": "LangChain",
+"title": "Everything we shipped at Interrupt",
+"summary": "From autonomous debugging to one-line deploys, here's every product LangChain launched at Interrupt 2026 to help teams build, test, and ship agents in production.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/paid-media-agent",
+"source": "LangChain",
+"title": "How We Built LangChain’s Paid Media Agent",
+"summary": "How LangChain built a paid media agent to analyze campaign performance, optimize ads, propose changes, and turn marketing data into action.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/gtm-agent-high-quality-sales-artifacts",
+"source": "LangChain",
+"title": "How our GTM Agent builds consistent, high-quality sales artifacts",
+"summary": "Learn how LangChain built GTM Agent on Deep Agents to build high-quality, custom sales artifacts trained on business context.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/langsmith-byoc-is-now-generally-available-on-aws",
+"source": "LangChain",
+"title": "LangSmith BYOC on AWS is generally available",
+"summary": "LangSmith Bring Your Own Cloud is now generally available on AWS, giving Enterprise teams managed observability, evaluation, and deployment inside their own VPC.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/components-building-company-harness",
+"source": "LangChain",
+"title": "The five components of building a \"company harness\"",
+"summary": "Learn how LangChain built internal agents across marketing, sales, and engineering, and how they have completely changed how those teams work.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/managed-deep-agents-is-now-in-public-beta",
+"source": "LangChain",
+"title": "Managed Agents is now in public beta",
+"summary": "Deploy Deep Agents to a managed LangSmith runtime with durable execution, memory, sandboxes, channels, evals, and production-ready infrastructure.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/august-2026-langchain-newsletter",
+"source": "LangChain",
+"title": "August 2026: LangChain Newsletter — Managed Agents, LLM Gateway, and More",
+"summary": "Managed Agents and LLM Gateway hit public beta, plus Deep Agents v0.7, Tuned Evaluators, Bring Your Own Cloud on AWS, and LangSmith Engine upgrades.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/design-agent",
+"source": "LangChain",
+"title": "How We Built Our Design Agent",
+"summary": "How LangChain built Content Studio, an open-source design agent in Slack that makes on-brand videos, graphics and decks, and the harness that powers it.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/langsmith-byoc-aws-gc-azure",
+"source": "LangChain",
+"title": "LangSmith BYOC is now available on AWS, Azure, and Google Cloud",
+"summary": "LangSmith BYOC now runs on AWS (GA), Azure and Google Cloud (Beta). Your traces, evals, and agent deployments stay in your cloud account while LangChain runs it.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/connections-managed-credentials-and-per-caller-identity-for-managed-deep-agents",
+"source": "LangChain",
+"title": "Connections: managed credentials and per-caller identity for Managed Agents",
+"summary": "Learn how Connections in Managed Agents securely manage credentials, support per-user OAuth, and let agents act with each caller’s identity.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/langsmith-managed-deep-agents-whats-new",
+"source": "LangChain",
+"title": "Managed Agents delivers a better user experience for agents in production",
+"summary": "Managed Agents is the simplest way to build, deploy, and run agents in production. The 0.8 release adds support for user-owned credentials, user-level memory, HTTP channels, file transfer in Slack and a pre-built tool for web search.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/knowledge-factory",
+"source": "LangChain",
+"title": "How to build a knowledge factory for AI agents",
+"summary": "The knowledge factory is how LangChain keeps its agents' company knowledge current: agents flag what's missing, and a curator agent fixes it in the background.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack",
+"source": "LangChain",
+"title": "What's New in Managed Agents: schedules, per-run configuration, and Slack reactions",
+"summary": "LangChain just released new capabilities in Managed Agents. Agents can now schedule follow-ups, reconfigure themselves on every run, and react to Slack messages.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link",
+"source": "LangChain",
+"title": "Agents that can pay: building Restock with Stripe's Link and Managed Agents",
+"summary": "Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe's Link over the Machine Payments Protocol.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/slack-sdk-managed-deep-agents",
+"source": "LangChain",
+"title": "How to build great out-of-the-box user experiences with Managed Agents",
+"summary": "Managed Agents includes a new API for managing reactions for your distributed agents, and a system to dynamically assign emoji responses with your instrument of choice. Learn more.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents",
+"source": "LangChain",
+"title": "Managed Agents v0.10: Browser Use and Async Subagents",
+"summary": "Managed Agents v0.10 adds browser use, so agents can work on sites with no API and hand you the window to sign in, and async subagents for background work.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-19T10:59:27.108876+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+"source": "LangChain",
+"title": "Building a CLI for coding agents",
+"summary": "Coding agents now send most of the LangSmith CLI's traffic. We rebuilt it around what an agent needs, and on debugging tasks it now uses 30–78% fewer tokens than the raw API.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
+"source": "LangChain",
+"title": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
+"summary": "",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+"source": "LangChain",
+"title": "How we built raven-1 to evaluate million-token agent trajectories",
+"summary": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
+"published": "2026-12-20T21:47:18+00:00",
+"first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
 "id": "https://lethain.com/2026-in-review/",
@@ -402,6 +1418,14 @@
 "first_seen": "2026-12-20T11:03:26.193626+00:00"
 },
 {
+"id": "https://www.zoho.com/blog/cliq/save-your-workplace-secret-santa-with-developer-platform.html",
+"source": "Zoho",
+"title": "Save your workplace Secret Santa with Zoho Cliq's developer platform",
+"summary": "It’s the third week of December, and workplace gift exchanges are officially underway. While they're meant to be fun, organizing one can be quite stressful, and it's rarely feels like the merry side of the holiday season.Most employees find themselves worrying about what gift to…",
+"published": "2026-12-20T09:59:58+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
 "id": "https://www.wix.engineering/post/how-we-made-millions-of-wix-businesses-discoverable-by-ai-agents-in-a-single-day",
 "source": "Wix",
 "title": "How We Made Millions of Wix Businesses Discoverable by AI Agents in a Single Day",
@@ -480,14 +1504,6 @@
 "summary": "Dec 19 , 11:40 PST Completed - The scheduled maintenance has been completed. Dec 19 , 11:40 PST Verifying - Verification is currently underway for the maintenance items. Dec 19 , 08:46 PST Update - Update: Transfers API are also impacted by this maintenance and may experience…",
 "published": "2026-12-19T19:40:54+00:00",
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
-"source": "LangChain",
-"title": "Patterns for building persistent agents",
-"summary": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
-"published": "2026-12-19T17:04:47+00:00",
-"first_seen": "2026-12-20T11:03:26.193626+00:00"
 },
 {
 "id": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
@@ -794,14 +1810,6 @@
 "first_seen": "2026-12-20T11:03:26.193626+00:00"
 },
 {
-"id": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
-"source": "LangChain",
-"title": "raven-1: a model for evaluating agent trajectories",
-"summary": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.",
-"published": "2026-12-18T22:06:59+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
 "id": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
 "source": "Google Research",
 "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
@@ -1007,190 +2015,6 @@
 "title": "Prompts aren't guardrails: securing AI agents at the API layer",
 "summary": "",
 "published": "2026-12-18T16:25:42+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/agents-are-going-async",
-"source": "LangChain",
-"title": "Agents Are Going Async",
-"summary": "Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents.",
-"published": "2026-12-18T16:20:23+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/building-persistent-agents",
-"source": "LangChain",
-"title": "Building Persistent Agents",
-"summary": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
-"published": "2026-12-18T16:19:37+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/langsmith-tool-gateway",
-"source": "LangChain",
-"title": "LangSmith Tool Gateway: Secure, governed tool use for agents",
-"summary": "LangSmith Tool Gateway, now in Public Beta, handles credentials, identity, and access for every agent tool call, with policies, approvals, and traces.",
-"published": "2026-12-18T16:19:21+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/context-engineering-challenges-late-2026",
-"source": "LangChain",
-"title": "New context engineering challenges in late 2026",
-"summary": "LangChain CEO Harrison Chase shares insights into the biggest harness engineering challenges with the emergence of proactive agents.",
-"published": "2026-12-18T16:18:54+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building",
-"source": "LangChain",
-"title": "Why managed agents are the next big thing in agent building",
-"summary": "Managed Agents gives developers a managed way to build, run, and deploy Deep Agents with built-in runtime, streaming, sandboxes, evals, memory, and auth.",
-"published": "2026-12-18T16:18:24+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents",
-"source": "LangChain",
-"title": "How We Optimized Browser Use for Deep Agents",
-"summary": "We compared seven browser toolsets for Deep Agents, picked Stagehand from Browserbase, and tuned it with LangSmith traces and evals. Here's what we learned.",
-"published": "2026-12-18T16:17:42+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/proactive-agents",
-"source": "LangChain",
-"title": "How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Agents",
-"summary": "Most proactive agents run on a simple cron. Learn what scheduled runs unlock, from memory to smart triage, and how to add them to Managed Agents.",
-"published": "2026-12-18T16:17:04+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/interrupt-2026-overview",
-"source": "LangChain",
-"title": "Everything we shipped at Interrupt",
-"summary": "From autonomous debugging to one-line deploys, here's every product LangChain launched at Interrupt 2026 to help teams build, test, and ship agents in production.",
-"published": "2026-12-18T16:15:36+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/paid-media-agent",
-"source": "LangChain",
-"title": "How We Built LangChain’s Paid Media Agent",
-"summary": "How LangChain built a paid media agent to analyze campaign performance, optimize ads, propose changes, and turn marketing data into action.",
-"published": "2026-12-18T16:15:31+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/gtm-agent-high-quality-sales-artifacts",
-"source": "LangChain",
-"title": "How our GTM Agent builds consistent, high-quality sales artifacts",
-"summary": "Learn how LangChain built GTM Agent on Deep Agents to build high-quality, custom sales artifacts trained on business context.",
-"published": "2026-12-18T16:15:22+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/langsmith-byoc-is-now-generally-available-on-aws",
-"source": "LangChain",
-"title": "LangSmith BYOC on AWS is generally available",
-"summary": "LangSmith Bring Your Own Cloud is now generally available on AWS, giving Enterprise teams managed observability, evaluation, and deployment inside their own VPC.",
-"published": "2026-12-18T16:14:21+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/components-building-company-harness",
-"source": "LangChain",
-"title": "The five components of building a \"company harness\"",
-"summary": "Learn how LangChain built internal agents across marketing, sales, and engineering, and how they have completely changed how those teams work.",
-"published": "2026-12-18T16:13:19+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/managed-deep-agents-is-now-in-public-beta",
-"source": "LangChain",
-"title": "Managed Agents is now in public beta",
-"summary": "Deploy Deep Agents to a managed LangSmith runtime with durable execution, memory, sandboxes, channels, evals, and production-ready infrastructure.",
-"published": "2026-12-18T16:13:17+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/august-2026-langchain-newsletter",
-"source": "LangChain",
-"title": "August 2026: LangChain Newsletter — Managed Agents, LLM Gateway, and More",
-"summary": "Managed Agents and LLM Gateway hit public beta, plus Deep Agents v0.7, Tuned Evaluators, Bring Your Own Cloud on AWS, and LangSmith Engine upgrades.",
-"published": "2026-12-18T16:12:33+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/design-agent",
-"source": "LangChain",
-"title": "How We Built Our Design Agent",
-"summary": "How LangChain built Content Studio, an open-source design agent in Slack that makes on-brand videos, graphics and decks, and the harness that powers it.",
-"published": "2026-12-18T16:12:27+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/langsmith-byoc-aws-gc-azure",
-"source": "LangChain",
-"title": "LangSmith BYOC is now available on AWS, Azure, and Google Cloud",
-"summary": "LangSmith BYOC now runs on AWS (GA), Azure and Google Cloud (Beta). Your traces, evals, and agent deployments stay in your cloud account while LangChain runs it.",
-"published": "2026-12-18T16:12:24+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/connections-managed-credentials-and-per-caller-identity-for-managed-deep-agents",
-"source": "LangChain",
-"title": "Connections: managed credentials and per-caller identity for Managed Agents",
-"summary": "Learn how Connections in Managed Agents securely manage credentials, support per-user OAuth, and let agents act with each caller’s identity.",
-"published": "2026-12-18T16:11:50+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/langsmith-managed-deep-agents-whats-new",
-"source": "LangChain",
-"title": "Managed Agents delivers a better user experience for agents in production",
-"summary": "Managed Agents is the simplest way to build, deploy, and run agents in production. The 0.8 release adds support for user-owned credentials, user-level memory, HTTP channels, file transfer in Slack and a pre-built tool for web search.",
-"published": "2026-12-18T16:11:10+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/knowledge-factory",
-"source": "LangChain",
-"title": "How to build a knowledge factory for AI agents",
-"summary": "The knowledge factory is how LangChain keeps its agents' company knowledge current: agents flag what's missing, and a curator agent fixes it in the background.",
-"published": "2026-12-18T16:10:16+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack",
-"source": "LangChain",
-"title": "What's New in Managed Agents: schedules, per-run configuration, and Slack reactions",
-"summary": "LangChain just released new capabilities in Managed Agents. Agents can now schedule follow-ups, reconfigure themselves on every run, and react to Slack messages.",
-"published": "2026-12-18T16:09:14+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link",
-"source": "LangChain",
-"title": "Agents that can pay: building Restock with Stripe's Link and Managed Agents",
-"summary": "Build an agent that pays for real purchases. Restock runs in Slack on Managed Agents and pays with Stripe's Link over the Machine Payments Protocol.",
-"published": "2026-12-18T16:02:20+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/slack-sdk-managed-deep-agents",
-"source": "LangChain",
-"title": "How to build great out-of-the-box user experiences with Managed Agents",
-"summary": "Managed Agents includes a new API for managing reactions for your distributed agents, and a system to dynamically assign emoji responses with your instrument of choice. Learn more.",
-"published": "2026-12-18T16:02:20+00:00",
-"first_seen": "2026-12-19T10:59:27.108876+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents",
-"source": "LangChain",
-"title": "Managed Agents v0.10: Browser Use and Async Subagents",
-"summary": "Managed Agents v0.10 adds browser use, so agents can work on sites with no API and hand you the window to sign in, and async subagents for background work.",
-"published": "2026-12-18T16:02:20+00:00",
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
 },
 {
@@ -2126,166 +2950,6 @@
 "source": "Wayfair",
 "title": "Partner With Us",
 "summary": "We value our partners and are invested in their success. We welcome new partners to join us in transforming the way people shop for home.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/create-account",
-"source": "Asana",
-"title": "Create Account - Try Asana for free • Asana",
-"summary": "Easily organize and plan workflows, projects, and more, so you can keep your team's work on schedule. Start using Asana as your work management tool today.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/product/service-management",
-"source": "Asana",
-"title": "Introducing Asana Service Management",
-"summary": "AI-native service management for IT, HR, facilities, and legal. Resolve requests faster with less human effort.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/product/client-management",
-"source": "Asana",
-"title": "Introducing Asana Client Management",
-"summary": "The agency project management platform with a built-in client portal, AI agents, and tools to scale without the overhead.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/features/admin-security/",
-"source": "Asana",
-"title": "Explore Asana Admin and Security Features • Asana",
-"summary": "Confidently deploy Asana across any organization, no matter how large. Manage users, data access, and security—without unnecessary manual work.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/small-business",
-"source": "Asana",
-"title": "Asana for Small Businesses Features & Overview • Asana",
-"summary": "Organize your work, achieve your goals, and get started fast with Asana - designed to grow with your small business.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/industry/government-solutions",
-"source": "Asana",
-"title": "Government & Public Sector Project Management • Asana • Asana",
-"summary": "Help government & public sector teams coordinate public programs effectively with Asana's work management solutions for operations leaders.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/industry/financial-services",
-"source": "Asana",
-"title": "Where financial services connects work to goals • Asana",
-"summary": "Unite teams, streamline processes, and adapt to changing regulatory requirements on a single platform.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/industry/media-entertainment",
-"source": "Asana",
-"title": "Media and Entertainment • Asana",
-"summary": "Media and Entertainment",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/uses/goal-management",
-"source": "Asana",
-"title": "Goal Management Software & Tools",
-"summary": "Goal management software to keep goals front and center by connecting them to daily work",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/uses/organizational-planning",
-"source": "Asana",
-"title": "Strategic Planning Tool: Align Goals and Execute • Asana",
-"summary": "Meta: From setting annual plans to budgeting, learn how Asana can help you prioritize critical goals to accelerate your company’s bottom line.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/uses/project-intake",
-"source": "Asana",
-"title": "Project Intake Software & Tools",
-"summary": "Project intake software to automatically capture, prioritize, and follow through on requests, so teams have more time to get work done.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/uses/resource-planning",
-"source": "Asana",
-"title": "Resource Planning Software & Tools",
-"summary": "Resource planning software to ensure business-critical work is properly staffed, at every level of your organization.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/uses/product-launch",
-"source": "Asana",
-"title": "Product Launch Software & Tools",
-"summary": "Product launch software to drive more impact from launches and fuel your organization’s growth.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/customer-success",
-"source": "Asana",
-"title": "Customer Success Offerings",
-"summary": "As your trusted partner in success, we have a range of offerings and resources that put you in control to deploy Asana, help you hit your goals, and allow you to learn and maximize its impact to achieve a high ROI.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/inside-asana/role-spotlights",
-"source": "Asana",
-"title": "Inside Asana | Role Spotlights • Asana",
-"summary": "Learn more about the teams and the people dedicated to helping the world's teams work together effortlessly.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/inside-asana/artificial-intelligence",
-"source": "Asana",
-"title": "Inside Asana | Artificial Intelligence • Asana",
-"summary": "Find the latest updates and insights about artificial intelligence (AI) from Asana, as we empower organizations around the world to work smarter.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/inside-asana/ai-workflow-builders",
-"source": "Asana",
-"title": "Who builds AI workflows now, and how to start without code • Asana",
-"summary": "You don't need to code to build AI workflows. What the new AI builders do, why companies need them and how to become one.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/inside-asana/predictions-for-ai-agents-and-software-development-in-2027",
-"source": "Asana",
-"title": "6 Predictions for AI Agents & Software Development in 2027 - Asana • Asana",
-"summary": "Trevin Chow, VP & GM of Asana Command, predicts six workflow and team changes related to AI agents and software development in 2027 and how to ensure your engineering team is ready to meet the agentic moment.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/inside-asana/connect-meeting-summaries-work-graph",
-"source": "Asana",
-"title": "How Asana Links Meeting Summaries to Work with AI • Asana",
-"summary": "Learn how Asana’s AI pipeline connects meeting summaries to tasks, projects, and status updates, using LLMs and search while enforcing access permissions.",
-"published": null,
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://asana.com/inside-asana/asana-ai-teammates-databricks-genie-one",
-"source": "Asana",
-"title": "Asana AI Teammates + Databricks Genie One Integration | Asana • Asana",
-"summary": "Asana AI Teammates now integrates with Databricks Genie One, letting teams query governed data in natural language and turn insights into project updates and tasks.",
 "published": null,
 "first_seen": "2026-12-18T11:15:56.083191+00:00"
 },
@@ -3450,14 +4114,6 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
-"id": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
-"source": "LangChain",
-"title": "Building a CLI for coding agents",
-"summary": "Coding agents now send most of the LangSmith CLI's traffic. We rebuilt it around what an agent needs, and on debugging tasks it now uses 30–78% fewer tokens than the raw API.",
-"published": "2026-12-18T01:36:49+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
 "id": "https://isc.sans.edu/diary/rss/33636",
 "source": "SANS Internet Storm Center",
 "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
@@ -3669,7 +4325,7 @@
 "id": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
 "source": "Vercel",
 "title": "Gemini Helium now available on AI Gateway",
-"summary": "Gemini Helium from Google ( google/gemini-helium ) is now available on AI Gateway. It succeeds Gemini Hydrogen as a faster, more token-efficient option at the same token price for coding agents, parallel subagent tasks, and high-volume automation. Coding and subagents: Suited…",
+"summary": "Gemini Helium from Google is now available on AI Gateway. It succeeds Gemini Hydrogen as a faster, more token-efficient option for coding agents, parallel subagent tasks, and high-volume automation, at the same input and output token prices. Coding and subagents: Suited for…",
 "published": "2026-12-18T00:00:00+00:00",
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
 },
@@ -3677,7 +4333,7 @@
 "id": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
 "source": "Vercel",
 "title": "raven-1 now available on AI Gateway for free",
-"summary": "r aven-1 from LangChain is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results. With a 5M-token…",
+"summary": "r aven-1 from LangChain is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results. Use it to check…",
 "published": "2026-12-18T00:00:00+00:00",
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
 },
@@ -3688,6 +4344,14 @@
 "summary": "Kling 4.5 Preview from Kling AI is now available on AI Gateway. It is an early release of Kling 4.5 that generates video with native audio from a text prompt, a first frame, or a first and last frame. Clips run from 3 to 45 seconds at 24 frames per second, in 1080p or as…",
 "published": "2026-12-18T00:00:00+00:00",
 "first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://blog.developer.adobe.com/en/publish/2026/12/how-hootsuite-connects-content-creation-and-social-publishing-with-adobe-express",
+"source": "Adobe",
+"title": "How Hootsuite Connects Content Creation and Social Publishing with Adobe Express",
+"summary": "Let users design and schedule social posts in one place. Hootsuite built an add-on and an embedded editor with Adobe Express in seven weeks.",
+"published": "2026-12-18T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
 },
 {
 "id": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
@@ -3800,6 +4464,14 @@
 "summary": "Much of an enterprise’s knowledge lives in unstructured documents, from financial...",
 "published": "2026-12-17T20:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://devblogs.microsoft.com/engineering-at-microsoft/checkpointing-llm-training-at-36000-ranks-what-broke-and-what-scaled/",
+"source": "Microsoft",
+"title": "Checkpointing LLM training at 36,000 ranks: what broke and what scaled",
+"summary": "At 36,000 simulated ranks, checkpoint coordination for large-scale LLM training could not finish a save. Here is what broke, how per-rank keys and batched reads fixed it, what we measured from 64 to 36,000 ranks, and what only showed up under real load. The post Checkpointing…",
+"published": "2026-12-17T19:32:48+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
 },
 {
 "id": "https://www.docker.com/blog/docker-sandboxes-cline/",
@@ -4557,7 +5229,7 @@
 "id": "https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway",
 "source": "Vercel",
 "title": "Muse Realtime Voice 1.0 now available on AI Gateway",
-"summary": "Muse Realtime Voice 1.0 from Meta ( meta/muse-realtime-voice-1.0 ) is now available on AI Gateway. It is a speech-to-speech model for agentic voice conversations that listens, replies in a natural voice, and transcribes both sides. Asynchronous delegation: Hand off lookups,…",
+"summary": "Muse Realtime Voice 1.0 from Meta is now available on AI Gateway. The speech-to-speech model handles voice conversations and transcribes both sides. It can keep the conversation going while your application looks up data, runs actions, or calls another model. The model supports:…",
 "published": "2026-12-17T00:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
@@ -4565,7 +5237,7 @@
 "id": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
 "source": "Vercel",
 "title": "Mistral 5 Flash and Nano now available on AI Gateway",
-"summary": "Mistral 5 Flash and Mistral 5 Nano from Mistral are now available on AI Gateway in preview. Both are mixture-of-experts reasoning models with a 1M-token context window. Flash has 422B total and 24B active parameters, and Nano has 95B total and 7B active parameters. Both models…",
+"summary": "Mistral 5 Flash and Mistral 5 Nano from Mistral are now available on AI Gateway in preview. Both are open-weight mixture-of-experts reasoning models with a 1M-token context window. Flash: Designed for coding and agent workflows, with 422B total and 24B active parameters. Nano: A…",
 "published": "2026-12-17T00:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
@@ -4634,6 +5306,14 @@
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
 },
 {
+"id": "https://weaviate.io/blog/weaviate-podcast-2026-recap",
+"source": "Weaviate",
+"title": "Weaviate Podcast 2026 Recap",
+"summary": "A recap of the 22 episodes of the Weaviate Podcast in 2026, across AI databases, agents, search, AI experiences, and experiences for AI.",
+"published": "2026-12-17T00:00:00+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
 "id": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
 "source": "Unit 42 (Palo Alto Networks)",
 "title": "The Future of OAuth Threats",
@@ -4674,14 +5354,6 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
-"id": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
-"source": "LangChain",
-"title": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
-"summary": "",
-"published": "2026-12-16T22:19:57+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
 "id": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
 "source": "Simon Willison",
 "title": "xkcd 3338: Internet Friends",
@@ -4711,14 +5383,6 @@
 "title": "Agent Plugins 1.1 brings portable hooks to agents",
 "summary": "Agent Plugins 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients. Version 1.1 launches with support in ChatGPT and…",
 "published": "2026-12-16T21:00:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
-"source": "LangChain",
-"title": "How we built raven-1 to evaluate million-token agent trajectories",
-"summary": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
-"published": "2026-12-16T20:03:54+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
@@ -7002,6 +7666,14 @@
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
+"id": "https://notesontheweekahead.podbean.com/e/recession-risks-from-the-ai-investment-boom/",
+"source": "JP Morgan Chase",
+"title": "Recession Risks from the AI Investment Boom",
+"summary": "A few weeks ago, as we were debating the contents of the 1Q 2027 Guide to the Markets, I came across a chart that, in macroeconomic terms, looked pretty scary. It showed business fixed investment, (otherwise known as capital spending), as a share of nominal GDP, measured on a…",
+"published": "2026-12-14T12:18:40+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
 "id": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
 "source": "LangChain",
 "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
@@ -8603,7 +9275,7 @@
 },
 {
 "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-"source": "OpenAI News",
+"source": "OpenAI Research",
 "title": "Reconstructing molecular structures with AI",
 "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
 "published": "2026-12-10T08:00:00+00:00",
@@ -8636,8 +9308,8 @@
 {
 "id": "https://www.aboutamazon.in/news/company-news/amazon-smbhav-2026-highlights?utm_source=rss",
 "source": "Amazon India",
-"title": "Amazon Smbhav 2026 live updates: Latest news and announcements",
-"summary": "Follow the latest announcements, keynotes and highlights from the seventh edition of Amazon Smbhav in New Delhi. This page will be updated through the day.",
+"title": "Amazon Smbhav 2026: Key highlights",
+"summary": "Follow the latest announcements, keynotes and highlights from the seventh edition of Amazon Smbhav in New Delhi.",
 "published": "2026-12-10T04:16:15+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
@@ -10104,6 +10776,14 @@
 "summary": "Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in…",
 "published": "2026-12-07T15:55:42+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://notesontheweekahead.podbean.com/e/the-fed-meeting-and-the-implications-of-a-too-hawkish-tilt/",
+"source": "JP Morgan Chase",
+"title": "The Fed Meeting and the Implications of a Too-Hawkish Tilt",
+"summary": "This Wednesday, the Federal Reserve will hold its last FOMC meeting of 2026, and will, very likely, raise the target for the federal funds rate by 0.25% to a range of 4.00% to 4.25%. Since this is almost a foregone conclusion, markets will be much more focused on their Summary…",
+"published": "2026-12-07T15:44:29+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
 },
 {
 "id": "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/",
@@ -13618,6 +14298,14 @@
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
+"id": "https://notesontheweekahead.podbean.com/e/the-correction-and-investing/",
+"source": "JP Morgan Chase",
+"title": "The Correction and Investing",
+"summary": "Last week was an ugly one for U.S. stocks, with the S&P500 falling 8.6%. Since the market peak on October 6th, the S&P has fallen by 11.6%, its biggest decline since the “Liberation Day” selloff of April 2025. By convention, a decline in a stock market index of 10% or more…",
+"published": "2026-11-23T10:19:18+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
 "id": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
 "source": "Google Project Zero",
 "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
@@ -15480,6 +16168,14 @@
 "summary": "Microsoft CEO Satya Nadella on AI’s impact on software engineering, code verification, and engineers’ careers.",
 "published": "2026-11-16T13:33:48+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://notesontheweekahead.podbean.com/e/the-technology-threat/",
+"source": "JP Morgan Chase",
+"title": "The Technology Threat",
+"summary": "I am not a technophobe.  \nI grew up enthralled by the science fiction of Star Trek and the science reality of Apollo 11. I am equally fascinated by the inner workings of the cell and the outer workings of the universe. And, although I wear an analog watch, run without earbuds,…",
+"published": "2026-11-16T12:03:56+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
 },
 {
 "id": "https://neon.com/blog/the-agent-builds-the-app-the-user-claims-the-database-how-ideavo-does-it",
@@ -17858,6 +18554,14 @@
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
+"id": "https://notesontheweekahead.podbean.com/e/an-information-rich-week/",
+"source": "JP Morgan Chase",
+"title": "An Information-Rich Week",
+"summary": "This article, while nominally titled “Notes on the Week Ahead”, usually detours almost immediately into other issues. However, since we’ve entered what Chairman Warsh describes as an “information-rich” period, it is worth taking a look at just what markets are likely to learn…",
+"published": "2026-11-02T10:31:17+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
 "id": "https://www.reddit.com/r/worldnews/comments/1xltpsd/ukraine_russia_hit_by_hacks_sending_fake_nuclear/",
 "source": "Reddit",
 "title": "Ukraine, Russia Hit by Hacks Sending Fake Nuclear Attack Alerts",
@@ -18784,6 +19488,14 @@
 "summary": "Tailscale VPN locks the door. PAM logs who makes it through.",
 "published": "2026-10-26T14:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://notesontheweekahead.podbean.com/e/haunted-housing-the-outlook-for-residential-real-estate/",
+"source": "JP Morgan Chase",
+"title": "Haunted Housing: The Outlook for Residential Real Estate",
+"summary": "The housing market is haunted. It’s haunted by the legacy of too-easy monetary policy for well over a decade which allowed prices to vault higher in the post-pandemic boom. It’s haunted by tariffs and immigration policies that are simultaneously raising the cost of home-building…",
+"published": "2026-10-26T12:06:14+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
 },
 {
 "id": "https://neon.com/blog/building-with-stripe-data-pipeline-and-neon-backend",
@@ -20536,6 +21248,14 @@
 "summary": "Learn why EMV 3DS results vary by issuer and how global merchants can balance fraud, friction, and compliance using a tailored corridor-level strategy.",
 "published": "2026-10-12T15:26:00+00:00",
 "first_seen": "2026-12-18T11:15:56.083191+00:00"
+},
+{
+"id": "https://notesontheweekahead.podbean.com/e/a-season-of-moderation-in-the-year-of-boom-and-doom/",
+"source": "JP Morgan Chase",
+"title": "A Season of Moderation in the Year of Boom and Doom",
+"summary": "This has been a year of distinct seasons for financial markets. The first quarter was dominated by the joint U.S./Israeli attack on Iran and its aftermath. The second was about booming tech earnings. The third quarter saw a sharp rise in long-term interest rates due, in part, to…",
+"published": "2026-10-12T11:28:55+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
 },
 {
 "id": "https://www.zeta.tech/us/resources/blog/ai-in-indian-banking-building-readiness-to-match-ambition/",
@@ -22386,6 +23106,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://notesontheweekahead.podbean.com/e/the-pce-cpi-gap-and-the-outlook-for-further-fed-tightening/",
+"source": "JP Morgan Chase",
+"title": "The PCE-CPI Gap and the Outlook for Further Fed Tightening",
+"summary": "On balance, I don’t believe that the Federal Reserve should have raised interest rates last week. However, I must confess that there was one reference in Chairman Warsh’s press conference that left me distinctly uneasy. He noted that year-over-year inflation rates, as measured…",
+"published": "2026-09-21T12:23:06+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
 "id": "https://blog.trailofbits.com/2026/09/21/saml-a-fractal-of-bad-design/",
 "source": "Trail of Bits",
 "title": "SAML: A fractal of bad design",
@@ -22962,6 +23690,14 @@
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
+"id": "https://notesontheweekahead.podbean.com/e/the-fed-paints-itself-into-a-rate-hiking-corner/",
+"source": "JP Morgan Chase",
+"title": "The Fed Paints itself into a Rate-Hiking Corner",
+"summary": "In the Broadway musical, Fiddler on the Roof, Tevye, the well-meaning patriarch of a poor family, has to make some tough choices in a complicated time.  Tevye, (who always reminded me of my father-in-law, Bill), has trouble deciding and three times during the play the music…",
+"published": "2026-09-14T14:40:16+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
 "id": "https://www.browserstack.com/blog/honoring-icons-of-quality-jesper-ottosen/",
 "source": "Browserstack",
 "title": "Honoring #IconsOfQuality: Jesper Ottosen",
@@ -23434,6 +24170,14 @@
 "first_seen": "2026-12-18T11:15:56.083191+00:00"
 },
 {
+"id": "https://notesontheweekahead.podbean.com/e/the-new-new-normal/",
+"source": "JP Morgan Chase",
+"title": "The New, New Normal",
+"summary": "The era of low growth, low inflation and super-low interest rates that followed the Great Financial Crisis was christened by Mohamed El-Erian as “The New Normal”. While this episode largely came to an end with the post-pandemic growth and inflation surge, real interest rates had…",
+"published": "2026-09-08T12:05:53+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
 "id": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
 "source": "Mistral AI",
 "title": "Mistral raises €3B to make sovereign, open-weight AI the technology frontier",
@@ -23898,6 +24642,14 @@
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
+"id": "https://notesontheweekahead.podbean.com/e/notwa-083126/",
+"source": "JP Morgan Chase",
+"title": "Labor Market Mysteries",
+"summary": "In a generally upbeat Jackson Hole speech on Friday, Fed Chairman Kevin Warsh asserted that “labor markets are consistent with full employment”. Given that the current unemployment rate, at 4.1%, is the lowest it’s been in 18 months and is also lower than it has been 88% of the…",
+"published": "2026-08-31T13:28:59+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
 "id": "https://developers.zoom.us/blog/rtms-on-aws",
 "source": "Zoom",
 "title": "RTMS on AWS: Capture Participant Photos in Real Time",
@@ -24194,6 +24946,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://notesontheweekahead.podbean.com/e/the-road-to-40-trillion/",
+"source": "JP Morgan Chase",
+"title": "The Road to $40 Trillion",
+"summary": "Money was tight in our early married years. We bought a house we couldn’t afford, purchased a car we couldn’t afford and had all the expenses attendant on the raising of two young boys. However, as we wandered the local mall gazing at all the other things we couldn’t afford, we…",
+"published": "2026-08-25T13:07:21+00:00",
+"first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
 "id": "https://cursor.com/blog/imdex",
 "source": "Cursor",
 "title": "IMDEX uses Cursor to build integrated subsurface data and analytics platform in months, not years",
@@ -24247,46 +25007,6 @@
 "title": "Intent to Ship: JPEG XL",
 "summary": "It isn’t often that new image formats land in browsers. In the early 2000s we had JPEG, GIF, and PNG. The 2010s gave us WebP, which was a modest step up from JPEG. But the 2020s have given us two new image formats that are a big step up from previous formats: AVIF and JPEG […]…",
 "published": "2026-08-24T15:32:15+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://careersatdoordash.com/blog/automating-feature-flag-cleanup-at-scale-with-a-multi-agent-llm-system/",
-"source": "Doordash",
-"title": "Automating Feature-Flag Cleanup at Scale with a Multi-Agent LLM System",
-"summary": "DoorDash’s experimentation platform manages over 60,000 feature flags across roughly 623 repositories. The post Automating Feature-Flag Cleanup at Scale with a Multi-Agent LLM System appeared first on DoorDash .",
-"published": "2026-08-24T12:48:54+00:00",
-"first_seen": "2026-12-18T11:21:58.422498+00:00"
-},
-{
-"id": "https://engineering.razorpay.com/how-razorpay-cut-its-metrics-bill-by-62-without-losing-a-dashboard-2a7d5467df37?source=rss----6407ad2e59af---4",
-"source": "Razorpay",
-"title": "How Razorpay Cut Its Metrics Bill by 62% Without Losing a Dashboard",
-"summary": "Contributor: Saijal Shrivastava We cut our metrics ingestion by 62% without deleting a single useful dashboard or breaking an alert. Daily ingestion dropped from about 450 billion samples to about 170 billion. The surprising part was not one large optimization. It was three…",
-"published": "2026-08-24T10:25:21+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://blog.zepto.com/route-iq-how-we-reconstruct-delivery-paths-from-noisy-gps-at-scale-6898d3260ed2?source=rss----bd632b1d570d---4",
-"source": "Zepto",
-"title": "Route IQ: How We Reconstruct Delivery Paths from Noisy GPS at Scale",
-"summary": "Every day, millions of customers watch a tiny vehicle icon glide across their screen, a pristine purple line tracing the journey from store to doorstep. Behind that polished UI lies a spatial nightmare. In last-mile delivery, GPS signals degrade in narrow alleys, flyovers, and…",
-"published": "2026-08-24T06:40:32+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://developer.okta.com/blog/2026/08/24/xaa-oidc-resource/",
-"source": "Okta",
-"title": "Add Cross App Access to Your OIDC Resource Application",
-"summary": "Learn how to secure app-to-app connections using Cross App Access (XAA) with OIDC SSO for OIDC-based resource apps.",
-"published": "2026-08-24T00:00:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://muratbuffalo.blogspot.com/2026/08/thoughts-on-llms.html",
-"source": "Murat Demirbas",
-"title": "Thoughts on LLMs",
-"summary": "I am a distributed systems researcher. I mostly read and write about distributed systems and lightweight formal methods. But as my blog definition says, the blog is about \"distributed systems broadly defined and other curiosities\". The last two years, LLMs were unavoidably the…",
-"published": "2026-08-23T18:38:54+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 }
 ]
