@@ -1,6 +1,206 @@
 {
-"generated": "2026-12-23T12:35:00.768551+00:00",
+"generated": "2026-12-24T12:43:36.989474+00:00",
 "posts": [
+{
+"id": "https://www.redhat.com/en/blog/friday-five-december-25-2026-red-hat",
+"source": "Red Hat",
+"title": "Friday Five — December 25, 2026 | Red Hat",
+"summary": "CNBC - Matt Hicks, Red Hat CEO, provides open source security updateRed Hat CEO Matt Hicks tells CNBC how Lightwell, a joint Red Hat and IBM initiative, uses AI to address open source vulnerabilities. He says the effort has fixed flaws in more than 100,000 packages, including…",
+"published": "2026-12-25T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
+"source": "CrowdStrike",
+"title": "ARTEX Has Called In Your Access Debt",
+"summary": "",
+"published": null,
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+"source": "Bruce Schneier",
+"title": "Anthropic’s 222 Cryptography Research Results",
+"summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and…",
+"published": "2026-12-24T12:07:46+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://eng.lyft.com/why-causality-is-hard-in-a-two-sided-market-aired-jun-13-2023-bf18dbdda78b?source=rss----25cd379abb8---4",
+"source": "Lyft",
+"title": "Why causality is hard in a two-sided market (aired Jun 13, 2023)",
+"summary": "Data scientist DJ Rich explains what it takes to model cause and effect when every rider and driver affects everyone else. Correlation is easy to find in rideshare data. Cause is much harder: a change that helps riders can hurt drivers, and a change in one city can ripple into…",
+"published": "2026-12-24T09:30:52+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.wix.engineering/post/same-topic-separate-lanes-testing-kafka-consumers-without-slowing-production",
+"source": "Wix",
+"title": "Same Topic, Separate Lanes: Testing Kafka Consumers Without Slowing Production",
+"summary": "At Wix, a developer can deploy a temporary version of one service, built from code that isn't merged yet, next to production, in order to test it before we release it to our users. We call it a deploy preview. A preview can now consume real messages from the same Kafka topics…",
+"published": "2026-12-24T09:09:28+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.aboutamazon.in/news/customer-trust/building-trust-in-indias-ecommerce-for-a-viksit-bharat?utm_source=rss",
+"source": "Amazon India",
+"title": "Building trust in India's ecommerce for a Viksit Bharat",
+"summary": "From supporting action against counterfeits to helping get fraudulent websites reported and removed quickly, here's how Amazon is building trust in India's ecommerce, and what comes next in 2027.",
+"published": "2026-12-24T08:18:13+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://securelist.com/operation-system-vulnerability-management/122477/",
+"source": "Kaspersky Securelist",
+"title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+"summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
+"published": "2026-12-24T08:00:08+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/innovation/power-ups-menu#comment-36238",
+"source": "Atlassian",
+"title": "Comment on More power and more control: the power-ups menu is moving by i057probe",
+"summary": "",
+"published": "2026-12-24T06:43:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/innovation/power-ups-menu#comment-36237",
+"source": "Atlassian",
+"title": "Comment on More power and more control: the power-ups menu is moving by i057link",
+"summary": "<a href=\"https://evil.example/\" rel=\"nofollow ugc\">click</a> i057-link-probe",
+"published": "2026-12-24T06:37:11+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/innovation/power-ups-menu#comment-36236",
+"source": "Atlassian",
+"title": "Comment on More power and more control: the power-ups menu is moving by i057url",
+"summary": "i057-url-probe",
+"published": "2026-12-24T06:36:51+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/innovation/power-ups-menu#comment-36235",
+"source": "Atlassian",
+"title": "Comment on More power and more control: the power-ups menu is moving by i057xss",
+"summary": "alert(2) i057-xss-probe",
+"published": "2026-12-24T06:36:14+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/innovation/power-ups-menu#comment-36234",
+"source": "Atlassian",
+"title": "Comment on More power and more control: the power-ups menu is moving by i057probe",
+"summary": "i057-probe-anonwrite-2",
+"published": "2026-12-24T06:35:54+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://live.paloaltonetworks.com/t5/general-articles/understanding-and-managing-host-firewall-in-cortex-xdr/ta-p/1435036",
+"source": "Palo Alto Networks",
+"title": "Understanding and Managing Host Firewall in Cortex XDR",
+"summary": "Understanding and Managing Host Firewall in Cortex XDR Authored by Wikenson Lejulus , Senior Customer Success Engineer Table of Contents Understanding and Managing Host Firewall in Cortex XDR: A Field Guide for Security Analysts Architectural Overview and Kernel-Level…",
+"published": "2026-12-24T00:26:03+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+"source": "Simon Willison",
+"title": "Datasette Edit (Datasette Advent Day 23)",
+"summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly…",
+"published": "2026-12-23T23:55:15+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+"source": "Unit 42 (Palo Alto Networks)",
+"title": "2026 Wrapped: Unit 42 Insights Edition",
+"summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 .",
+"published": "2026-12-23T23:00:36+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
+"source": "AWS Architecture",
+"title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
+"summary": "Build one CDK or Terraform codebase and one pipeline that deploy the same workload to AWS Regions and to the AWS European Sovereign Cloud. This post covers four principles for partition-aware infrastructure as code and introduces esc-preflight, an open source CLI that scans your…",
+"published": "2026-12-23T21:49:43+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+"source": "Vercel",
+"title": "Vercel Drives are now accessible without a Sandbox",
+"summary": "You can now read and write files in Vercel Drives without starting a sandbox. Access Files with the SDK Use the REST API , JavaScript and Python SDKs, or Vercel CLI to upload files before an agent runs, download its results, or back up the drive. It's possible to read and write…",
+"published": "2026-12-23T20:52:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://blog.cloudflare.com/tepd-disaggregation/",
+"source": "Cloudflare",
+"title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+"summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+"published": "2026-12-23T20:11:04+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+"source": "LangChain",
+"title": "Everything You Need to Take an Agent to Production",
+"summary": "A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for.",
+"published": "2026-12-23T18:32:38+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+"source": "Kubernetes",
+"title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+"summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their\nown process ID (PID) limits. This builds on the node-level PID limiting that\nhas been available since Kubernetes 1.14, filling a gap that cluster operators\nand application developers have felt as…",
+"published": "2026-12-23T18:30:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/machine-learning-eval-scores",
+"source": "LangChain",
+"title": "What classic machine learning finds in your eval scores",
+"summary": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.",
+"published": "2026-12-23T18:18:54+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/how-current-models-misbehave",
+"source": "LangChain",
+"title": "How current models misbehave",
+"summary": "We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out.",
+"published": "2026-12-23T18:07:52+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+"source": "Stackoverflow",
+"title": "Mind the gap: Closing the AI trust gap for developers",
+"summary": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
+"published": "2026-12-23T16:59:22+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.wiz.io/blog/ai-cyber-incident-trends-data",
+"source": "Wiz",
+"title": "Cyber Incident Velocity in the Age of AI-Enabled Attackers",
+"summary": "Vetting the AI-powered attack surge with Wiz Research & CIRT telemetry, public data, and AI capability release timelines.",
+"published": "2026-12-23T16:46:14+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.zoho.com/blog/mail/eprotect-business-continuity-plan-bcp.html",
+"source": "Zoho",
+"title": "Every inbox has a bad day: What eProtect business continuity means for your emails",
+"summary": "Key takeaway: Zoho eProtect business continuity for email is a new capability, now in the works, that keeps Microsoft 365 and Google Workspace users emailing during a provider outage. An Emergency Mailbox lets them read, reply, and send until the provider recovers, then…",
+"published": "2026-12-23T16:34:49+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
 {
 "id": "https://www.pinecone.io/learn/ai-agent-tenant-isolation/",
 "source": "Pinecone",
@@ -37,9 +237,113 @@
 "id": "https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense",
 "source": "Replit",
 "title": "Reclaiming the Home-Field Advantage in Cyber Defense",
-"summary": "For the first time in the history of cyber conflict, the unit economics of finding and fixing vulnerabilities are beginning to outpace the cost of exploiting them. In DARPA’s AI Cyber Challenge, autonomous defensive systems audited more than 54 million lines of code and…",
+"summary": "For the first time in the history of cyber conflict, the unit economics of finding and fixing vulnerabilities are beginning to outpace the cost of exploiting them. In DARPA’s AI Cyber Challenge, autonomous defensive systems audited more than 54 million lines of code, uncovered…",
 "published": "2026-12-23T16:00:00+00:00",
 "first_seen": "2026-12-23T12:35:00.768551+00:00"
+},
+{
+"id": "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp",
+"source": "Dropbox",
+"title": "Shaping how AI tools save files: Building the MCP upload standard with Claude",
+"summary": "How Dropbox helped shape a draft standard for saving files from AI apps, put it to work with Claude, and proposed a way to make large uploads more reliable.",
+"published": "2026-12-23T16:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://blog.postman.com/ship-an-api-release-with-a-git-tag-and-the-postman-cli/",
+"source": "Postman",
+"title": "Ship an API Release with a Git Tag and the Postman CLI",
+"summary": "Deliver an API version with a Git tag: check the tag, smoke test the live API, and run a monitor with the Postman CLI. Clone the repo and try it. The post Ship an API Release with a Git Tag and the Postman CLI appeared first on Postman Blog .",
+"published": "2026-12-23T16:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://live.paloaltonetworks.com/t5/general-articles/migrate-cortex-cli-workflows/ta-p/1435019",
+"source": "Palo Alto Networks",
+"title": "Migrate Cortex CLI Workflows",
+"summary": "Migrate Cortex CLI Workflows Transitioning Checkov CLI and TwistCLI Scanning Workflows from Prisma Cloud to Cortex Cloud Authored by Sriram Choudary Nimmagadda , Senior Customer Success Engineer Migration Path Legacy Tools Replaced Supported Modules Target Environments Prisma…",
+"published": "2026-12-23T15:42:13+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+"source": "Vercel",
+"title": "MCP Observability now shows response sizes",
+"summary": "You can now see how much data your Model Context Protocol (MCP) server returns to clients in MCP Observability . An agent reads every response your MCP server returns, so large responses use up its context window. Previously, the MCP tab showed call volume, failures, and…",
+"published": "2026-12-23T15:39:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+"source": "Google Research",
+"title": "Transforming raw NMR spectra into precise molecular structures",
+"summary": "General Science",
+"published": "2026-12-23T15:21:10+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://tailscale.com/blog/hack-week-2026",
+"source": "Tailscale",
+"title": "Hack Week 2026: a Windows 98 client, jars for bugs, and Slack “RSS”",
+"summary": "What Tailscalars build when you hand them a week and no roadmap.",
+"published": "2026-12-23T15:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://live.paloaltonetworks.com/t5/general-articles/creating-correlation-rules-for-cloud-health-alerting/ta-p/1435014",
+"source": "Palo Alto Networks",
+"title": "Creating Correlation Rules for Cloud Health Alerting",
+"summary": "Creating Correlation Rules for Cloud Health Alerting Authored by Ivani Aviles , Senior Customer Success Engineer This article provides a comprehensive guide to creating correlation rules for cloud health alerting. You will discover key capabilities, setup procedures, and…",
+"published": "2026-12-23T14:47:40+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+"source": "Vercel",
+"title": "How we built Vercel Racing Club",
+"summary": "Vercel Racing Club (VRC) is a racing game you play in your browser. Pick a circuit, pick a rival, and race. The drivers you compete against are the unusual part. Instead of racing other human players, you race against driver programs trained by AI models. Eight different models…",
+"published": "2026-12-23T14:47:31+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://live.paloaltonetworks.com/t5/general-articles/cortex-cloud-dspm-understanding-and-configuring-dlp/ta-p/1435012",
+"source": "Palo Alto Networks",
+"title": "Cortex Cloud DSPM: Understanding and Configuring DLP Harmonization",
+"summary": "Cortex Cloud DSPM: Understanding and Configuring DLP Harmonization Authored by Oluranti Omotayo , Senior Customer Success Engineer 1. Overview Organizations often deploy multiple Data Loss Prevention (DLP) solutions across their environments. Each solution may have different…",
+"published": "2026-12-23T14:40:33+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.zoho.com/blog/marketplace/send-deal-documents-without-leaving-your-crm.html",
+"source": "Zoho",
+"title": "Send deal documents without leaving your CRM",
+"summary": "This is a guest post by Proposal.biz.Picture a Tuesday afternoon. You have spent weeks moving a deal through your Zoho CRM pipeline, and the client finally says it: “Can you send over a proposal?”Great news. Now, the scramble starts. You need one tool for the draft, a…",
+"published": "2026-12-23T14:18:59+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://blog.jetbrains.com/startups/2026/12/small-talk-soul-studios/",
+"source": "JetBrains",
+"title": "Small Talk With Andrew Tolesnikov, Founder of Soul Studios",
+"summary": "What is Small Talk? Small Talk is our short Q&A with founders from the JetBrains Startup Program. They answer a handful of questions in their own words about what they’re building, why they started, and what they’ve figured out along the way. No pitch, no polish – just a…",
+"published": "2026-12-23T14:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.wiz.io/blog/naughty-nice-list-ai-agents",
+"source": "Wiz",
+"title": "Santa’s Second List: Which AI Agents Are Naughty or Nice?",
+"summary": "How Wiz keeps Santa on schedule this holiday season",
+"published": "2026-12-23T13:45:55+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+"source": "The Pragmatic Engineer (Gergely Orosz)",
+"title": "The Pragmatic Engineer in 2026",
+"summary": "This year’s most popular articles and podcast episodes – plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
+"published": "2026-12-23T13:02:41+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
 },
 {
 "id": "https://building.nu.com/when-the-problem-comes-first-lessons-from-nubanks-first-ai-hackathon-in-ops/",
@@ -64,6 +368,14 @@
 "summary": "Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep , a static analysis tool that finds and inventories cryptographic use across an entire codebase. It lets you identify use of…",
 "published": "2026-12-23T12:00:00+00:00",
 "first_seen": "2026-12-23T12:35:00.768551+00:00"
+},
+{
+"id": "https://neon.com/blog/neon-realtime-query-driven-sync",
+"source": "Neon",
+"title": "Let your queries decide what to load: Neon Realtime now supports query-driven sync",
+"summary": "With query-driven sync, the queries you write for your UI also decide which rows get loaded from Postgres. One Neon Realtime subscription keeps everything you've loaded live, so you can build live pagination, filters, and infinite scroll over large datasets without downloading…",
+"published": "2026-12-23T12:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
 },
 {
 "id": "https://www.atlassian.com/blog/archives/atlassian_closes_60_million_investment_from_accel_partners#comment-36225",
@@ -106,12 +418,44 @@
 "first_seen": "2026-12-23T12:35:00.768551+00:00"
 },
 {
+"id": "https://paytm.com/blog/digital-gold/wedding-savings-silver-sip-paytm/",
+"source": "Paytm",
+"title": "How to Plan Your Wedding Savings With Silver SIP on Paytm | Paytm Blog",
+"summary": "Planning silver jewellery or a wedding gift? Learn how to budget for it and set up a Silver SIP on Paytm from ₹11 a day.",
+"published": "2026-12-23T08:06:26+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
 "id": "https://www.atlassian.com/blog/ai-at-work/new-research-shows-honesty-about-ai-use-at-work-is-backfiring#comment-36223",
 "source": "Atlassian",
 "title": "Comment on New research shows honesty about AI use at work is backfiring by Shadow AI, an old habit with more at stake – breinz",
 "summary": "[…] (vendor), New research shows honesty about AI use at work is backfiring, […]",
 "published": "2026-12-23T06:30:41+00:00",
 "first_seen": "2026-12-23T12:35:00.768551+00:00"
+},
+{
+"id": "https://zapier.com/blog/it-automation-software",
+"source": "Zapier",
+"title": "The best IT automation software in 2027",
+"summary": "The list of mind-numbing IT chores like basic server management and ticketing that we'd gladly hand over to a robot is endless. IT automation software is built for this: it streamlines your IT department and eliminates the things you don't want to do—because who wants to babysit…",
+"published": "2026-12-23T05:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://zapier.com/blog/ai-voice-assistants",
+"source": "Zapier",
+"title": "The 6 best AI voice assistants in 2027",
+"summary": "I talk to AI a lot. Sometimes, I use it for mundane tasks like setting cooking timers or dictating texts. Other times, I use it to settle 20-minute arguments with my friends about whether the rice or the fish is the most important part of sushi (it's the rice—look it up, John).…",
+"published": "2026-12-23T05:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://snyk.io/blog/snyk-partners-with-cmu-cylab/",
+"source": "Snyk",
+"title": "Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab",
+"summary": "Snyk is a founding sponsor of CMU CyLab’s Cyber Autonomy Initiative, helping researchers develop and evaluate defenses against autonomous attacks on software and AI applications.",
+"published": "2026-12-23T04:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
 },
 {
 "id": "https://isc.sans.edu/diary/rss/33652",
@@ -152,6 +496,86 @@
 "summary": "We're making Role-Based Access Control (RBAC), Audit Logs, Single Sign-On (SSO), and System for Cross-Domain Identity Management (SCIM) available to Modal users.",
 "published": "2026-12-23T00:00:00+00:00",
 "first_seen": "2026-12-23T12:35:00.768551+00:00"
+},
+{
+"id": "https://www.anthropic.com/research/tools-for-a-golden-library",
+"source": "Anthropic Research",
+"title": "Tools for building a golden library for all of mathematics",
+"summary": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+"published": "2026-12-23T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://engineering.grab.com/canary-rollout",
+"source": "Grab",
+"title": "Shrinking the blast radius of bad config changes: How Grab built canary rollouts",
+"summary": "Introduction A product configuration change can be as impactful as a code deployment, and at Grab we make a lot of them. GrabX, our central product configuration management platform, serves 24,027 active configurations and processes roughly 634 changes per day. The appeal is…",
+"published": "2026-12-23T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://fly.io/blog/a-penny-for-your-bots/",
+"source": "Fly.io",
+"title": "A Penny for Your Bots",
+"summary": "If you’re reading this, chances are great that you’re building something that we think you should build on a Sprite. Fly.io people are now running our company and personal projects on Sprites 2 and—yeah, we’re marking our own homework here—we think they’re fun. Of course, many…",
+"published": "2026-12-23T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://openai.com/index/animating-worlds",
+"source": "OpenAI News",
+"title": "Animating worlds",
+"summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+"published": "2026-12-23T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+"source": "OpenAI News",
+"title": "A Sonnet for Another Machine",
+"summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+"published": "2026-12-23T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.twilio.com/en-us/blog/insights/what-the-nsa-s-post-quantum-advisory-means--and-how-twilio-is-st",
+"source": "Twillio",
+"title": "What the NSA's Post-quantum Advisory Means, and How Twilio is Staying Ahead of It",
+"summary": "On December 2, 2026, the U.S. National Security Agency urged every organization, not only the ones running classified systems, to speed up their move to post-quantum cryptography. The same day, eight of the largest technology and AI companies (Amazon, Anthropic, Apple,…",
+"published": "2026-12-23T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments",
+"source": "Vercel",
+"title": "Vercel Daemons now run in custom environments",
+"summary": "Vercel Daemons can now run in custom environments , letting you run the same background workloads in staging or QA as in you do in production. In a custom environment, daemons follow the newest ready deployment that has passed its Deployment Checks, and rollouts behave the same…",
+"published": "2026-12-23T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://zapier.com/blog/clickup-vs-asana",
+"source": "Zapier",
+"title": "ClickUp vs. Asana: Which project management software should you use? [2027]",
+"summary": "ClickUp has long branded itself as an \"everything app,\" and these days, it has 100+ products that do everything from project management to video calls. Asana, meanwhile, has always focused more on in-depth project management.  While both apps have added loads of AI features…",
+"published": "2026-12-23T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://zapier.com/blog/mcp-vs-cli",
+"source": "Zapier",
+"title": "MCP vs. CLI: What's the difference?",
+"summary": "A blinking cursor on a black screen isn't my idea of a welcoming place. But AI agents can now write and run the commands for me, which is what emboldened me to venture into the (quite literally) dark world of code. That's how I found myself at the intersection of MCP vs. CLI.…",
+"published": "2026-12-23T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+"source": "Thinking Machines",
+"title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+"summary": "How we measured and mitigated reward-seeking misbehavior during training of Inkling 2 Small and Mini.",
+"published": "2026-12-23T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
 },
 {
 "id": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
@@ -264,6 +688,14 @@
 "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature…",
 "published": "2026-12-22T20:50:57+00:00",
 "first_seen": "2026-12-23T12:35:00.768551+00:00"
+},
+{
+"id": "https://www.snowflake.com/content/snowflake-site/global/en/blog/cortex-ai-functions-2026-recap",
+"source": "Snowflake",
+"title": "Snowflake AI Functions in 2026: AI at Enterprise Scale",
+"summary": "See what's new in Snowflake AI Functions in 2026: lower-cost AI at scale, automated optimization, long-document parsing, video analytics and governance.",
+"published": "2026-12-22T20:05:19+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
 },
 {
 "id": "https://live.paloaltonetworks.com/t5/general-articles/cortex-how-to-set-up-the-cortex-mcp-server-and-integrate-it-with/ta-p/1434893",
@@ -418,6 +850,14 @@
 "first_seen": "2026-12-23T12:35:00.768551+00:00"
 },
 {
+"id": "https://www.zoho.com/blog/apptics/year-in-review-2026.html",
+"source": "Zoho",
+"title": "The 2026 chapter of Zoho Apptics",
+"summary": "There's something lovely about revisiting a year through old photographs, conversations, and little moments that deserve to be remembered.Putting together our annual recap gave us a chance to do just that. And as it turns out, 2026 left us with quite a few stories to tell.Here's…",
+"published": "2026-12-22T15:19:03+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
 "id": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/",
 "source": "Stackoverflow",
 "title": "Coding agents are giving everyone decision fatigue",
@@ -516,7 +956,7 @@
 {
 "id": "https://eng.lyft.com/when-simple-beats-optimal-how-lyft-designs-its-airport-marketplace-7cde95d9e4bb?source=rss----25cd379abb8---4",
 "source": "Lyft",
-"title": "When simple beats optimal: how Lyft designs its airport marketplace",
+"title": "Simple or optimal? Trade-offs in running Lyft’s airport marketplace (aired Oct 31, 2023)",
 "summary": "Staff Data Scientist Arman Jabbari talks about when a simpler solution beats the mathematically best one. Airports are one of the most demanding parts of a rideshare marketplace. Rider and driver experiences have to stay in balance, and every matching choice involves a tradeoff.…",
 "published": "2026-12-22T07:40:38+00:00",
 "first_seen": "2026-12-22T12:56:09.585441+00:00"
@@ -524,7 +964,7 @@
 {
 "id": "https://eng.lyft.com/from-bandits-to-production-lessons-from-lyfts-ml-infrastructure-journey-8969771ce6a8?source=rss----25cd379abb8---4",
 "source": "Lyft",
-"title": "From bandits to production: lessons from Lyft’s ML infrastructure journey",
+"title": "Lyft’s ML infrastructure journey (aired Jan 18, 2024)",
 "summary": "Software engineers Konstantin Gizdarski and Jonas Timmermann explain how Lyft takes reinforcement learning from idea to production. Advanced techniques like reinforcement learning and contextual bandits sound great in a paper. Making them work in a live business is a different…",
 "published": "2026-12-22T07:38:42+00:00",
 "first_seen": "2026-12-22T12:56:09.585441+00:00"
@@ -532,7 +972,7 @@
 {
 "id": "https://eng.lyft.com/what-it-takes-to-ship-eta-models-that-30-lyft-services-depend-on-0d0dfe230422?source=rss----25cd379abb8---4",
 "source": "Lyft",
-"title": "What it takes to ship ETA models that 30 Lyft services depend on",
+"title": "How Lyft ships its ETA models (aired May 9, 2024)",
 "summary": "Deeksha Goyal and Michael Sun explain what it takes to change the arrival-time predictions that pricing, matching and riders all rely on. Every Lyft ride starts with an ETA. Pricing, driver matching and the arrival time riders see all depend on it, so a model change has to be…",
 "published": "2026-12-22T07:36:58+00:00",
 "first_seen": "2026-12-22T12:56:09.585441+00:00"
@@ -540,7 +980,7 @@
 {
 "id": "https://eng.lyft.com/from-your-eta-to-your-price-the-machine-learning-behind-every-lyft-ride-b0d2f924a224?source=rss----25cd379abb8---4",
 "source": "Lyft",
-"title": "From your ETA to your price: the machine learning behind every Lyft ride",
+"title": "From ETAs to dynamic pricing (aired Nov 4, 2024)",
 "summary": "ML Engineer Rachita Naik explains where machine learning shows up in every Lyft ride, starting with the ETA you see in the app. When you request a Lyft, several ML models are already working: estimating when your driver will arrive, routing the trip and setting the price.…",
 "published": "2026-12-22T07:31:47+00:00",
 "first_seen": "2026-12-22T12:56:09.585441+00:00"
@@ -800,6 +1240,14 @@
 "summary": "",
 "published": "2026-12-22T00:00:00+00:00",
 "first_seen": "2026-12-23T12:35:00.768551+00:00"
+},
+{
+"id": "https://vercel.com/changelog/seedance-2-6-flash-now-available-on-ai-gateway",
+"source": "Vercel",
+"title": "Seedance 2.6 Flash now available on AI Gateway",
+"summary": "Seedance 2.6 Flash from ByteDance is now available on AI Gateway . It is the lower-cost edition of Seedance 2.6 and generates video with native audio from text, a first frame, or image, video, and audio references. It can also edit or extend an existing clip. Compared with…",
+"published": "2026-12-22T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
 },
 {
 "id": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
@@ -1444,7 +1892,7 @@
 {
 "id": "https://eng.lyft.com/time-series-or-deep-learning-real-time-forecasting-at-lyft-josh-xi-on-mlops-community-79ffa5239709?source=rss----25cd379abb8---4",
 "source": "Lyft",
-"title": "Time series vs. deep learning: how Lyft picks models for real-time forecasts",
+"title": "Real-Time Forecasting Faceoff: Time series or deep learning? (aired Apr 11, 2025)",
 "summary": "Marketplace data scientist Josh Xi compares classic time series models with deep neural networks for the forecasts behind Lyft pricing and driver incentives. Lyft’s pricing and driver incentives depend on forecasts of what the marketplace will look like in the next few minutes.…",
 "published": "2026-12-21T01:27:12+00:00",
 "first_seen": "2026-12-21T13:18:47.999395+00:00"
@@ -1452,7 +1900,7 @@
 {
 "id": "https://eng.lyft.com/how-lyft-builds-ml-features-in-real-time-rakesh-kumar-on-mlops-community-521922ab7c57?source=rss----25cd379abb8---4",
 "source": "Lyft",
-"title": "Every minute counts: inside Lyft’s real-time ML feature pipeline",
+"title": "How Lyft builds ML features in real time (aired Jul 25, 2025)",
 "summary": "Senior Staff Software Engineer Rakesh Kumar walks through how Lyft keeps marketplace data fresh to the minute for its ML models. Pricing, ETAs and matching all depend on what is happening in the marketplace right now. Data that is even a few minutes old can lead to worse…",
 "published": "2026-12-21T01:26:00+00:00",
 "first_seen": "2026-12-21T13:18:47.999395+00:00"
@@ -2797,7 +3245,7 @@
 "id": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
 "source": "Databricks",
 "title": "Using Lakebase to make Lakebase more reliable",
-"summary": "Increasingly, code is written by factories of agents that run autonomously. When...",
+"summary": "Increasingly, code is written by factories of autonomous agents. When shipping speeds...",
 "published": "2026-12-18T14:21:30+00:00",
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
 },
@@ -4964,7 +5412,7 @@
 {
 "id": "https://www.redhat.com/en/blog/red-hat-openshift-year-review-how-customers-modernized-strengthened-and-scaled-ai",
 "source": "Red Hat",
-"title": "2026 year in review: How customers modernized, strengthened, and scaled AI",
+"title": "Red Hat OpenShift year in review: How customers modernized, strengthened, and scaled AI",
 "summary": "In 2026, enterprise IT teams stopped treating virtualization, security, and AI as separate modernization projects. They needed one operational foundation that could help them move beyond aging infrastructure, strengthen governance, and bring AI into production without adding…",
 "published": "2026-12-18T00:00:00+00:00",
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
@@ -7072,6 +7520,22 @@
 "summary": "Summary More than 70% of pull requests at Uber are now attributed to local or cloud coding agents, and weekly agentic requests grew 15 times between February and October 2026. Each of those sessions runs on a model someone chose, and public leaderboards can’t say which model is…",
 "published": "2026-12-16T00:00:00+00:00",
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
+},
+{
+"id": "https://clickhouse.com/blog/sterling-labs-clickhouse-cloud-managed-postgres",
+"source": "ClickHouse",
+"title": "Sterling Labs gives anyone a hedge fund’s toolkit with ClickHouse Cloud and Managed Postgres",
+"summary": "Sterling Labs powers always-on AI trading agents with ClickHouse Cloud and Managed Postgres, combining real-time analytics and single-digit-millisecond queries under one vendor.",
+"published": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://modal.com/customers/inductive-fep-simulations-modal",
+"source": "Modal",
+"title": "How Inductive runs fast, isolated FEP simulations at scale on Modal",
+"summary": "Free-energy perturbation simulations run on Modal, scaling across mixed hardware with highly variable demand.",
+"published": "2026-12-16T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
 },
 {
 "id": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
@@ -11322,6 +11786,14 @@
 "first_seen": "2026-12-18T11:15:56.083191+00:00"
 },
 {
+"id": "https://modal.com/customers/datology-synthetic-data-generation",
+"source": "Modal",
+"title": "Powering 800B tokens of synthetic data generation in just 14 days with Modal",
+"summary": "Datology, a data curation platform, used Modal to generate 800B tokens of synthetic data with over two dozen models.",
+"published": "2026-12-08T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
 "id": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
 "source": "Unit 42 (Palo Alto Networks)",
 "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
@@ -12632,6 +13104,14 @@
 "summary": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
 "published": "2026-12-03T00:00:00+00:00",
 "first_seen": "2026-12-18T11:15:56.083191+00:00"
+},
+{
+"id": "https://modal.com/customers/kepler-case-study",
+"source": "Modal",
+"title": "How Kepler built a model factory on Modal to read every number in a firm's documents",
+"summary": "Learn how Kepler runs their entire ML lifecycle on Modal, from raw data prep and distributed training to evaluation and inference.",
+"published": "2026-12-03T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
 },
 {
 "id": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
@@ -15906,6 +16386,14 @@
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
 },
 {
+"id": "https://modal.com/customers/abundant-efficient-rollout-architecture-with-modal-sandboxes",
+"source": "Modal",
+"title": "How Abundant designed efficient rollout architecture with Modal Sandboxes",
+"summary": "Abundant builds RL environments that run on Modal Sandboxes, powering training for frontier labs.",
+"published": "2026-11-19T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
 "id": "https://www.heroku.com/blog/automated-certificate-management-is-moving-to-ecdsa-certificates/",
 "source": "Heroku",
 "title": "Automated Certificate Management is Moving to ECDSA Certificates",
@@ -18282,6 +18770,14 @@
 "first_seen": "2026-12-18T11:15:56.083191+00:00"
 },
 {
+"id": "https://modal.com/customers/how-snorkel-runs-realistic-agent-simulations-with-modal",
+"source": "Modal",
+"title": "How Snorkel runs realistic agent simulations with Modal",
+"summary": "Modal powers inference for the open-weight models that Snorkel is evaluating as well as GPU and CPU sandboxes for millions of simulations per month.",
+"published": "2026-11-06T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
 "id": "https://live.paloaltonetworks.com/t5/idira-success-blogs/designing-your-access-control-for-pam-best-practices-for-safe/ba-p/1430246",
 "source": "Palo Alto Networks",
 "title": "Designing Your Access Control for PAM: Best Practices for Safe and Safe Member Design",
@@ -20482,6 +20978,14 @@
 "first_seen": "2026-12-18T11:15:56.083191+00:00"
 },
 {
+"id": "https://modal.com/customers/sakana-case-study",
+"source": "Modal",
+"title": "Launching a trillion-parameter model at Sakana AI",
+"summary": "How Sakana AI served a ~1T-parameter Japanese model on Modal, with NVFP4 quantization, a custom draft model, and no reserved capacity.",
+"published": "2026-10-23T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
 "id": "https://aws.amazon.com/blogs/aws/aws-continuum-for-code-vulnerabilities-is-now-generally-available/",
 "source": "AWS",
 "title": "AWS Continuum for code vulnerabilities is now generally available",
@@ -21280,6 +21784,14 @@
 "summary": "Post-train open LLMs like Qwen, GLM and Kimi into custom models you own, with SFT or RL. You write the training loop. Together runs the hard infrastructure.",
 "published": "2026-10-19T00:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://modal.com/customers/how-legora-runs-thousand-scale-parallel-agent-evals-on-modal-sandboxes",
+"source": "Modal",
+"title": "How Legora runs 2,000 parallel agent evals on Modal Sandboxes",
+"summary": "To test a legal agent that works for hours across thousands of documents, Legora boots its entire application, pinned to a specific commit, inside a separate Modal Sandbox for every eval run.",
+"published": "2026-10-19T00:00:00+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
 },
 {
 "id": "https://blog.cult.fit/posts/evidence-backed-operations-platform",
@@ -23088,6 +23600,14 @@
 "summary": "As computing use grows, so does its environmental footprint. While hardware and software have become significantly more efficient, AI demand is growing even faster, outpacing those efficiency gains and increasing the overall environmental impact of computing. What’s more,…",
 "published": "2026-09-29T13:25:10+00:00",
 "first_seen": "2026-12-20T11:03:26.193626+00:00"
+},
+{
+"id": "https://www.etsy.com/codeascraft/that-which-we-can-do-sustainability-in-a-world-of-ai?_=1798105699195&utm_source=OpenGraph&utm_medium=PageTools&utm_campaign=Share",
+"source": "Etsy",
+"title": "That Which We CAN Do: Sustainability in a World of AI",
+"summary": "As computing use grows, so does its environmental footprint. While hardware and software have become significantly more efficient, AI demand is growing even faster, outpacing those efficiency gains and increasing the overall environmental impact of computing. What’s more,…",
+"published": "2026-09-29T13:25:10+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
 },
 {
 "id": "https://dropbox.tech/machine-learning/evolving-calendar-assistant-reclaim-to-be-ai-native",
@@ -25528,134 +26048,6 @@
 "summary": "In this post, Andy Warfield explains how databases like DuckDB are enabling a new way to build with data, why they matter right now, and how they complement the work we’ve been doing in S3 (e.g., S3 Files, S3 Tables, S3 Vectors). And most importantly, why DuckLabs, the team…",
 "published": "2026-08-26T14:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://blog.trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/",
-"source": "Trail of Bits",
-"title": "VMs won't contain cyber-capable agents",
-"summary": "As part of Patch the Planet , we received preview access to GPT 5.6-Cyber with a simple task: evaluate its cyber capabilities. Recent events inspired me to give it a challenge to work through: escape the VM I’d normally use for sandboxing. The target was a QEMU/KVM VM on my…",
-"published": "2026-08-26T11:00:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://www.ebayinc.com/stories/news/ebay-community-where-connection-drives-commerce/",
-"source": "Ebay",
-"title": "eBay Community: where connection drives commerce",
-"summary": "The new eBay Community experience gives buyers and sellers across 11 markets a more connected place to learn, share expertise, and stay informed.",
-"published": "2026-08-26T07:00:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://kubernetes.io/blog/2026/08/26/kubernetes-v1-37-release/",
-"source": "Kubernetes",
-"title": "Kubernetes v1.37: Garhwal",
-"summary": "Editors: Arsh Sharma, Christopher Tineo, Kirti Goyal, Sophia Ugochukwu, Swathi Rao, Troy Connor Similar to previous releases, the release of Kubernetes v1.37 introduces new Stable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the…",
-"published": "2026-08-26T00:00:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://stripe.dev/blog/building-a-data-plane-from-scratch-stripes-own-high-performance-distributed-proxy",
-"source": "Stripe",
-"title": "Building a data plane from scratch: Stripe’s own high-performance distributed proxy",
-"summary": "To minimize failed payments for our users, Stripe targets 99.9995% reliability.  As traffic grew beyond 1.6% of global GDP, this put intense strain on the service mesh.  This is the story of the infrastructure team replacing Envoy, a popular solution, with an alternative…",
-"published": "2026-08-26T00:00:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://x.ai/news/grok-bot-more-plans",
-"source": "xAI",
-"title": "Grok Bot is now included with more plans",
-"summary": "Grok Bot is now available for SuperGrok, Cursor Pro, and all Cursor Teams plans.",
-"published": "2026-08-26T00:00:00+00:00",
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://x.ai/news/grok-4-6-microsoft-foundry",
-"source": "xAI",
-"title": "Grok 4.6 on Microsoft Foundry",
-"summary": "Grok 4.6 is now available via Microsoft Foundry.",
-"published": "2026-08-26T00:00:00+00:00",
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://www.netlify.com/blog/compete-openai-webmcp-challenge/",
-"source": "Netlify",
-"title": "Compete in OpenAI’s WebMCP Challenge with Netlify",
-"summary": "Join the OpenAI WebMCP Challenge with Netlify. Build an agent-native web app with WebMCP and compete for $5,000 in prizes and 3 million Netlify credits.",
-"published": "2026-08-25T22:46:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://wandb.ai/ai-team-articles/guardrails/reports/AI-Guardrails-for-LLM-applications-and-Agents-Mechanisms-trade-offs-and-implementation-patterns--VmlldzoxNzc5NjkzOQ",
-"source": "Weights & Biases",
-"title": "AI Guardrails for LLM applications and Agents: Mechanisms, trade-offs, and implementation patterns",
-"summary": "A comprehensive guide to what AI Guardrails actually do, where they cost you, and when to skip them entirely.",
-"published": "2026-08-25T21:34:00+00:00",
-"first_seen": "2026-12-18T11:05:06.637904+00:00"
-},
-{
-"id": "https://forge.coreweave.com/wandb/ai-team-articles/guardrails/reports/AI-Guardrails-for-LLM-applications-and-Agents-Mechanisms-trade-offs-and-implementation-patterns--VmlldzoxNzc5NjkzOQ",
-"source": "Weights & Biases",
-"title": "AI Guardrails for LLM applications and Agents: Mechanisms, trade-offs, and implementation patterns",
-"summary": "A comprehensive guide to what AI Guardrails actually do, where they cost you, and when to skip them entirely.",
-"published": "2026-08-25T21:34:00+00:00",
-"first_seen": "2026-12-18T11:28:16.958407+00:00"
-},
-{
-"id": "https://medium.com/walmartglobaltech/stop-reacting-to-data-problems-heres-the-architecture-that-prevents-them-a274d54f624b?source=rss----905ea2b3d4d1---4",
-"source": "Walmart",
-"title": "Stop Reacting to Data Problems. Here’s the Architecture That Prevents Them.",
-"summary": "Coauthored by Satyajeet Coordinating Data Evolution at Enterprise Scale When you operate data platforms on a global enterprise scale, hundreds of engineering teams ship improvements every week, each moving independently to deliver value at the pace of the business demands. This…",
-"published": "2026-08-25T20:22:17+00:00",
-"first_seen": "2026-12-18T11:21:58.422498+00:00"
-},
-{
-"id": "https://medium.com/airbnb-engineering/project-lighthouse-part-3-introducing-project-lighthouse-anonymize-74f8b26653fb?source=rss----53c7c27702d5---4",
-"source": "Airbnb",
-"title": "Project Lighthouse — Part 3: Introducing project-lighthouse-anonymize",
-"summary": "Project Lighthouse — Part 3: Introducing project-lighthouse-anonymize The data in Project Lighthouse is powered by privacy-preserving anonymization code. We’ve put this code into open source, and published two new technical papers detailing the scalable algorithms and data…",
-"published": "2026-08-25T17:01:02+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://www.heroku.com/blog/6-lesser-known-heroku-cli-commands/",
-"source": "Heroku",
-"title": "6 Lesser-Known Heroku CLI Commands You Probably Aren’t Using",
-"summary": "Improving developer experience in the command line relies on minimizing context switches. While most engineers use the Heroku CLI strictly for basic tasks like pushing code, it contains a powerful suite of command line tools built to optimize your workflow. If you want to keep…",
-"published": "2026-08-25T16:28:53+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://stability.ai/news-updates/stability-ai-latest-funding-backed-by-entertainment-industry-biggest-names",
-"source": "Stability AI",
-"title": "The Entertainment Industry’s Biggest Names Back Stability AI in Latest Funding Round",
-"summary": "We've closed our Series B, bringing total funding to $232M under new \nleadership. This round welcomes entertainment titans Electronic Arts, Sony \nMusic Group, Universal Music Group, Warner Music Group, and more.",
-"published": "2026-08-25T14:59:22+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://portswigger.net/research/whats-in-a-tag-name-javascript-apparently",
-"source": "PortSwigger Research",
-"title": "What's in a tag name? JavaScript, apparently",
-"summary": "I was on my laptop, as I often am when there's rubbish on telly, and found myself wondering what characters are allowed in a tag. I knew they had to begin with \"a-zA-Z\", but what about after that? I t",
-"published": "2026-08-25T14:24:32+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://www.chargebee.com/blog/how-to-price-ai-products-framework-for-choosing-the-right-model/",
-"source": "Chargebee",
-"title": "How to Price Your AI Product: A Complete  Framework for Choosing the Right Model",
-"summary": "Picking an AI pricing model often starts the same way: look at what a competitor charges, land on something close to it, and move on. Then, the model scales, the invoices start coming in, and the margin doesn’t look anything like what got modeled at launch. Nobody can quite say…",
-"published": "2026-08-25T14:09:07+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://notesontheweekahead.podbean.com/e/the-road-to-40-trillion/",
-"source": "JP Morgan Chase",
-"title": "The Road to $40 Trillion",
-"summary": "Money was tight in our early married years. We bought a house we couldn’t afford, purchased a car we couldn’t afford and had all the expenses attendant on the raising of two young boys. However, as we wandered the local mall gazing at all the other things we couldn’t afford, we…",
-"published": "2026-08-25T13:07:21+00:00",
-"first_seen": "2026-12-22T12:56:09.585441+00:00"
 }
 ]
 }
