@@ -1,6 +1,326 @@
 {
-"generated": "2026-12-25T12:30:05.951319+00:00",
+"generated": "2026-12-26T11:54:43.066099+00:00",
 "posts": [
+{
+"id": "https://news.ycombinator.com/item?id=51060011",
+"source": "Algolia",
+"title": "The case of the 500-mile email (2002)",
+"summary": "",
+"published": "2026-12-26T11:40:27+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51060009",
+"source": "Algolia",
+"title": "Ask HN: What scientific concept would improve everybody's cognitive toolkit?",
+"summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.Link to the question on [edge.org](https://www.edge.org/annual-question/what-scientific-concept-would-improve-everybodys-cognitive-toolkit)Intro:The term \"scientific\"…",
+"published": "2026-12-26T11:40:24+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059982",
+"source": "Algolia",
+"title": "10-411: Compilers for Machine Learning",
+"summary": "",
+"published": "2026-12-26T11:36:45+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059976",
+"source": "Algolia",
+"title": "Show HN: 402guard-SDK (MIT) – Guardrails before AI agents pay HTTP 402 APIs",
+"summary": "",
+"published": "2026-12-26T11:35:51+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059971",
+"source": "Algolia",
+"title": "It's Finally Time to Do Software Engineering",
+"summary": "",
+"published": "2026-12-26T11:35:19+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059960",
+"source": "Algolia",
+"title": "Encrypt Files using video and image files",
+"summary": "",
+"published": "2026-12-26T11:34:09+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059952",
+"source": "Algolia",
+"title": "Use Nothing to Encrypt AES 256 CBC",
+"summary": "",
+"published": "2026-12-26T11:32:42+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059947",
+"source": "Algolia",
+"title": "Linux 7.5 Introduces New Drivers for Logitech and HP HyperX Headsets",
+"summary": "",
+"published": "2026-12-26T11:32:11+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059931",
+"source": "Algolia",
+"title": "Unauthorized mass mailing via an email system used to coordinate events",
+"summary": "",
+"published": "2026-12-26T11:30:05+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059929",
+"source": "Algolia",
+"title": "NanoKVM Air Released",
+"summary": "",
+"published": "2026-12-26T11:29:37+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059915",
+"source": "Algolia",
+"title": "Show HN: Fizland – Free zero-auth MCP (39 tools) for SEC 13F and Congress trades",
+"summary": "",
+"published": "2026-12-26T11:27:18+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059912",
+"source": "Algolia",
+"title": "A Claude Hardware Buddy on a Game Boy Color",
+"summary": "",
+"published": "2026-12-26T11:26:42+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059888",
+"source": "Algolia",
+"title": "Where Are the Cyber Attacks?",
+"summary": "",
+"published": "2026-12-26T11:21:44+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059870",
+"source": "Algolia",
+"title": "NaatiDB – Forking Postgres 18 for fast analytics and AI queries in one database",
+"summary": "",
+"published": "2026-12-26T11:19:18+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059857",
+"source": "Algolia",
+"title": "Show HN: Varvite – Incremental, deduplicated, verified snapshots of a folder",
+"summary": "",
+"published": "2026-12-26T11:17:31+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059852",
+"source": "Algolia",
+"title": "Show HN: I remade a decade-old dodge game – it's now called MAN UP · 20 SEC",
+"summary": "",
+"published": "2026-12-26T11:16:41+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059828",
+"source": "Algolia",
+"title": "Show HN: A browser-based tool for matching bank deposits to unpaid invoices",
+"summary": "",
+"published": "2026-12-26T11:13:30+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059807",
+"source": "Algolia",
+"title": "What is a non-foolish risk?",
+"summary": "",
+"published": "2026-12-26T11:10:44+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059804",
+"source": "Algolia",
+"title": "London's facial recognition cameras blur the lines between security and privacy",
+"summary": "",
+"published": "2026-12-26T11:10:31+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059803",
+"source": "Algolia",
+"title": "Roy Casagranda: Deleted Wikipedia Article at Wikibin",
+"summary": "",
+"published": "2026-12-26T11:10:23+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059801",
+"source": "Algolia",
+"title": "Sabine Hossenfelder and the AI improvement pace",
+"summary": "Early in 2026 the AI generated videos could do a few seconds of continuous content.\nThat has radically changed recently.Sabine is a famous physicist, likely known to everyone here ( https://www.youtube.com/@SabineHossenfelder/videos )It turns out she also is a musician.Sabine's…",
+"published": "2026-12-26T11:10:00+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059764",
+"source": "Algolia",
+"title": "Evals: Setting it up with OpenCode and Ax in a TypeScript sandbox",
+"summary": "",
+"published": "2026-12-26T11:03:24+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059747",
+"source": "Algolia",
+"title": "Chu Bong-Foo, creator of the Cangjie input method, has died",
+"summary": "",
+"published": "2026-12-26T11:01:12+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059710",
+"source": "Algolia",
+"title": "Ask HN: Views on Intentionality in Agentic Development",
+"summary": "(I'm talking about games, but my actual job is software development and I think it applies all the same)I've been trying to put a word on what makes the difference between these one shotted amazing looking \"games\" that pop up everywhere, and actual enjoyable games. In my…",
+"published": "2026-12-26T10:55:56+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059706",
+"source": "Algolia",
+"title": "What is your process for validating a business idea before building it?",
+"summary": "",
+"published": "2026-12-26T10:55:21+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059703",
+"source": "Algolia",
+"title": "We need to own our computing experience",
+"summary": "",
+"published": "2026-12-26T10:54:31+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059688",
+"source": "Algolia",
+"title": "Logic Theorist",
+"summary": "",
+"published": "2026-12-26T10:52:03+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059681",
+"source": "Algolia",
+"title": "Lab-grown foxfire gives wood a glow that can last for years",
+"summary": "",
+"published": "2026-12-26T10:50:32+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059669",
+"source": "Algolia",
+"title": "Gun: The Decentralized Database for Developers",
+"summary": "",
+"published": "2026-12-26T10:48:27+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51059657",
+"source": "Algolia",
+"title": "Alipay's owner Ant Group released an AI model that ban Anthropic from using it",
+"summary": "",
+"published": "2026-12-26T10:46:18+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+"source": "Simon Willison",
+"title": "Quoting Sholto Douglas, Anthropic",
+"summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the…",
+"published": "2026-12-26T05:10:47+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/how-we-build/scaling-rearchitecting-and-decomposing-confluence-cloud#comment-36267",
+"source": "Atlassian",
+"title": "Comment on Scaling, rearchitecting, and decomposing Confluence Cloud by Atlassian Cloud Architecture: Jira & Confluence Explained",
+"summary": "[…] took another path. In 2015 Atlassian began to rebuild it as a stateless multi-tenant application. Each region holds several shards, and a shard is a set of servers and databases for a group of […]",
+"published": "2026-12-26T01:16:28+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+"source": "LangChain",
+"title": "Everything You Need to Take an Agent to Production",
+"summary": "A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for.",
+"published": "2026-12-26T00:14:05+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/machine-learning-eval-scores",
+"source": "LangChain",
+"title": "What classic machine learning finds in your eval scores",
+"summary": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.",
+"published": "2026-12-26T00:14:05+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/how-current-models-misbehave",
+"source": "LangChain",
+"title": "How current models misbehave",
+"summary": "We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out.",
+"published": "2026-12-26T00:14:05+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://eugeneyan.com/writing/2026-review",
+"source": "Eugene Yan",
+"title": "2026 Year in Review",
+"summary": "Our first child, a new job at Anthropic, no more braces, and a bigger apartment.",
+"published": "2026-12-26T00:00:00+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+"source": "Bruce Schneier",
+"title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+"summary": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.",
+"published": "2026-12-25T22:01:41+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/how-we-build/security-you-want-to-go-to#comment-36266",
+"source": "Atlassian",
+"title": "Comment on How we made security a business partner – so the business comes to us by Shadow AI en entreprise : pourquoi vos équipes utilisent l’IA en douce (et comment l’encadrer) - Corporate Mavericks",
+"summary": "[…] L’interdiction ne fait pas disparaître une technologie que les équipes veulent utiliser : elle crée de la résistance, du shadow AI, et rend l’usage invisible. Awanthika Senarath, ingénieure sécurité chez Atlassian […]",
+"published": "2026-12-25T19:20:45+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+"source": "Simon Willison",
+"title": "Pelican brass band Christmas carols",
+"summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+"published": "2026-12-25T15:45:33+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
+"id": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+"source": "Stackoverflow",
+"title": "AI is becoming a second brain at the expense of your first one",
+"summary": "The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether.",
+"published": "2026-12-25T15:00:00+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
 {
 "id": "https://news.ycombinator.com/item?id=51048729",
 "source": "Algolia",
@@ -290,6 +610,14 @@
 "first_seen": "2026-12-24T12:43:36.989474+00:00"
 },
 {
+"id": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+"source": "Vercel",
+"title": "Kimi K3.2 Flash now available on AI Gateway",
+"summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding,…",
+"published": "2026-12-25T00:00:00+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
 "id": "https://www.atlassian.com/blog/innovation/power-ups-menu#comment-36245",
 "source": "Atlassian",
 "title": "Comment on More power and more control: the power-ups menu is moving by Daniel Whitfield",
@@ -360,6 +688,14 @@
 "summary": "This is a Mac. Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's booting macOS 27 natively . It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM slots, NVMe expansion, dual 25 Gbps SFP28…",
 "published": "2026-12-24T15:00:00+00:00",
 "first_seen": "2026-12-25T12:30:05.951319+00:00"
+},
+{
+"id": "https://blog.duolingo.com/por-vs-para/",
+"source": "Dulingo",
+"title": "When to use “por” and “para” in Spanish",
+"summary": "It can be hard to know which to use! Here’s an easy way to tell them apart.",
+"published": "2026-12-24T13:00:00+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
 },
 {
 "id": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
@@ -554,35 +890,11 @@
 "first_seen": "2026-12-24T12:43:36.989474+00:00"
 },
 {
-"id": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
-"source": "LangChain",
-"title": "Everything You Need to Take an Agent to Production",
-"summary": "A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for.",
-"published": "2026-12-23T18:32:38+00:00",
-"first_seen": "2026-12-24T12:43:36.989474+00:00"
-},
-{
 "id": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
 "source": "Kubernetes",
 "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
 "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their\nown process ID (PID) limits. This builds on the node-level PID limiting that\nhas been available since Kubernetes 1.14, filling a gap that cluster operators\nand application developers have felt as…",
 "published": "2026-12-23T18:30:00+00:00",
-"first_seen": "2026-12-24T12:43:36.989474+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/machine-learning-eval-scores",
-"source": "LangChain",
-"title": "What classic machine learning finds in your eval scores",
-"summary": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.",
-"published": "2026-12-23T18:18:54+00:00",
-"first_seen": "2026-12-24T12:43:36.989474+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/how-current-models-misbehave",
-"source": "LangChain",
-"title": "How current models misbehave",
-"summary": "We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out.",
-"published": "2026-12-23T18:07:52+00:00",
 "first_seen": "2026-12-24T12:43:36.989474+00:00"
 },
 {
@@ -874,20 +1186,28 @@
 "first_seen": "2026-12-24T12:43:36.989474+00:00"
 },
 {
+"id": "https://www.langchain.com/blog/building-persistent-agents",
+"source": "LangChain",
+"title": "Building Persistent Agents",
+"summary": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
+"published": "2026-12-23T02:13:07+00:00",
+"first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+"source": "LangChain",
+"title": "How to Build a Company Coding Agent with LangSmith",
+"summary": "A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.",
+"published": "2026-12-23T02:13:07+00:00",
+"first_seen": "2026-12-23T12:35:00.768551+00:00"
+},
+{
 "id": "https://isc.sans.edu/diary/rss/33652",
 "source": "SANS Internet Storm Center",
 "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
 "summary": "",
 "published": "2026-12-23T02:00:02+00:00",
 "first_seen": "2026-12-23T12:35:00.768551+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/building-persistent-agents",
-"source": "LangChain",
-"title": "Building Persistent Agents",
-"summary": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
-"published": "2026-12-23T00:58:55+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
 "id": "https://www.atlassian.com/blog/teamwork/5-minute-team-building-activities-for-virtual-teams#comment-36222",
@@ -1042,14 +1362,6 @@
 "first_seen": "2026-12-23T12:35:00.768551+00:00"
 },
 {
-"id": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
-"source": "LangChain",
-"title": "How to Build a Company Coding Agent with LangSmith",
-"summary": "A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.",
-"published": "2026-12-22T22:56:20+00:00",
-"first_seen": "2026-12-23T12:35:00.768551+00:00"
-},
-{
 "id": "https://www.atlassian.com/blog/teamwork/page-led-meetings#comment-36221",
 "source": "Atlassian",
 "title": "Comment on New research: better meetings start with a page by 会議はある。では、その会議は設計されているか。 – 株式会社カンビオ",
@@ -1064,6 +1376,14 @@
 "summary": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard Vercel Agent pricing applies from the first investigation,…",
 "published": "2026-12-22T22:00:00+00:00",
 "first_seen": "2026-12-23T12:35:00.768551+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+"source": "LangChain",
+"title": "Patterns for building persistent agents",
+"summary": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
+"published": "2026-12-22T21:56:16+00:00",
+"first_seen": "2026-12-20T11:03:26.193626+00:00"
 },
 {
 "id": "https://www.zoho.com/blog/workplace/2026-highlights.html",
@@ -1840,14 +2160,6 @@
 "summary": "",
 "published": "2026-12-21T18:12:39+00:00",
 "first_seen": "2026-12-22T12:56:09.585441+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
-"source": "LangChain",
-"title": "Patterns for building persistent agents",
-"summary": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
-"published": "2026-12-21T17:50:40+00:00",
-"first_seen": "2026-12-20T11:03:26.193626+00:00"
 },
 {
 "id": "https://www.troyhunt.com/weekly-update-535/",
@@ -6890,6 +7202,14 @@
 "first_seen": "2026-12-22T12:56:09.585441+00:00"
 },
 {
+"id": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+"source": "Simon Willison",
+"title": "Datasette Enrichments (Datasette Advent Day 16)",
+"summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now…",
+"published": "2026-12-16T23:54:15+00:00",
+"first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
 "id": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
 "source": "Unit 42 (Palo Alto Networks)",
 "title": "The Future of OAuth Threats",
@@ -6903,14 +7223,6 @@
 "title": "LinkPi ENC1: You're live... as root",
 "summary": "Compact video encoders are everywhere. Churches, classrooms, conference rooms, live events and so on. They sit on the network, take a signal and push it to RTMP, SRT, NDI or HLS servers, and nobody really thinks about them once the stream is up. This article shows how two…",
 "published": "2026-12-16T23:00:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-"source": "Simon Willison",
-"title": "datasette-enrichments 0.7a0",
-"summary": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for…",
-"published": "2026-12-16T22:37:40+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
@@ -7168,6 +7480,14 @@
 "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
 "published": "2026-12-16T15:38:20+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/",
+"source": "Check Point Research",
+"title": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
+"summary": "Key Findings  The Vulnerability  CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications. A single GET request combines a cookieless session token with path traversal to reach a built-in ASP.NET page. The attacker’s…",
+"published": "2026-12-16T15:07:30+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
 },
 {
 "id": "https://tailscale.com/blog/vibe-coding-app-tailscale-sharing",
@@ -20570,6 +20890,14 @@
 "first_seen": "2026-12-18T11:15:56.083191+00:00"
 },
 {
+"id": "https://securelist.com/netamloader/121676/",
+"source": "Kaspersky Securelist",
+"title": "Unknown APT uses NetamLoader to attack a Win10 OS customized for governments in Asia",
+"summary": "Kaspersky researchers analyze a complex targeted attack employing NetamLoader, a sophisticated malicious framework and targeting a customized government OS.",
+"published": "2026-10-29T08:00:15+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
 "id": "https://www.ebayinc.com/stories/news/ebay-unveils-collection-of-cars-inspired-by-gamings-most-iconic-rides/",
 "source": "Ebay",
 "title": "eBay unveils collection of cars inspired by gaming's most iconic rides",
@@ -21530,6 +21858,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://securelist.com/uefi-bootkit-blackx/121539/",
+"source": "Kaspersky Securelist",
+"title": "How APT41 revived the BlackLotus bootkit to attack diplomatic organizations in Central Asia",
+"summary": "Kaspersky GReAT experts discovered a new UEFI bootkit, BlackX. It exploits the Baton Drop vulnerability (CVE-2022-21894) and is similar to the BlackLotus bootkit.",
+"published": "2026-10-22T06:00:48+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
 "id": "https://tech.groww.in/nobody-knows-whats-in-the-wire-how-groww-moves-money-between-india-and-wall-street-dbe31b46bf88?source=rss----bd82497d8ec5---4",
 "source": "Groww",
 "title": "Nobody Knows What's in the Wire: How Groww Moves Money Between India and Wall Street",
@@ -21784,6 +22120,14 @@
 "summary": "Sidekick’s frontier model hands its most token-heavy work to open models that Shopify post-trains and serves itself. Here’s the loop we use to build them, and where NVIDIA’s models, software, and GPUs make each turn faster and cheaper.",
 "published": "2026-10-21T02:12:40+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://securelist.com/lazarus-operation-flashhole/121541/",
+"source": "Kaspersky Securelist",
+"title": "Operation FlashHole: Lazarus breaks security, defies control",
+"summary": "Kaspersky researchers analyze Operation FlashHole – a recent complex attack by Lazarus, involving a sophisticated malware set, watering-hole technique and abuse of CrossWeb EX financial security software.",
+"published": "2026-10-21T02:07:29+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
 },
 {
 "id": "https://engineering.grab.com/app-stability-at-scale-with-a-layered-defense",
@@ -26154,6 +26498,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://securelist.com/mirage-kitten-new-backdoors-noderabbit-pollcat/121244/",
+"source": "Kaspersky Securelist",
+"title": "Mirage Kitten targeting aviation and FinTech sectors across the Middle East and Africa with a new malware set",
+"summary": "Kaspersky researchers have discovered new Mirage Kitten attacks using previously undocumented malware families: NodeRabbit in Node.js and PollCat in JavaScript.",
+"published": "2026-09-01T07:00:26+00:00",
+"first_seen": "2026-12-26T11:54:43.066099+00:00"
+},
+{
 "id": "https://www.pubnub.com/blog/the-complete-guide-to-real-time-streaming-vs-batch-for-agentic-workflows/",
 "source": "PubNub",
 "title": "The complete guide to real-time streaming vs batch for agentic workflows",
@@ -26352,46 +26704,6 @@
 "summary": "AI adoption for coding has reached an all-time high, but there's a bottleneck nobody budgeted for. Explore what MCP servers, CLIs, and skill files actually cost you before an agent does any work, and a benchmarking measure using tooling from Blocks.ai (powered by PubNub).",
 "published": "2026-08-28T18:00:00+00:00",
 "first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://stripe.dev/blog/ai-didnt-write-our-sdk-it-changed-how-we-built-it",
-"source": "Stripe",
-"title": "AI didn't write our SDK. It changed how we built it.",
-"summary": "AI was involved at every stage of building Stripe's extensibility SDK, but the story isn't that it wrote code faster. Here's how prototypes, agent-drafted specs, and persistent guidance got ideas into reviewable shape sooner.",
-"published": "2026-08-28T00:00:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://careersatdoordash.com/blog/building-ask-doordash-part-5-a-grounded-interface-for-shopping-agents/",
-"source": "Doordash",
-"title": "Building Ask DoorDash (Part 5): A Grounded Interface For Shopping Agents",
-"summary": "This post covers the client and platform boundaries behind user experience and interactions with Ask DoorDash: how we moved from hackathon carousels to that model, how one artifact serves three readers, and how context and state stay consistent as consumers move through…",
-"published": "2026-08-27T22:04:46+00:00",
-"first_seen": "2026-12-18T11:21:58.422498+00:00"
-},
-{
-"id": "https://kubernetes.io/blog/2026/08/27/kubernetes-v1-37-metrics-api-ga/",
-"source": "Kubernetes",
-"title": "Kubernetes v1.37: Metrics API graduates to stable",
-"summary": "Kubernetes v1.37 promotes the metrics.k8s.io API to stable ( v1 ). This\nAPI provides CPU and memory usage for nodes and Pods, and is the API behind\ncommands such as kubectl top and resource-metrics-based autoscaling. For cluster operators and application developers, this…",
-"published": "2026-08-27T18:30:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://wandb.ai/wandb_fc/mlnews/reports/Nvidia-reportedly-agrees-to-purchase-Hugging-Face-for-13B---VmlldzoxNzgxODg4Mw",
-"source": "Weights & Biases",
-"title": "Nvidia reportedly agrees to purchase Hugging Face for $13B",
-"summary": "",
-"published": "2026-08-27T17:57:48+00:00",
-"first_seen": "2026-12-18T11:05:06.637904+00:00"
-},
-{
-"id": "https://insightsnow.podbean.com/e/the-2008-great-financial-crisis/",
-"source": "JP Morgan Chase",
-"title": "The 2008 Great Financial Crisis",
-"summary": "The Global Financial Crisis of 2008 stands as one of the most consequential events in modern market history, reshaping economies and investment thinking worldwide. This conversation traces the roots of the crisis—from the housing bubble and lax lending standards to the complex…",
-"published": "2026-08-27T14:18:25+00:00",
-"first_seen": "2026-12-18T11:21:58.422498+00:00"
 }
 ]
 }
