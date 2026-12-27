@@ -1,6 +1,342 @@
 {
-"generated": "2026-12-26T11:54:43.066099+00:00",
+"generated": "2026-12-27T12:00:52.409627+00:00",
 "posts": [
+{
+"id": "https://clickhouse.com/blog/alexey-favorite-features-2026",
+"source": "ClickHouse",
+"title": "Alexey's favorite features of 2026",
+"summary": "Alexey Milovidov looks back at his favorite ClickHouse features of 2026, from faster vector search and JOINs to browser tools, executable UDFs, compiled regex, and Vortex.",
+"published": "2026-12-28T00:00:00+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072802",
+"source": "Algolia",
+"title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command",
+"summary": "",
+"published": "2026-12-27T11:42:56+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072786",
+"source": "Algolia",
+"title": "What Did We Get Stuck in Our Rectums Last Year?",
+"summary": "",
+"published": "2026-12-27T11:39:11+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://www.wix.engineering/post/wix-engineering-newsletter-december-2026-issue-94",
+"source": "Wix",
+"title": "Wix Engineering Newsletter: December 2026 | Issue #94",
+"summary": "Millions of businesses made discoverable by AI agents in a single day, a new image encoder trained on 136,000 web pages, isolated Kafka testing and engineering lessons from production: explore the December edition of the Wix Engineering newsletter.Read the full newsletter -…",
+"published": "2026-12-27T11:34:12.934000+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072761",
+"source": "Algolia",
+"title": "Task Scheduling Without Concurrency",
+"summary": "",
+"published": "2026-12-27T11:33:43+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072760",
+"source": "Algolia",
+"title": "Springer Nature Outage Has Reached 72 Hours",
+"summary": "",
+"published": "2026-12-27T11:33:35+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072751",
+"source": "Algolia",
+"title": "A Protocol for Malleable Software",
+"summary": "",
+"published": "2026-12-27T11:32:40+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072731",
+"source": "Algolia",
+"title": "Made a free pour-over app (iOS / web)",
+"summary": "Wanted a timer right next to my recipe when I brew, and since I'm a developer anyway I figured I'd build one myself. I know there are already plenty of pour-over apps out there, I just wanted to make one well and actually use it.Been brewing with it myself and tweaking the rough…",
+"published": "2026-12-27T11:29:18+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072633",
+"source": "Algolia",
+"title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+"summary": "",
+"published": "2026-12-27T11:10:56+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072626",
+"source": "Algolia",
+"title": "'Hacking has been democratised': banks face onslaught of AI-assisted attacks",
+"summary": "",
+"published": "2026-12-27T11:10:02+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072625",
+"source": "Algolia",
+"title": "Endings and Beginnings",
+"summary": "",
+"published": "2026-12-27T11:09:55+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072622",
+"source": "Algolia",
+"title": "If you want to become accustomed to local models",
+"summary": "try using Claude Haiku and building structure for it. If you have all the tool files and procedure, then when it's time to switch to local you just need to change the inference provider.",
+"published": "2026-12-27T11:09:37+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072611",
+"source": "Algolia",
+"title": "FitnMuscles",
+"summary": "",
+"published": "2026-12-27T11:07:37+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072595",
+"source": "Algolia",
+"title": "Human Clock",
+"summary": "",
+"published": "2026-12-27T11:03:37+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072569",
+"source": "Algolia",
+"title": "EPA Eliminates DEF Limp Mode Requirement for Diesel Trucks",
+"summary": "",
+"published": "2026-12-27T10:59:06+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072563",
+"source": "Algolia",
+"title": "100,000x Engineer",
+"summary": "",
+"published": "2026-12-27T10:57:38+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072557",
+"source": "Algolia",
+"title": "The Burger, the Waistline and the Hospital Bed",
+"summary": "",
+"published": "2026-12-27T10:56:05+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072541",
+"source": "Algolia",
+"title": "Okay, who stole King Tut's? (2010)",
+"summary": "",
+"published": "2026-12-27T10:53:17+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072529",
+"source": "Algolia",
+"title": "Show HN: A purchase bench for shopping agents",
+"summary": "",
+"published": "2026-12-27T10:51:54+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072509",
+"source": "Algolia",
+"title": "He was one of the World's most wanted men. So he bought a west African country",
+"summary": "",
+"published": "2026-12-27T10:48:46+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072486",
+"source": "Algolia",
+"title": "LiveMorph Camera for Language Exchange and Global Video Sessions",
+"summary": "",
+"published": "2026-12-27T10:44:15+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072482",
+"source": "Algolia",
+"title": "Show HN: Atomic Punch – Curated CLI tool installer with offline rollback",
+"summary": "",
+"published": "2026-12-27T10:44:01+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072473",
+"source": "Algolia",
+"title": "Show HN: Current OpenWrt 6.18 on the D-Link G416 A1 4G router",
+"summary": "",
+"published": "2026-12-27T10:40:51+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072468",
+"source": "Algolia",
+"title": "AI-Mediated Scholarly Production and Epistemic Collapse in Political Science [pdf]",
+"summary": "",
+"published": "2026-12-27T10:40:22+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072452",
+"source": "Algolia",
+"title": "Harambe-shaped Cheeto sold for almost $100k (2017)",
+"summary": "",
+"published": "2026-12-27T10:37:55+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072426",
+"source": "Algolia",
+"title": "Show HN: Quartz Key Sounds",
+"summary": "",
+"published": "2026-12-27T10:33:09+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072422",
+"source": "Algolia",
+"title": "Forget humanoids for routine factory work, says Japanese robotics boss",
+"summary": "",
+"published": "2026-12-27T10:32:19+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072416",
+"source": "Algolia",
+"title": "Largest Sand Battery Now in Operation (2025)",
+"summary": "",
+"published": "2026-12-27T10:31:20+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072407",
+"source": "Algolia",
+"title": "AnchorBook and Other \"Design Languages\"",
+"summary": "",
+"published": "2026-12-27T10:30:11+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072404",
+"source": "Algolia",
+"title": "Software factories should have a low output volume",
+"summary": "",
+"published": "2026-12-27T10:29:06+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072393",
+"source": "Algolia",
+"title": "Show HN: LibreShorts – Open-source portrait YouTube Shorts viewer for Android",
+"summary": "",
+"published": "2026-12-27T10:26:11+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51072388",
+"source": "Algolia",
+"title": "Why Evolution Is True",
+"summary": "",
+"published": "2026-12-27T10:25:46+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://isc.sans.edu/diary/rss/33656",
+"source": "SANS Internet Storm Center",
+"title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+"summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
+"published": "2026-12-27T09:37:43+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/company-news/expanded-usage-based-pricing#comment-36271",
+"source": "Atlassian",
+"title": "Comment on Atlassian’s usage-based pricing: AI value with predictability and control by AI Credits Pricing: Why Your Software Bill Won't Stay Flat",
+"summary": "[…] keeps everyday AI free: its announcement says in-line summaries, rewrites and Rovo Search are not metered. Microsoft draws a similar line, […]",
+"published": "2026-12-27T07:03:31+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/company-news/evolution-of-it-operations#comment-36270",
+"source": "Atlassian",
+"title": "Comment on The Evolution of IT Operations and Opsgenie by 8 Best AI Incident Management Tools 2027: PagerDuty, incident.io, Rootly, Datadog Bits AI",
+"summary": "[…] Atlassian: evolution of IT operations […]",
+"published": "2026-12-27T06:57:01+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/how-we-build/how-to-create-marketing-plan-free-template#comment-36269",
+"source": "Atlassian",
+"title": "Comment on How to create buzz-worthy marketing plans using a simple template by Plano De Marketing: Passo A Passo E Modelo Pronto",
+"summary": "[…] As horas internas têm custo, embora não sejam um pagamento adicional nessa tabela. O guia da Atlassian sugere distribuir a verba disponível pelas atividades. Faça a mesma conta com as horas: quem vai […]",
+"published": "2026-12-27T02:32:30+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://status.coinbase.com/incidents/bk5f2jylk4ww",
+"source": "Coinbase",
+"title": "Coinbase Developer Platform Payments - Degraded Performance",
+"summary": "Dec 26 , 17:22 PST Resolved - This incident has been resolved. Dec 26 , 17:22 PST Monitoring - A fix has been implemented and we are monitoring the results. Dec 26 , 16:23 PST Investigating - We are aware that some customers may be experiencing degraded performance when buying…",
+"published": "2026-12-27T01:22:37+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+"source": "Armin Ronacher",
+"title": "Endings and Beginnings",
+"summary": "Looking back at this year, I was very wrong.  In January I was convinced that\nmodels had peaked and that we had already seen most of the change they would\nbring to software engineering. It felt this way because the way we wrote software throughout most of 2026 was\nmore or less…",
+"published": "2026-12-27T00:00:00+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+"source": "Vercel",
+"title": "Auto Routing is now available on AI Gateway",
+"summary": "Auto Routing is now available in public beta on AI Gateway . Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and…",
+"published": "2026-12-26T23:44:00+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://status.coinbase.com/incidents/6yknf8kz188n",
+"source": "Coinbase",
+"title": "Delayed Sends and Receives - Solana Network",
+"summary": "Dec 26 , 15:18 PST Investigating - Some users may experience delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We’re working on this issue and will provide updates as soon as possible. Your funds are safe.",
+"published": "2026-12-26T23:18:16+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://status.coinbase.com/incidents/597rkt6rvlgd",
+"source": "Coinbase",
+"title": "Delayed Sends and Receives - Solana Network",
+"summary": "Dec 26 , 14:32 PST Resolved - This incident has been resolved. Dec 26 , 14:32 PST Monitoring - A fix has been implemented and we are monitoring the results. Dec 26 , 14:32 PST Identified - The issue has been identified and a fix is being implemented. Dec 26 , 12:55 PST…",
+"published": "2026-12-26T22:32:27+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/company-news/atlassian-ascend#comment-36268",
+"source": "Atlassian",
+"title": "Comment on Ascend to the cloud: The next chapter for Atlassian and our customers by Jira Cloud Migration Checklist: Before You Move",
+"summary": "[…] Atlassian will end Data Center on 28 March 2029. On that date, Data Center licences and the Marketplace app licences that go with them expire, and the products and apps become read-only. Atlassian announced the phased plan on 8 September 2025 under the name Atlassian Ascend.…",
+"published": "2026-12-26T15:51:41+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
 {
 "id": "https://news.ycombinator.com/item?id=51060011",
 "source": "Algolia",
@@ -584,6 +920,14 @@
 "summary": "Wireshark has a new, nifty feature: distribution statistics.",
 "published": "2026-12-25T10:15:10+00:00",
 "first_seen": "2026-12-25T12:30:05.951319+00:00"
+},
+{
+"id": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+"source": "Simon Willison",
+"title": "datasette-sparklines 0.1",
+"summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+"published": "2026-12-25T08:57:27+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
 },
 {
 "id": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
@@ -5493,7 +5837,7 @@
 "id": "https://zerodha.tech/projects/",
 "source": "Zerodha",
 "title": "Projects",
-"summary": "Apps libredesk ★ 5480 Go Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. GNU Affero General Public License v3.0 Last updated on December 19, 2026 whatomate ★ 1816 Go Whatomate is an open-source WhatsApp…",
+"summary": "Apps listmonk ★ 24867 Go High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app. GNU Affero General Public License v3.0 Last updated on December 26, 2026 libredesk ★ 5753 Go Open-source, self-hosted customer support desk in…",
 "published": null,
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
@@ -10180,8 +10524,8 @@
 {
 "id": "https://eugeneyan.com/speaking/neurips-2026",
 "source": "Eugene Yan",
-"title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
-"summary": "The nuance behind an aggregated eval score, and where evals go next.",
+"title": "NeurIPS 2026 Workshop Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+"summary": "The nuance behind an eval score, and where evals go next.",
 "published": "2026-12-12T00:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
@@ -10272,6 +10616,14 @@
 "summary": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)…",
 "published": "2026-12-11T18:38:29+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://www.zillow.com/news/an-update-to-a-popular-zillow-tool-allows-buyers-to-track-what-they-can-afford-as-they-improve-their-credit/",
+"source": "Zillow",
+"title": "An update to a popular Zillow tool allows buyers to track what they can afford as they improve their credit",
+"summary": "Zillow Home Loans' BuyAbility tool now gives shoppers the option to link to their credit file, replacing self-reported credit and debt with verified figures that update as a buyer's financial profile changes.",
+"published": "2026-12-11T17:14:43+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
 },
 {
 "id": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
@@ -15546,6 +15898,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://www.zillow.com/news/zillows-ai-mode-is-sending-real-estate-agents-more-informed-consumers/",
+"source": "Zillow",
+"title": "Zillow's AI mode is sending real estate agents more-informed consumers",
+"summary": "Users of the company’s AI mode engage more deeply, which means they’re better-informed and more transaction-ready when they meet a professional.",
+"published": "2026-11-25T15:15:46+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
 "id": "https://unit42.paloaltonetworks.com/ai-threat-horizon/",
 "source": "Unit 42 (Palo Alto Networks)",
 "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
@@ -17298,6 +17658,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://www.zillow.com/news/how-we-turn-web-vitals-into-high-impact-decisions/",
+"source": "Zillow",
+"title": "Beyond the click: How we turn Web Vitals into high-impact decisions",
+"summary": "A look inside the capture SDK and behavioral data platform that turn cross-brand performance signals into product decisions, at multi-billion events per day.",
+"published": "2026-11-18T15:43:47+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
 "id": "https://www.confluent.io/blog/managed-model-inference/",
 "source": "Confluent",
 "title": "Managed Model Inference Brings AI into Real-Time Data Streams",
@@ -17352,6 +17720,14 @@
 "summary": "Today we’re launching a new Netlify: a new brand, website and app experience, built so anyone can create, share and run anything on the web.",
 "published": "2026-11-18T14:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://www.humansecurity.com/learn/blog/satori-threat-intelligence-disruption-badbox-3-0-hides-the-largest-ad-fraud-operation-ever-disclosed-inside-infected-tv-boxes/",
+"source": "Human",
+"title": "Satori Threat Intelligence Disruption: BADBOX 3.0 Hides the Largest Ad Fraud Operation Ever Disclosed Inside Infected TV Boxes - HUMAN Security",
+"summary": "",
+"published": "2026-11-18T13:35:01+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
 },
 {
 "id": "https://status.coinbase.com/incidents/5m9wv3m28yjw",
@@ -17784,6 +18160,14 @@
 "summary": "New Zillow analysis finds that in October 2026, buyers in the highest credit band got a mortgage rate 36 basis points lower than buyers in the lowest band",
 "published": "2026-11-17T14:09:14+00:00",
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
+},
+{
+"id": "https://www.zillow.com/news/new-products-from-zillow-further-help-real-estate-agents-help-clients/",
+"source": "Zillow",
+"title": "New products from Zillow further help real estate agents help clients",
+"summary": "Zillow tools being launched this fall give buyers a current budget, renters a closer look at neighborhoods and sellers a way to compare local agents.",
+"published": "2026-11-17T14:00:00+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
 },
 {
 "id": "https://www.mongodb.com/company/blog/news/mongodb-acquires-firebolt",
@@ -21994,6 +22378,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://www.zillow.com/news/when-people-ask-ai-about-housing-chatgpt-gemini-and-claude-all-connect-to-zillow/",
+"source": "Zillow",
+"title": "When people ask AI about housing, ChatGPT, Gemini and Claude all connect to Zillow",
+"summary": "Anthropic's Claude, OpenGI's ChatGPT and Google's Gemini each lean on the same integrated platform and data foundation that Zillow has spent 20 years building.",
+"published": "2026-10-21T20:54:02+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
 "id": "https://muratbuffalo.blogspot.com/2026/10/hpts-2026-day-1.html",
 "source": "Murat Demirbas",
 "title": "HPTS 2026 (Day 1)",
@@ -24602,6 +24994,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://www.zillow.com/news/when-zillow-needs-computer-vision-technology-that-doesnt-exist-its-engineers-invent-it/",
+"source": "Zillow",
+"title": "When Zillow needs computer vision technology that doesn’t exist, its engineers invent it",
+"summary": "Behind everyday features used by consumers is a team of Zillow scientists solving problems needed to make buying and renting easier.",
+"published": "2026-09-25T20:13:02+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
 "id": "https://www.pulumi.com/blog/neo-kopia-workspace-snapshots/",
 "source": "Pulumi",
 "title": "AI agents need continuity, not just context",
@@ -24632,6 +25032,14 @@
 "summary": "I've been working on my homelab for years, and I enjoy sharing what I learn through this blog and my YouTube channel. Over the past few years, I realized the homelab community (which isn't really a defined thing—that's okay) hasn't had its own gathering, the way makers, software…",
 "published": "2026-09-25T15:16:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://www.zillow.com/news/zillows-toby-roberts-says-ai-is-a-watershed-moment-for-real-estate/",
+"source": "Zillow",
+"title": "Zillow's Toby Roberts says AI is a 'watershed moment' for real estate",
+"summary": "Zillow's SVP of engineering explained on the GeekWire Podcast how the technology is transforming how consumers and agents operate to buy or sell homes.",
+"published": "2026-09-25T15:14:03+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
 },
 {
 "id": "https://replit.com/blog/replit-acquires-atta",
@@ -26680,30 +27088,6 @@
 "summary": "I used to wonder why I see so many more bugs than most people. I easily observe hundreds to thousands of bugs per week and nothing seems to work , but most people I talk to don't see anything like this . For a long time, I thought this had something to do with how I use…",
 "published": "2026-08-30T00:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://x.ai/news/grok-bot-and-x",
-"source": "xAI",
-"title": "Grok Bot now works with X",
-"summary": "Grok Bot now has a tighter integration with X.",
-"published": "2026-08-29T00:00:00+00:00",
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://kubernetes.io/blog/2026/08/28/kubernetes-v1-37-pod-certificates-and-cluster-trust-bundles/",
-"source": "Kubernetes",
-"title": "Kubernetes v1.37: Pod Certificates and Cluster Trust Bundles",
-"summary": "Kubernetes brings a wealth of features that make it easy to run your production\nworkloads securely and reliably. While aspects like scheduling, health checks\nand resource limits are probably at the front of your mind, one other important\nfeature of Kubernetes is production…",
-"published": "2026-08-28T18:30:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://www.pubnub.com/blog/mcp-vs-cli-context-window-cost-blocks-ai",
-"source": "PubNub",
-"title": "Your coding agent spends 26,000 tokens before it reads your prompt: Comparing MCP and CLI",
-"summary": "AI adoption for coding has reached an all-time high, but there's a bottleneck nobody budgeted for. Explore what MCP servers, CLIs, and skill files actually cost you before an agent does any work, and a benchmarking measure using tooling from Blocks.ai (powered by PubNub).",
-"published": "2026-08-28T18:00:00+00:00",
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
 }
 ]
 }
