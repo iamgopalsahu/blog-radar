@@ -1,6 +1,334 @@
 {
-"generated": "2026-12-27T12:00:52.409627+00:00",
+"generated": "2026-12-28T14:38:25.592626+00:00",
 "posts": [
+{
+"id": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/",
+"source": "CrowdStrike",
+"title": "CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar™ Reports for Exposure Management",
+"summary": "",
+"published": null,
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087775",
+"source": "Algolia",
+"title": "Show HN: Weekly Report – Zero-Dependency GitHub Actions for Markdown Reports",
+"summary": "",
+"published": "2026-12-28T14:06:45+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087772",
+"source": "Algolia",
+"title": "Who does your AI serve?",
+"summary": "",
+"published": "2026-12-28T14:06:41+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087738",
+"source": "Algolia",
+"title": "AI Council: Counter LLM sycophancy with blind peer critique and Devil's Advocate",
+"summary": "",
+"published": "2026-12-28T14:03:37+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087735",
+"source": "Algolia",
+"title": "Why Chrome://history kept jumping back to the top (and a 3-line fix)",
+"summary": "",
+"published": "2026-12-28T14:03:27+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087716",
+"source": "Algolia",
+"title": "Jeffrey Hinton: we should ban open weights [video]",
+"summary": "",
+"published": "2026-12-28T14:01:30+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087698",
+"source": "Algolia",
+"title": "Down the Drain",
+"summary": "",
+"published": "2026-12-28T14:00:10+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087693",
+"source": "Algolia",
+"title": "Ideas for Pitching a SaaS",
+"summary": "I have build a real time market intelligence product called Fliar BI Prism, any ideas guys how should i position it to investors to differentiate that its not another OpenAI wrapper? It took 3-4 years to build it currently sitting on over 1 billion news & research data. Short…",
+"published": "2026-12-28T13:59:49+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087687",
+"source": "Algolia",
+"title": "Sandboxes: A core primitive to build secure AI agents",
+"summary": "",
+"published": "2026-12-28T13:59:25+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087680",
+"source": "Algolia",
+"title": "Building a C++ Build System with C++ Modules Support",
+"summary": "",
+"published": "2026-12-28T13:58:56+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087679",
+"source": "Algolia",
+"title": "Youre telling me a QR coded this? [video]",
+"summary": "",
+"published": "2026-12-28T13:58:53+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087671",
+"source": "Algolia",
+"title": "Chronoportals",
+"summary": "",
+"published": "2026-12-28T13:58:38+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087663",
+"source": "Algolia",
+"title": "Show HN: Do you feel free using AI?",
+"summary": "I just wanted to know if people feel free or limited when using AI.I made a simple website that asks one question.Source code: https://github.com/alperugurca/you-pay-who-decides",
+"published": "2026-12-28T13:57:30+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087644",
+"source": "Algolia",
+"title": "Women are becoming grandmothers 14 years later than in 1960",
+"summary": "",
+"published": "2026-12-28T13:55:50+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087634",
+"source": "Algolia",
+"title": "Ask HN: What should we be worried about?",
+"summary": "Intro:Tell us something that worries you (for scientific reasons), but doesn't seem to be on the popular radar yet—and why it should be.Or tell us something that you have stopped worrying about, even if others do, and why it should be taken off the radar.- John BrockmanI’m…",
+"published": "2026-12-28T13:54:57+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087603",
+"source": "Algolia",
+"title": "Ask HN: Will the next model kill your harness?",
+"summary": "Like many of us, I'm building my own harness, or rather trying to automate my dev flow. But each next model is getting better and better.At this point it's still too stupid to give it a whole project to build or rewrite. It's like giving Haiku a bigger task, it will drown.What…",
+"published": "2026-12-28T13:52:34+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087594",
+"source": "Algolia",
+"title": "Prototype This (2008)",
+"summary": "",
+"published": "2026-12-28T13:52:08+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087569",
+"source": "Algolia",
+"title": "Show HN: Typo – Free, open-source Mac app that fixes typos as you type",
+"summary": "",
+"published": "2026-12-28T13:50:53+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087541",
+"source": "Algolia",
+"title": "LA speed camera fines now in effect–over 400k violations logged",
+"summary": "",
+"published": "2026-12-28T13:48:56+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087520",
+"source": "Algolia",
+"title": "ESPC386: An ESP32-Powered PC Emulator",
+"summary": "",
+"published": "2026-12-28T13:47:54+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087514",
+"source": "Algolia",
+"title": "Show HN: MIT-licensed Rust components for cross-platform audio apps and plugins",
+"summary": "",
+"published": "2026-12-28T13:47:13+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087482",
+"source": "Algolia",
+"title": "Show HN: Browser-local pre-fab PCB physics checker for KiCad and Gerber files",
+"summary": "",
+"published": "2026-12-28T13:45:11+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/ai-at-work/want-more-confidence-in-ai-give-it-more-context#comment-36285",
+"source": "Atlassian",
+"title": "Comment on Want more confidence in AI? Give it more context. by AI isn’t plug and play: how to move from firefighting to strategic leadership | Leaderize",
+"summary": "[…] more confidence in AI? Give it more context’, Inside Atlassian, 31 August. Available at: https://www.atlassian.com/blog/ai-at-work/want-more-confidence-in-ai-give-it-more-context (Accessed: 28 December […]",
+"published": "2026-12-28T13:45:09+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087429",
+"source": "Algolia",
+"title": "OpenSSH 10.7 Released",
+"summary": "",
+"published": "2026-12-28T13:41:43+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087416",
+"source": "Algolia",
+"title": "Datasette-Sparklines 0.1",
+"summary": "",
+"published": "2026-12-28T13:40:52+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087411",
+"source": "Algolia",
+"title": "Peak–End Rule",
+"summary": "",
+"published": "2026-12-28T13:40:30+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087407",
+"source": "Algolia",
+"title": "I added timegates to my time travel videogame with proper physics",
+"summary": "",
+"published": "2026-12-28T13:40:21+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087406",
+"source": "Algolia",
+"title": "Unoscra: A Handheld Camera Obscura",
+"summary": "",
+"published": "2026-12-28T13:40:11+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087393",
+"source": "Algolia",
+"title": "Amazon AI healthcare assistant duped into exposing potential vulnerabilities",
+"summary": "",
+"published": "2026-12-28T13:39:04+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087392",
+"source": "Algolia",
+"title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+"summary": "",
+"published": "2026-12-28T13:38:58+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087384",
+"source": "Algolia",
+"title": "Show HN: A free, open-source, Markdown-first editor for engineering work",
+"summary": "",
+"published": "2026-12-28T13:38:36+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51087381",
+"source": "Algolia",
+"title": "Show HN: A browser engine in JavaScript for Node.js, no Chromium, 41k WPT passes",
+"summary": "",
+"published": "2026-12-28T13:38:23+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://blog.postman.com/postman-v12-performance-32-faster-everyday-workflows/",
+"source": "Postman",
+"title": "Postman v12 Performance: 32% Faster Everyday Workflows",
+"summary": "Postman v12 is 32% faster across common flows, with requests opening 2x faster. See what we changed under the hood to speed up your daily API work. The post Postman v12 Performance: 32% Faster Everyday Workflows appeared first on Postman Blog .",
+"published": "2026-12-28T13:18:49+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/how-we-build/3-lessons-from-rebuilding-atlassians-product-development-lifecycle-for-people-and-agents#comment-36284",
+"source": "Atlassian",
+"title": "Comment on 3 lessons from rebuilding Atlassian’s product development lifecycle for people and agents by Where did all the time we saved with AI go? - Kaara",
+"summary": "[…] against buying at least one software product or feature because they could build it themselves. At Atlassian, more than 50 product managers and designers used AI to put over 100 changes into production in […]",
+"published": "2026-12-28T12:14:24+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+"source": "Bruce Schneier",
+"title": "Backdoor in Debian Linux",
+"summary": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific…",
+"published": "2026-12-28T12:03:41+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://blog.jetbrains.com/dotnet/2026/12/28/resharper-2026-3-2-1/",
+"source": "JetBrains",
+"title": "ReSharper 2026.3.2.1 Is Here!",
+"summary": "Is it just us, or does the version number look like a New Year’s countdown? 2026 → 3…2…1 → 2027! 🎉 With the holiday break just around the corner, here’s a closer look at how our last update of 2026 improves stability in Visual Studio 2026 and adds new ways to use AI coding…",
+"published": "2026-12-28T11:06:33+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/innovation/team-conflict-when-youre-all-remote#comment-36283",
+"source": "Atlassian",
+"title": "Comment on How to address and resolve team conflict when you’re all remote by How to Resolve Conflict in a Remote Team Before It Grows – Remote Work Tips Daily",
+"summary": "[…] Atlassian, “How to address and resolve team conflict when you’re all remote”: https://www.atlassian.com/blog/productivity/team-conflict-when-youre-all-remote […]",
+"published": "2026-12-28T09:09:35+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://status.coinbase.com/incidents/nvdtd2pb84tw",
+"source": "Coinbase",
+"title": "Disabled Sends/Receives - SEIEVM Network",
+"summary": "Dec 27 , 21:28 PST Resolved - This incident has been resolved. Dec 24 , 17:01 PST Investigating - We are aware that users are unable to send or receive on SEIEVM Network. Buys, Sells, and Fiat withdrawals/deposits are not affected. We are investigating this issue and will…",
+"published": "2026-12-28T05:28:31+00:00",
+"first_seen": "2026-12-25T12:30:05.951319+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/teamwork/how-to-write-a-project-status-report#comment-36282",
+"source": "Atlassian",
+"title": "Comment on How to write a project status report that works for your team by Project Status Report: Why Green Suddenly Turns Red",
+"summary": "[…] are my starting points, not a standard. A short project needs tighter limits than a long one. Atlassian’s guide, for example, suggests red when a project is more than 15% over budget. What matters is that you […]",
+"published": "2026-12-28T05:06:18+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://tech.groww.in/ems-from-app-to-datalake-companion-ffda06de657e?source=rss----bd82497d8ec5---4",
+"source": "Groww",
+"title": "EMS: From app to Datalake Companion",
+"summary": "One type-safe emit for events, traces, and logs. The datalake sees a tap in seconds. “ Imagine a few tickets landing one morning, all describing the same thing: the new screen is blank. ” Here's a scenario most product teams will recognise. A development team rolls out a…",
+"published": "2026-12-28T04:48:33+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/teamwork/daci-method-for-better-project-decisions#comment-36281",
+"source": "Atlassian",
+"title": "Comment on The DACI method: how to make better decisions during projects by Méthode DACI, répartir les rôles dans une décision",
+"summary": "[…] Source consultée : atlassian.com. […]",
+"published": "2026-12-28T04:28:04+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
 {
 "id": "https://clickhouse.com/blog/alexey-favorite-features-2026",
 "source": "ClickHouse",
@@ -8,6 +336,38 @@
 "summary": "Alexey Milovidov looks back at his favorite ClickHouse features of 2026, from faster vector search and JOINs to browser tools, executable UDFs, compiled regex, and Vortex.",
 "published": "2026-12-28T00:00:00+00:00",
 "first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+"source": "DeepMind",
+"title": "Dedicated cryptanalysis safeguards for Gemini",
+"summary": "",
+"published": "2026-12-27T14:50:31+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://status.coinbase.com/incidents/6yknf8kz188n",
+"source": "Coinbase",
+"title": "Delayed Sends and Receives - Solana Network",
+"summary": "Dec 27 , 06:22 PST Resolved - This incident has been resolved. Dec 26 , 15:18 PST Investigating - Some users may experience delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We’re working on this issue and will…",
+"published": "2026-12-27T14:22:01+00:00",
+"first_seen": "2026-12-27T12:00:52.409627+00:00"
+},
+{
+"id": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+"source": "Simon Willison",
+"title": "Publishing Git repos with a static site generator",
+"summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static…",
+"published": "2026-12-27T12:25:25+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+"source": "Simon Willison",
+"title": "Endings and Beginnings",
+"summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices…",
+"published": "2026-12-27T11:54:04+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
 },
 {
 "id": "https://news.ycombinator.com/item?id=51072802",
@@ -258,6 +618,14 @@
 "first_seen": "2026-12-27T12:00:52.409627+00:00"
 },
 {
+"id": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+"source": "Simon Willison",
+"title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+"summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a…",
+"published": "2026-12-27T10:05:56+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
 "id": "https://isc.sans.edu/diary/rss/33656",
 "source": "SANS Internet Storm Center",
 "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
@@ -311,14 +679,6 @@
 "title": "Auto Routing is now available on AI Gateway",
 "summary": "Auto Routing is now available in public beta on AI Gateway . Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and…",
 "published": "2026-12-26T23:44:00+00:00",
-"first_seen": "2026-12-27T12:00:52.409627+00:00"
-},
-{
-"id": "https://status.coinbase.com/incidents/6yknf8kz188n",
-"source": "Coinbase",
-"title": "Delayed Sends and Receives - Solana Network",
-"summary": "Dec 26 , 15:18 PST Investigating - Some users may experience delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We’re working on this issue and will provide updates as soon as possible. Your funds are safe.",
-"published": "2026-12-26T23:18:16+00:00",
 "first_seen": "2026-12-27T12:00:52.409627+00:00"
 },
 {
@@ -938,14 +1298,6 @@
 "first_seen": "2026-12-25T12:30:05.951319+00:00"
 },
 {
-"id": "https://status.coinbase.com/incidents/nvdtd2pb84tw",
-"source": "Coinbase",
-"title": "Disabled Sends/Receives - SEIEVM Network",
-"summary": "Dec 24 , 17:01 PST Investigating - We are aware that users are unable to send or receive on SEIEVM Network. Buys, Sells, and Fiat withdrawals/deposits are not affected. We are investigating this issue and will provide an update shortly. Rest assured, your funds are safe.",
-"published": "2026-12-25T01:18:09+00:00",
-"first_seen": "2026-12-25T12:30:05.951319+00:00"
-},
-{
 "id": "https://www.redhat.com/en/blog/friday-five-december-25-2026-red-hat",
 "source": "Red Hat",
 "title": "Friday Five — December 25, 2026 | Red Hat",
@@ -984,6 +1336,14 @@
 "summary": "Distributed systems are very tricky (as if you didn't notice already). They are hard to get right because of complex bugs, sometimes Heisenbugs, that hide in rare message orderings, crashes, and concurrent threads. Testing catches many mistakes, but it cannot provide full…",
 "published": "2026-12-24T21:34:13+00:00",
 "first_seen": "2026-12-25T12:30:05.951319+00:00"
+},
+{
+"id": "https://juspay.io/blog/what-is-a-modern-bank-acquiring-platform-beyond-orchestration",
+"source": "Juspay",
+"title": "Juspay | What Is a Modern Bank Acquiring Platform? Beyond Orchestration",
+"summary": "Beyond orchestration: the eight engines of a modern bank acquiring platform, where to start, and how banks modernise without a big-bang migration.",
+"published": "2026-12-24T20:38:00+00:00",
+"first_seen": "2026-12-28T14:38:25.592626+00:00"
 },
 {
 "id": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
@@ -1342,7 +1702,7 @@
 "source": "Google Research",
 "title": "Transforming raw NMR spectra into precise molecular structures",
 "summary": "General Science",
-"published": "2026-12-23T15:21:10+00:00",
+"published": "2026-12-23T15:21:00+00:00",
 "first_seen": "2026-12-24T12:43:36.989474+00:00"
 },
 {
@@ -27079,14 +27439,6 @@
 "title": "Agentic Skill Decay",
 "summary": "Agents can finish the task without teaching you anything. Building expertise now has to be deliberate.",
 "published": "2026-08-31T00:00:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://danluu.com/bug-blind/",
-"source": "Dan Luu",
-"title": "Bug blindness",
-"summary": "I used to wonder why I see so many more bugs than most people. I easily observe hundreds to thousands of bugs per week and nothing seems to work , but most people I talk to don't see anything like this . For a long time, I thought this had something to do with how I use…",
-"published": "2026-08-30T00:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 }
 ]
