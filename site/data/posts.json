@@ -1,6 +1,478 @@
 {
-"generated": "2026-12-28T14:38:25.592626+00:00",
+"generated": "2026-12-29T13:48:26.391536+00:00",
 "posts": [
+{
+"id": "https://status.coinbase.com/incidents/9kzmw64rnx20",
+"source": "Coinbase",
+"title": "Scheduled System Maintenance — January 8",
+"summary": "THIS IS A SCHEDULED EVENT Jan 8 , 2027 , 18:00 - 22:00 PST Dec 28 , 14:40 PST Scheduled - Coinbase is set to undergo scheduled system maintenance on Friday, January 8 around 9pm ET, estimated to last up to 4 hours. This time is an estimate and is subject to change. During this…",
+"published": null,
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103556",
+"source": "Algolia",
+"title": "Our Reality: A Simulation Run by a Paperclip Maximizer",
+"summary": "",
+"published": "2026-12-29T13:38:04+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103528",
+"source": "Algolia",
+"title": "StarCraft: The Last War Fan Made Cinematic [video]",
+"summary": "",
+"published": "2026-12-29T13:34:57+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103513",
+"source": "Algolia",
+"title": "Show HN: JustDrop – 2,828 browser-local file tools with zero uploads",
+"summary": "",
+"published": "2026-12-29T13:33:54+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103500",
+"source": "Algolia",
+"title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+"summary": "",
+"published": "2026-12-29T13:33:18+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103495",
+"source": "Algolia",
+"title": "Niger Uranium Forgeries (Nigergate)",
+"summary": "",
+"published": "2026-12-29T13:33:11+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103484",
+"source": "Algolia",
+"title": "Israel Plans One Million Drones in Robotics Warfare Push",
+"summary": "",
+"published": "2026-12-29T13:32:49+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103478",
+"source": "Algolia",
+"title": "AIPro Football Stats",
+"summary": "",
+"published": "2026-12-29T13:32:26+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103473",
+"source": "Algolia",
+"title": "Show HN: Expo Sarter Pack – typed OpenAPI client, offline cache, mock backend",
+"summary": "",
+"published": "2026-12-29T13:31:55+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103472",
+"source": "Algolia",
+"title": "Turning 250 Past Bugs into 8 Static Checks Without Slowing CI",
+"summary": "",
+"published": "2026-12-29T13:31:52+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103464",
+"source": "Algolia",
+"title": "Show HN: Browser-local multi-voice audiobook studio running Kokoro-82M in WebGPU",
+"summary": "",
+"published": "2026-12-29T13:31:33+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103460",
+"source": "Algolia",
+"title": "Show HN: VaultNote v1.1, offline multi-speaker transcription on iPhone (Swift 6)",
+"summary": "",
+"published": "2026-12-29T13:31:22+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103449",
+"source": "Algolia",
+"title": "Show HN: TalkAlive – Real-time avatar runtime (Apache-2.0), runs without a GPU",
+"summary": "",
+"published": "2026-12-29T13:30:47+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103441",
+"source": "Algolia",
+"title": "How Quake 3 changed my life",
+"summary": "",
+"published": "2026-12-29T13:30:25+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103439",
+"source": "Algolia",
+"title": "Show HN: Airtight – Zero-dependency CLI and multi-agent workflow skill",
+"summary": "",
+"published": "2026-12-29T13:30:18+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103393",
+"source": "Algolia",
+"title": "Torch Wins the Computer Chess Championship, Ending Stockfish's Six-Year Reign",
+"summary": "",
+"published": "2026-12-29T13:27:27+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103391",
+"source": "Algolia",
+"title": "Control any brand's earbuds with one single gpui app",
+"summary": "",
+"published": "2026-12-29T13:27:13+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103377",
+"source": "Algolia",
+"title": "Show HN: Apricus – A new open-source browser engine",
+"summary": "The world seems to revolve around three browser engines in 2026, Chromium, Gecko, and WebKit. I decided to make Apricus Engine. It is mainly written in Rust with some aspects of C++. We are actively looking for contributors.",
+"published": "2026-12-29T13:26:16+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103358",
+"source": "Algolia",
+"title": "Cuba approves homegrown Alzheimer's drug",
+"summary": "",
+"published": "2026-12-29T13:24:54+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103328",
+"source": "Algolia",
+"title": "OpenCode 2.7",
+"summary": "",
+"published": "2026-12-29T13:23:10+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103319",
+"source": "Algolia",
+"title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+"summary": "",
+"published": "2026-12-29T13:22:29+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103315",
+"source": "Algolia",
+"title": "Show HN: Soltraya, governed execution for AI agents that cannot exceed intent",
+"summary": "",
+"published": "2026-12-29T13:22:28+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103294",
+"source": "Algolia",
+"title": "Show HN: Ceviora – Which secrets to rotate after NPM/GitHub Action compromise",
+"summary": "",
+"published": "2026-12-29T13:21:08+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103288",
+"source": "Algolia",
+"title": "AI generated misinformation circulates online in hours after US attack on Cuba",
+"summary": "",
+"published": "2026-12-29T13:20:44+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103276",
+"source": "Algolia",
+"title": "Triedby.me – learn from people and share things you've tried",
+"summary": "",
+"published": "2026-12-29T13:19:58+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103271",
+"source": "Algolia",
+"title": "Why we keep not running out of things",
+"summary": "",
+"published": "2026-12-29T13:19:15+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103261",
+"source": "Algolia",
+"title": "Noted, Not Checked: A Colleague's Answer Can End an Agent's Search for Evidence",
+"summary": "",
+"published": "2026-12-29T13:18:59+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103257",
+"source": "Algolia",
+"title": "Show HN: Live L2 order book microstructure terminal",
+"summary": "",
+"published": "2026-12-29T13:18:41+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103252",
+"source": "Algolia",
+"title": "I Friggin Love Cloudflare",
+"summary": "",
+"published": "2026-12-29T13:18:28+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103251",
+"source": "Algolia",
+"title": "Ract is a lightweight, Go in Ruby",
+"summary": "",
+"published": "2026-12-29T13:18:23+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51103243",
+"source": "Algolia",
+"title": "Show HN: Pimple Popper",
+"summary": "Those who are triggered / disgusted, please move on to the next item :)Some people like to pop pimples but they don't always have ones on their or their relatives' faces (at least not relatives whom they're not disgusted doing that to).Meet Pimple Popper.You can choose a face…",
+"published": "2026-12-29T13:18:04+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://blog.duolingo.com/words-for-colors/",
+"source": "Dulingo",
+"title": "The most common English color words and how to use them",
+"summary": "Make your English more colorful with these color words!",
+"published": "2026-12-29T13:00:00+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+"source": "Bruce Schneier",
+"title": "On the AI Cryptography “Crisis”",
+"summary": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse. Peter Gutmann wrote a nice essay about…",
+"published": "2026-12-29T12:04:28+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/innovation/how-the-atlassian-system-of-work-connects-distributed-teams#comment-36293",
+"source": "Atlassian",
+"title": "Comment on How the Atlassian System of Work connects distributed teams by What Makes a Technology Leader Successful in the AI Era",
+"summary": "[…] Atlassian’s teamwork and coordination research has increasingly highlighted how shared visibility, alignment systems, and operational context directly improve collaboration and execution quality across organizations.  […]",
+"published": "2026-12-29T11:45:41+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://isc.sans.edu/diary/rss/33658",
+"source": "SANS Internet Storm Center",
+"title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+"summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
+"published": "2026-12-29T11:22:43+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://medium.com/myntra-engineering/decoding-shopper-intent-at-scale-real-time-query-ner-relation-extraction-e917560a568d?source=rss----7484818e9f88---4",
+"source": "Myntra",
+"title": "Decoding Shopper Intent at Scale: Real-Time Query NER & Relation Extraction",
+"summary": "How Myntra Search Relevance Engineering built a custom-trained 74M-parameter DeBERTa span-and-relation system to transform unstructured fashion, beauty, and home queries into precision search graphs. When a shopper types “cotton kurta palazzo set women” or “sneakers without…",
+"published": "2026-12-29T09:30:07+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/how-we-build/disrupting-contagious-interview#comment-36292",
+"source": "Atlassian",
+"title": "Comment on From fake interviews to malicious repositories: Disrupting Contagious Interview by Fake Coding Interview Repo? Open It in Safe Mode Before Gradle Runs",
+"summary": "[…] runs Bitbucket, one of those hosts. Its security team wrote a September 2026 post on taking the repos down. It attributes the campaign to North Korean threat actors “with high confidence.” It […]",
+"published": "2026-12-29T08:57:02+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/loom/developer-productivity#comment-36291",
+"source": "Atlassian",
+"title": "Comment on How to Improve Developer Productivity: Metrics and Tips by Architecture Session: Lock the Blueprint Before Code",
+"summary": "[…] is real and well documented in industry surveys. Engineering teams consistently report that the largest drag on productivity is not unfamiliar technology but tangled systems whose original design assumptions no longer hold. […]",
+"published": "2026-12-29T08:34:07+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/development/developer-experience-report-2024#comment-36290",
+"source": "Atlassian",
+"title": "Comment on New Atlassian research on developer experience highlights a major disconnect between developers and leaders by Decision and Accountability Log: Document Every Decision",
+"summary": "[…] this?” conversation, subsequent decisions tend to be made in writing and reviewed by lawyers. The pace of decision-making slows. Calls that should take twenty minutes start taking three days because both sides want email […]",
+"published": "2026-12-29T08:33:51+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://clickhouse.com/blog/new-functions-2026",
+"source": "ClickHouse",
+"title": "New functions you might have missed in 2026",
+"summary": "Explore ClickHouse functions introduced in 2026, with examples for AI, text search, Unicode normalization, inequality, regression, and selecting the top and bottom values in arrays.",
+"published": "2026-12-29T07:38:12+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/trello/butler-power-up-trello-automation#comment-36289",
+"source": "Atlassian",
+"title": "Comment on Workflow automation at your service by Quản trị dự án và tài sản số cho đội marketing – Trương Digital",
+"summary": "[…] Bảng, cột, thẻ; tự động hóa tích hợp (trước đây gọi là Butler, nay hiện trong giao diện là Automation) (Atlassian) […]",
+"published": "2026-12-29T06:05:54+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
+"source": "Stackoverflow",
+"title": "What about Bob? The coding agent with governance baked in",
+"summary": "Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about building enterprise-ready coding agents like Bob 2.0 with security and governance baked in from day one.",
+"published": "2026-12-29T05:40:00+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://live.paloaltonetworks.com/t5/fuel-resources/virtual-test-lab/tac-p/1443158#M116",
+"source": "Palo Alto Networks",
+"title": "Re: Virtual Test Lab",
+"summary": "@CharlesBuege-Fuel Hi Charles, may I request for lab access? It seems that our license is already expired(my recent access was December 18, 2026). Thank you!",
+"published": "2026-12-29T04:29:25+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://swyx.io/games",
+"source": "swyx",
+"title": "High Value Games",
+"summary": "this was written at a brief 2026 writing retreat with Sarah.",
+"published": "2026-12-29T03:39:20+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
+"source": "LangChain",
+"title": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
+"summary": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
+"published": "2026-12-29T03:13:37+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+"source": "LangChain",
+"title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+"summary": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.",
+"published": "2026-12-29T03:12:48+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://status.coinbase.com/incidents/bpnc3712b2qf",
+"source": "Coinbase",
+"title": "Delayed Deposits - USDC on Base",
+"summary": "Dec 28 , 14:33 PST Resolved - This incident has been resolved. Dec 28 , 14:33 PST Monitoring - A fix has been implemented and we are monitoring the results. Dec 28 , 14:33 PST Identified - The issue has been identified and a fix is being implemented. Dec 28 , 10:00 PST…",
+"published": "2026-12-28T22:33:11+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://live.paloaltonetworks.com/t5/news/new-identity-security-certifications/ta-p/1443154",
+"source": "Palo Alto Networks",
+"title": "New Identity Security Certifications",
+"summary": "As identity threats accelerate across cloud, endpoint, and AI-driven environments, the need for validated, modern identity security expertise has never been greater. We are excited to announce the launch of five new Identity Security certifications —now live and officially…",
+"published": "2026-12-28T20:10:31+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive",
+"source": "ClickHouse",
+"title": "Inside WalListener: Open sourcing and technical deep-dive",
+"summary": "WalListener, the small Rust process that takes the place of a second standby in ClickHouse Managed Postgres, is now open source. Here is how it persists WAL, tracks the primary, handles failover, and runs on Kubernetes.",
+"published": "2026-12-28T18:42:51+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://www.uniphore.com/blog/ai-roi/",
+"source": "Uniphore",
+"title": "Achieving AI ROI in 2027",
+"summary": "AI ROI is low, but AI hype is high. In this blog post, discover how to close the hype gap and achieve real business outcomes — from 2,100% ROI in one year to $6.6M in additional revenue.",
+"published": "2026-12-28T17:20:07+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://grafana.com/blog/grafana-labs-top-10-moments-of-2026/",
+"source": "Grafana",
+"title": "Grafana Labs: Top 10 moments of 2026",
+"summary": "What didn't change in 2026? \"The pace of change both internally within the company and externally around the world has just been staggering, breathtaking even,\"  Raj Dutt, Grafana Labs co-founder and CEO, said at ObservabilityCON 2026 . This year, from intelligent automation to…",
+"published": "2026-12-28T17:06:02+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+"source": "Instagram",
+"title": "Astryx: Building a Design System With the Community",
+"summary": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since…",
+"published": "2026-12-28T17:00:17+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+"source": "Netflix",
+"title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+"summary": "How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting. Dewang Sultania , Harry Singh ,…",
+"published": "2026-12-28T16:47:45+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more",
+"source": "ByteByteGo",
+"title": "How Meta’s Andromeda Evaluates More Than a Billion Ads per Second",
+"summary": "In this article, we’re going to look at how they built Andromeda.",
+"published": "2026-12-28T16:30:59+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://blog.postman.com/give-your-coding-agent-a-place-to-do-api-engineering-with-postman-init/",
+"source": "Postman",
+"title": "Give your coding agent a place to do API engineering with postman init",
+"summary": "See how postman init sets up your repo so a coding agent saves its API checks as a collection that reviewers can rerun. The post Give your coding agent a place to do API engineering with postman init appeared first on Postman Blog .",
+"published": "2026-12-28T16:00:07+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+"source": "GitHub",
+"title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+"summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient…",
+"published": "2026-12-28T16:00:00+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+"source": "Unit 42 (Palo Alto Networks)",
+"title": "Abuse With RMMs: The Needle in a Haystack",
+"summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on Unit 42 .",
+"published": "2026-12-28T15:00:14+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/",
+"source": "Stackoverflow",
+"title": "Is that allowed? Authentication and authorization in Model Context Protocol",
+"summary": "Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.",
+"published": "2026-12-28T15:00:00+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/",
+"source": "Check Point Research",
+"title": "28th December– Threat Intelligence Report",
+"summary": "For the latest discoveries in cyber research for the week of 28th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Cryptocurrency exchange Coinbase confirmed that attackers exploited a platform bug to steal corporate funds. The theft was…",
+"published": "2026-12-28T14:50:18+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
 {
 "id": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/",
 "source": "CrowdStrike",
@@ -266,6 +738,14 @@
 "first_seen": "2026-12-28T14:38:25.592626+00:00"
 },
 {
+"id": "https://www.zoho.com/blog/people/zoho-people-in-2026.html",
+"source": "Zoho",
+"title": "Zoho People in 2026: A look back at the key milestones and moments",
+"summary": "The world of HR continued to adjust to emerging technologies, AI capabilities, management strategies, and compliance requirements in 2026. HR teams constantly adapted to keep up with changing expectations, without compromising on employee experience.At Zoho People, we've been…",
+"published": "2026-12-28T12:36:22+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
 "id": "https://www.atlassian.com/blog/how-we-build/3-lessons-from-rebuilding-atlassians-product-development-lifecycle-for-people-and-agents#comment-36284",
 "source": "Atlassian",
 "title": "Comment on 3 lessons from rebuilding Atlassian’s product development lifecycle for people and agents by Where did all the time we saved with AI go? - Kaara",
@@ -288,6 +768,14 @@
 "summary": "Is it just us, or does the version number look like a New Year’s countdown? 2026 → 3…2…1 → 2027! 🎉 With the holiday break just around the corner, here’s a closer look at how our last update of 2026 improves stability in Visual Studio 2026 and adds new ways to use AI coding…",
 "published": "2026-12-28T11:06:33+00:00",
 "first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
+"source": "Kaspersky Securelist",
+"title": "What happens after infection? A look at common C2 communication methods",
+"summary": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA.",
+"published": "2026-12-28T11:00:16+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
 },
 {
 "id": "https://www.atlassian.com/blog/innovation/team-conflict-when-youre-all-remote#comment-36283",
@@ -328,6 +816,14 @@
 "summary": "[…] Source consultée : atlassian.com. […]",
 "published": "2026-12-28T04:28:04+00:00",
 "first_seen": "2026-12-28T14:38:25.592626+00:00"
+},
+{
+"id": "https://engineering.salesforce.com/ai-powered-sre-how-salesforce-commerce-engineering-sustained-99-999-availability-under-peak-traffic-and-bot-attacks/",
+"source": "Salesforce Engineering",
+"title": "AI-Powered SRE: How Salesforce Commerce Engineering Sustained 99.999% Availability Under Peak Traffic and Bot Attacks",
+"summary": "In our Engineering Energizers Q&A series, we highlight the engineering leaders and teams driving innovation across Salesforce. Today, we spotlight Shailesh Kumar, EVP of Software Engineering, and the Salesforce Commerce Engineering organization he leads. His team faced a…",
+"published": "2026-12-28T00:30:52+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
 },
 {
 "id": "https://clickhouse.com/blog/alexey-favorite-features-2026",
@@ -11717,7 +12213,7 @@
 "id": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/",
 "source": "Kaspersky Securelist",
 "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
-"summary": ".NET, CVE-2026-142748, Microsoft, Microsoft Windows, NemesIIS, Vulnerabilities and exploits, Zero-day vulnerabilities",
+"summary": "Analysis of the critical NemesIIS RCE vulnerability (CVE-2026-142748, CVSS 9.8) in .NET Framework-based ASP.NET: affected IIS and Windows Server versions, attack mechanics, and detection methods.",
 "published": "2026-12-10T14:00:31+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
@@ -16346,6 +16842,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://securelist.com/tr/how-to-protect-against-preinstalled-android-malware/122093/",
+"source": "Kaspersky Securelist",
+"title": "How to protect against preinstalled Android malware",
+"summary": "We look at Trojans in the firmware of Android devices, share some statistics, and discuss the risks to corporate users and ways to counter the threat with Kaspersky Next.",
+"published": "2026-11-25T09:00:35+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
 "id": "https://blog.sentry.io/quadratic-webhook-autoscaler-ceiling/",
 "source": "Sentry",
 "title": "How one quadratic webhook handler pinned our autoscaler at its ceiling",
@@ -16952,6 +17456,14 @@
 "summary": "Last week was an ugly one for U.S. stocks, with the S&P500 falling 8.6%. Since the market peak on October 6th, the S&P has fallen by 11.6%, its biggest decline since the “Liberation Day” selloff of April 2025. By convention, a decline in a stock market index of 10% or more…",
 "published": "2026-11-23T10:19:18+00:00",
 "first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://securelist.com/black-friday-threat-report-2026/122061/",
+"source": "Kaspersky Securelist",
+"title": "Black Friday, red flags: too-good-to-be-true deals hiding real threats",
+"summary": "How cybercriminals prepare for Black Friday: phishing, scams and malware targeting online shoppers and gamers, GTA VI- and wellness-related schemes, and fake sales spam.",
+"published": "2026-11-23T10:00:43+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
 },
 {
 "id": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
@@ -18170,6 +18682,14 @@
 "first_seen": "2026-12-18T11:15:56.083191+00:00"
 },
 {
+"id": "https://securelist.com/auditteam-opsagent-forced-audit/122031/",
+"source": "Kaspersky Securelist",
+"title": "The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting",
+"summary": "How does a ransomware gang sell a “forced audit”? We break down AuditTeam’s OpsAgent implant, its Rust rewrite, and the extortion model demanding a consulting fee to delete stolen data.",
+"published": "2026-11-18T07:00:07+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
 "id": "https://developers.zoom.us/blog/rtms-v2-release",
 "source": "Zoom",
 "title": "Explore RTMS V2",
@@ -18594,6 +19114,22 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://securelist.com/operation-shadowcloud-graphdoor/122005/",
+"source": "Kaspersky Securelist",
+"title": "Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 2",
+"summary": "In part 2 of our analysis of the recently uncovered Operation ShadowCloud, we discuss the GraphDoor backdoor, additional plug-ins, and technical attribution.",
+"published": "2026-11-17T08:00:43+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://securelist.com/operation-shadowcloud-gitdoor/122004/",
+"source": "Kaspersky Securelist",
+"title": "Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 1",
+"summary": "In part 1 of our analysis of the recently uncovered Operation ShadowCloud, we discuss the initial infection stage, the GitDoor backdoor using GitHub as a C2, and the shellcode families it loads.",
+"published": "2026-11-17T08:00:37+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
 "id": "https://developer.chrome.com/blog/skills-in-gemini-in-chrome?hl=en",
 "source": "Chrome Developers",
 "title": "Build and import agent skills in Gemini in Chrome",
@@ -18898,6 +19434,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
+"source": "Kaspersky Securelist",
+"title": "A USB worm’s second life: Retadup spreading CoffeeLoader",
+"summary": "A new version of CoffeeLoader is spreading through Retadup, an old USB worm whose infrastructure was seized by law enforcement back in 2019.",
+"published": "2026-11-16T07:00:37+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
 "id": "https://developers.zoom.us/blog/translate-live-customer-calls-with-interpreter-api",
 "source": "Zoom",
 "title": "Translate live customer calls with the Zoom Interpreter API",
@@ -19072,6 +19616,14 @@
 "summary": "",
 "published": "2026-11-13T12:00:00+00:00",
 "first_seen": "2026-12-18T11:15:56.083191+00:00"
+},
+{
+"id": "https://securelist.com/esxi-ransomware/121959/",
+"source": "Kaspersky Securelist",
+"title": "Ransomware at the hypervisor layer: how attackers use ESXi and vCenter features for malicious purposes",
+"summary": "Kaspersky experts analyze a recent ransomware incident and discuss why the hypervisor layer remains difficult to monitor, what common access paths adversaries use to reach it, and how to protect your ESXi systems.",
+"published": "2026-11-13T09:00:43+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
 },
 {
 "id": "https://stackoverflow.blog/2026/11/13/agentic-doesn-t-find-pages-it-assembles-answers/",
@@ -19322,6 +19874,14 @@
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
+"id": "https://securelist.com/how-a-cloud-pentest-works/121921/",
+"source": "Kaspersky Securelist",
+"title": "Transcending the trust boundaries: how a cloud pentest works",
+"summary": "This is the first article in a series on cloud penetration testing. We'll cover the three cloud layers (External, Overlay, and Underlay), common architectures (OpenStack and Kubernetes), typical attack chains, and real-world incidents.",
+"published": "2026-11-12T10:00:53+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
 "id": "https://neon.com/blog/mubit-neon-ai-gateway",
 "source": "Neon",
 "title": "Mubit + Neon AI Gateway: an agent that cuts its own frontier-model tokens by 73%",
@@ -19496,6 +20056,14 @@
 "summary": "Modal runs upwards of 40 million gVisor containers every day. Here's why we bet on it, what we've built into it, and where we want to take it next.",
 "published": "2026-11-11T12:00:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://securelist.com/citrus-ransomware/121879/",
+"source": "Kaspersky Securelist",
+"title": "Citrus Ransomware: VLESS for traffic, Sn00py for encryption, and LLMs lending a hand",
+"summary": "We break down the Citrus Ransomware group's attacks: the attackers' TTPs and tooling, including VLESS traffic tunneling and LLM use, plus their links to Toy Ghouls.",
+"published": "2026-11-11T10:00:25+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
 },
 {
 "id": "https://www.ebayinc.com/stories/news/ebay-makes-selling-easier-with-a-new-camera-first-experience/",
@@ -19792,6 +20360,22 @@
 "summary": "Ryan chats with Ahmad Al-Dahle, CTO at Airbnb, about deploying multi-party AI agents to tackle the uniquely gnarly problem of customer support, how a moving target of rigorous evaluations helps engineers balance latency against accuracy, and the ways in which AI coding tools…",
 "published": "2026-11-10T08:40:00+00:00",
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
+},
+{
+"id": "https://securelist.com/malware-report-q3-2026-pc-iot-statistics/121843/",
+"source": "Kaspersky Securelist",
+"title": "IT threat evolution in Q3 2026. Non-mobile statistics",
+"summary": "Key trends and statistics on malware targeting Windows and macOS computers and Internet of Things (IoT) devices in Q3 2026.",
+"published": "2026-11-10T08:00:37+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://securelist.com/malware-report-q3-2026-mobile-statistics/121844/",
+"source": "Kaspersky Securelist",
+"title": "IT threat evolution in Q3 2026. Mobile statistics",
+"summary": "Q3 2026 mobile threat statistics for Android malware, adware, and unwanted software, plus the most notable malware found during the quarter.",
+"published": "2026-11-10T08:00:17+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
 },
 {
 "id": "https://www.ebayinc.com/stories/news/ebays-watchlist-trend-report-reveals-how-fashions-creative-director-shakeups-are-creating-demand-for-archival-items/",
@@ -20178,6 +20762,14 @@
 "first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
+"id": "https://securelist.com/virtualization-security-esxi-and-proxmox-ransomware-cases/121819/",
+"source": "Kaspersky Securelist",
+"title": "Virtualization security: attack layers and misconfiguration impact",
+"summary": "A detailed breakdown of misconfigurations in virtual environment cybersecurity as shown by examples of ransomware cases on ESXi and Proxmox environments.",
+"published": "2026-11-06T10:00:12+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
 "id": "https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica",
 "source": "HashiCorp",
 "title": "Consul 2.1.0: Advancing secure, resilient connectivity for modern and agentic applications",
@@ -20520,6 +21112,14 @@
 "summary": "",
 "published": "2026-11-05T10:22:59.630000+00:00",
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
+},
+{
+"id": "https://securelist.com/storm-2603-fileless-toolshell-attack/121467/",
+"source": "Kaspersky Securelist",
+"title": "The SOC Files 5: Ghost in the pipeline, or a fileless SharePoint breach by Storm-2603",
+"summary": "Kaspersky researchers analyze a complex fileless cyberattack by Storm-2603 involving ToolShell exploitation and subsequent runtime subversion, and discuss how to detect such intrusions.",
+"published": "2026-11-05T10:00:11+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
 },
 {
 "id": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
@@ -27408,38 +28008,6 @@
 "summary": "Introduction M3DB is a distributed time-series database built on a sharded architecture. Data is divided into shards, and each shard is replicated across multiple nodes (determined by the replica factor, or RF). A placement algorithm determines which nodes own which shards and…",
 "published": "2026-08-31T16:00:00+00:00",
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
-},
-{
-"id": "https://notesontheweekahead.podbean.com/e/notwa-083126/",
-"source": "JP Morgan Chase",
-"title": "Labor Market Mysteries",
-"summary": "In a generally upbeat Jackson Hole speech on Friday, Fed Chairman Kevin Warsh asserted that “labor markets are consistent with full employment”. Given that the current unemployment rate, at 4.1%, is the lowest it’s been in 18 months and is also lower than it has been 88% of the…",
-"published": "2026-08-31T13:28:59+00:00",
-"first_seen": "2026-12-22T12:56:09.585441+00:00"
-},
-{
-"id": "https://developers.zoom.us/blog/rtms-on-aws",
-"source": "Zoom",
-"title": "RTMS on AWS: Capture Participant Photos in Real Time",
-"summary": "Tags: guide, getting started | Whether it's compliance, participant ID or human verification capturing participant images to AWS has never been easier",
-"published": "2026-08-31T06:00:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://blog.codinghorror.com/you-cant-vibe-code-love/",
-"source": "Coding Horror (Jeff Atwood)",
-"title": "You Can't \"Vibe Code\" Love",
-"summary": "About a year ago, I was offered a presentation slot at the WeAreDevelopers World Congress in Berlin. I rarely take speaking engagements, especially international ones, but this one arrived at just the right time, the right place, and with the right person – I said yes, on the…",
-"published": "2026-08-31T04:35:57+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://addyosmani.com/blog/agentic-skill-decay/",
-"source": "Addy Osmani",
-"title": "Agentic Skill Decay",
-"summary": "Agents can finish the task without teaching you anything. Building expertise now has to be deliberate.",
-"published": "2026-08-31T00:00:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
 }
 ]
 }
