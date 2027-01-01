@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-31T13:23:07.262057+00:00",
+"generated": "2027-01-01T13:54:08.920484+00:00",
 "sources": [
 {
 "name": "Anthropic Engineering",
@@ -10,12 +10,12 @@
 "count": 30
 },
 {
-"name": "Amazon India",
-"url": "https://www.aboutamazon.in/amazon-india-tech-blog",
+"name": "Anthropic Research",
+"url": "https://www.anthropic.com/research",
 "ok": true,
 "method": "cached",
-"feed": "https://www.aboutamazon.in/rss/feed.rss",
-"count": 10
+"feed": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
+"count": 30
 },
 {
 "name": "Atlan",
@@ -42,11 +42,35 @@
 "count": 5
 },
 {
-"name": "Airtable",
-"url": "https://medium.com/airtable-eng",
+"name": "Amazon India",
+"url": "https://www.aboutamazon.in/amazon-india-tech-blog",
 "ok": true,
 "method": "cached",
-"feed": "https://medium.com/feed/airtable-eng",
+"feed": "https://www.aboutamazon.in/rss/feed.rss",
+"count": 10
+},
+{
+"name": "Auth0",
+"url": "https://auth0.com/blog/",
+"ok": true,
+"method": "cached",
+"feed": "https://auth0.com/blog/rss.xml",
+"count": 10
+},
+{
+"name": "AWS",
+"url": "https://aws.amazon.com/blogs",
+"ok": true,
+"method": "cached",
+"feed": "https://aws.amazon.com/blogs/aws/feed/",
+"count": 20
+},
+{
+"name": "Acast",
+"url": "https://medium.com/acast-tech",
+"ok": true,
+"method": "cached",
+"feed": "https://medium.com/feed/acast-tech",
 "count": 10
 },
 {
@@ -58,44 +82,12 @@
 "count": 25
 },
 {
-"name": "Auth0",
-"url": "https://auth0.com/blog/",
-"ok": true,
-"method": "cached",
-"feed": "https://auth0.com/blog/rss.xml",
-"count": 10
-},
-{
-"name": "Anthropic Research",
-"url": "https://www.anthropic.com/research",
-"ok": true,
-"method": "cached",
-"feed": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
-"count": 30
-},
-{
 "name": "Adobe",
 "url": "https://blog.developer.adobe.com/",
 "ok": true,
 "method": "cached",
 "feed": "https://blog.developer.adobe.com/rss.xml",
 "count": 30
-},
-{
-"name": "AWS",
-"url": "https://aws.amazon.com/blogs",
-"ok": true,
-"method": "cached",
-"feed": "https://aws.amazon.com/blogs/aws/feed/",
-"count": 20
-},
-{
-"name": "Acko",
-"url": "https://ackology.acko.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://ackology.acko.com/feed",
-"count": 6
 },
 {
 "name": "Canva",
@@ -106,81 +98,11 @@
 "count": 10
 },
 {
-"name": "Confluent",
-"url": "https://www.confluent.io/blog/",
-"ok": true,
-"method": "cached",
-"feed": "https://www.confluent.io/rss.xml",
-"count": 10
-},
-{
-"name": "AWS Architecture",
-"url": "https://aws.amazon.com/blogs/architecture/",
-"ok": true,
-"method": "cached",
-"feed": "https://aws.amazon.com/blogs/architecture/feed/",
-"count": 20
-},
-{
-"name": "apna",
-"url": "https://medium.com/apna-technology-blog",
-"ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/apna-technology-blog",
-"count": 6
-},
-{
 "name": "Airbnb",
 "url": "https://medium.com/airbnb-engineering",
 "ok": true,
 "method": "cached",
 "feed": "https://medium.com/feed/airbnb-engineering",
-"count": 10
-},
-{
-"name": "BharatPe",
-"url": "https://engineering.bharatpe.com/",
-"ok": false,
-"error": "no feed (200x6, ConnectionErrorx2); scrape: HTTPSConnectionPool(host='engineering.bharatpe.com', port=443): Max retries exceeded with ; feed service: feed service has no feed for this site (tried 5)"
-},
-{
-"name": "Cursor",
-"url": "https://cursor.com/blog",
-"ok": true,
-"method": "cached",
-"feed": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cursor.xml",
-"count": 30
-},
-{
-"name": "Chrome Developers",
-"url": "https://developer.chrome.com/blog",
-"ok": true,
-"method": "cached",
-"feed": "https://developer.chrome.com/blog/feed.xml",
-"count": 10
-},
-{
-"name": "Bumble",
-"url": "https://medium.com/bumble-tech",
-"ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/bumble-tech",
-"count": 10
-},
-{
-"name": "Bigbasket",
-"url": "https://tech.bigbasket.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://tech.bigbasket.com/feed",
-"count": 10
-},
-{
-"name": "Acast",
-"url": "https://medium.com/acast-tech",
-"ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/acast-tech",
 "count": 10
 },
 {
@@ -192,83 +114,67 @@
 "count": 15
 },
 {
-"name": "Cred",
-"url": "https://engineering.cred.club/",
+"name": "Bumble",
+"url": "https://medium.com/bumble-tech",
 "ok": true,
 "method": "cached",
-"feed": "https://engineering.cred.club/feed",
+"feed": "https://medium.com/feed/bumble-tech",
 "count": 10
 },
 {
-"name": "AT&T Israel",
-"url": "https://medium.com/att-israel",
+"name": "Confluent",
+"url": "https://www.confluent.io/blog/",
 "ok": true,
 "method": "cached",
-"feed": "https://medium.com/feed/att-israel",
+"feed": "https://www.confluent.io/rss.xml",
 "count": 10
 },
 {
-"name": "Cars24",
-"url": "https://medium.com/cars24",
+"name": "Airtable",
+"url": "https://medium.com/airtable-eng",
 "ok": true,
 "method": "cached",
-"feed": "https://medium.com/feed/cars24",
+"feed": "https://medium.com/feed/airtable-eng",
 "count": 10
 },
 {
-"name": "Ather Energy",
-"url": "https://blog.atherenergy.com/",
-"ok": true,
-"method": "feed-service",
-"feed": "feed/https://blog.atherenergy.com/feed",
-"count": 30
-},
-{
-"name": "Dream11",
-"url": "https://tech.dream11.in/blog",
+"name": "Acko",
+"url": "https://ackology.acko.com/",
 "ok": true,
 "method": "cached",
-"feed": "https://tech.dream11.in/index.xml",
-"count": 30
+"feed": "https://ackology.acko.com/feed",
+"count": 6
 },
 {
-"name": "Blackbuck",
-"url": "https://eng.blackbuck.com/",
+"name": "apna",
+"url": "https://medium.com/apna-technology-blog",
 "ok": true,
 "method": "cached",
-"feed": "https://eng.blackbuck.com/rss/",
-"count": 15
+"feed": "https://medium.com/feed/apna-technology-blog",
+"count": 6
 },
 {
-"name": "Cohere",
-"url": "https://cohere.com/blog",
+"name": "Chrome Developers",
+"url": "https://developer.chrome.com/blog",
 "ok": true,
 "method": "cached",
-"feed": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml",
-"count": 30
-},
-{
-"name": "Chargebee",
-"url": "https://www.chargebee.com/blog/",
-"ok": true,
-"method": "cached",
-"feed": "https://www.chargebee.com/blog/feed/",
+"feed": "https://developer.chrome.com/blog/feed.xml",
 "count": 10
 },
 {
-"name": "Databricks",
-"url": "https://www.databricks.com/blog/category/engineering",
+"name": "AWS Architecture",
+"url": "https://aws.amazon.com/blogs/architecture/",
 "ok": true,
 "method": "cached",
-"feed": "https://www.databricks.com/blog/category/engineering/feed.xml",
+"feed": "https://aws.amazon.com/blogs/architecture/feed/",
 "count": 20
 },
 {
-"name": "Datadog",
-"url": "https://www.datadoghq.com/blog/engineering/",
+"name": "Cursor",
+"url": "https://cursor.com/blog",
 "ok": true,
 "method": "cached",
-"feed": "https://www.datadoghq.com/blog/engineering/index.xml",
+"feed": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cursor.xml",
 "count": 30
 },
 {
@@ -280,35 +186,89 @@
 "count": 20
 },
 {
-"name": "CleverTap",
-"url": "https://clevertap.com/blog/",
-"ok": true,
-"method": "cached",
-"feed": "https://clevertap.com/blog/feed",
-"count": 12
+"name": "BharatPe",
+"url": "https://engineering.bharatpe.com/",
+"ok": false,
+"error": "no feed (200x6, ConnectionErrorx2); scrape: HTTPSConnectionPool(host='engineering.bharatpe.com', port=443): Max retries exceeded with ; feed service: feed service has no feed for this site (tried 5)"
 },
 {
-"name": "Disney",
-"url": "https://medium.com/disney-streaming",
+"name": "Bigbasket",
+"url": "https://tech.bigbasket.com/",
 "ok": true,
 "method": "cached",
-"feed": "https://medium.com/feed/disney-streaming",
+"feed": "https://tech.bigbasket.com/feed",
 "count": 10
 },
 {
-"name": "Deliveroo",
-"url": "https://deliveroo.engineering/",
+"name": "AT&T Israel",
+"url": "https://medium.com/att-israel",
 "ok": true,
 "method": "cached",
-"feed": "https://deliveroo.engineering/feed.xml",
+"feed": "https://medium.com/feed/att-israel",
 "count": 10
 },
 {
-"name": "Dropbox",
-"url": "https://dropbox.tech/",
+"name": "Cred",
+"url": "https://engineering.cred.club/",
 "ok": true,
 "method": "cached",
-"feed": "https://dropbox.tech/feed",
+"feed": "https://engineering.cred.club/feed",
+"count": 10
+},
+{
+"name": "Databricks",
+"url": "https://www.databricks.com/blog/category/engineering",
+"ok": true,
+"method": "cached",
+"feed": "https://www.databricks.com/blog/category/engineering/feed.xml",
+"count": 20
+},
+{
+"name": "Blackbuck",
+"url": "https://eng.blackbuck.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://eng.blackbuck.com/rss/",
+"count": 15
+},
+{
+"name": "Cars24",
+"url": "https://medium.com/cars24",
+"ok": true,
+"method": "cached",
+"feed": "https://medium.com/feed/cars24",
+"count": 10
+},
+{
+"name": "Cohere",
+"url": "https://cohere.com/blog",
+"ok": true,
+"method": "cached",
+"feed": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml",
+"count": 30
+},
+{
+"name": "Datadog",
+"url": "https://www.datadoghq.com/blog/engineering/",
+"ok": true,
+"method": "cached",
+"feed": "https://www.datadoghq.com/blog/engineering/index.xml",
+"count": 30
+},
+{
+"name": "Dream11",
+"url": "https://tech.dream11.in/blog",
+"ok": true,
+"method": "cached",
+"feed": "https://tech.dream11.in/index.xml",
+"count": 30
+},
+{
+"name": "Chargebee",
+"url": "https://www.chargebee.com/blog/",
+"ok": true,
+"method": "cached",
+"feed": "https://www.chargebee.com/blog/feed/",
 "count": 10
 },
 {
@@ -320,6 +280,54 @@
 "count": 15
 },
 {
+"name": "Deliveroo",
+"url": "https://deliveroo.engineering/",
+"ok": true,
+"method": "cached",
+"feed": "https://deliveroo.engineering/feed.xml",
+"count": 10
+},
+{
+"name": "Disney",
+"url": "https://medium.com/disney-streaming",
+"ok": true,
+"method": "cached",
+"feed": "https://medium.com/feed/disney-streaming",
+"count": 10
+},
+{
+"name": "Ather Energy",
+"url": "https://blog.atherenergy.com/",
+"ok": true,
+"method": "feed-service",
+"feed": "feed/https://blog.atherenergy.com/feed",
+"count": 30
+},
+{
+"name": "CleverTap",
+"url": "https://clevertap.com/blog/",
+"ok": true,
+"method": "cached",
+"feed": "https://clevertap.com/blog/feed",
+"count": 12
+},
+{
+"name": "Dropbox",
+"url": "https://dropbox.tech/",
+"ok": true,
+"method": "cached",
+"feed": "https://dropbox.tech/feed",
+"count": 10
+},
+{
+"name": "DeepMind",
+"url": "https://deepmind.google/discover/blog/",
+"ok": true,
+"method": "cached",
+"feed": "https://deepmind.google/blog/rss.xml",
+"count": 30
+},
+{
 "name": "Ebay",
 "url": "https://innovation.ebayinc.com/tech/",
 "ok": true,
@@ -328,11 +336,11 @@
 "count": 30
 },
 {
-"name": "DeepMind",
-"url": "https://deepmind.google/discover/blog/",
+"name": "Elastic",
+"url": "https://www.elastic.co/blog",
 "ok": true,
 "method": "cached",
-"feed": "https://deepmind.google/blog/rss.xml",
+"feed": "https://www.elastic.co/blog/feed",
 "count": 30
 },
 {
@@ -344,36 +352,12 @@
 "count": 10
 },
 {
-"name": "Elastic",
-"url": "https://www.elastic.co/blog",
-"ok": true,
-"method": "cached",
-"feed": "https://www.elastic.co/blog/feed",
-"count": 30
-},
-{
 "name": "Berkeley AI Research (BAIR)",
 "url": "https://bair.berkeley.edu/blog/",
 "ok": true,
 "method": "cached",
 "feed": "https://bair.berkeley.edu/blog/feed.xml",
 "count": 10
-},
-{
-"name": "Apple Security",
-"url": "https://security.apple.com/blog/",
-"ok": true,
-"method": "feed-service",
-"feed": "feed/https://security.apple.com/blog/feed.rss",
-"count": 14
-},
-{
-"name": "Cisco Talos",
-"url": "https://blog.talosintelligence.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://blog.talosintelligence.com/rss/",
-"count": 15
 },
 {
 "name": "Dulingo",
@@ -384,22 +368,6 @@
 "count": 15
 },
 {
-"name": "Fastly",
-"url": "https://www.fastly.com/blog",
-"ok": true,
-"method": "cached",
-"feed": "https://www.fastly.com/blog_rss.xml",
-"count": 25
-},
-{
-"name": "Expedia",
-"url": "https://medium.com/expedia-group-tech",
-"ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/expedia-group-tech",
-"count": 10
-},
-{
 "name": "ClickHouse",
 "url": "https://clickhouse.com/blog",
 "ok": true,
@@ -408,19 +376,19 @@
 "count": 30
 },
 {
-"name": "Coinbase",
-"url": "https://www.coinbase.com/blog/landing/engineering",
-"ok": true,
-"method": "feed-service",
-"feed": "feed/https://status.coinbase.com/history.rss",
-"count": 30
-},
-{
-"name": "Flickr",
-"url": "https://code.flickr.net/",
+"name": "Cisco Talos",
+"url": "https://blog.talosintelligence.com/",
 "ok": true,
 "method": "cached",
-"feed": "https://code.flickr.net/feed/",
+"feed": "https://blog.talosintelligence.com/rss/",
+"count": 15
+},
+{
+"name": "Expedia",
+"url": "https://medium.com/expedia-group-tech",
+"ok": true,
+"method": "cached",
+"feed": "https://medium.com/feed/expedia-group-tech",
 "count": 10
 },
 {
@@ -432,12 +400,12 @@
 "count": 10
 },
 {
-"name": "Facebook",
-"url": "https://engineering.fb.com/",
+"name": "Fastly",
+"url": "https://www.fastly.com/blog",
 "ok": true,
 "method": "cached",
-"feed": "https://engineering.fb.com/feed/",
-"count": 9
+"feed": "https://www.fastly.com/blog_rss.xml",
+"count": 25
 },
 {
 "name": "Flipkart",
@@ -448,27 +416,43 @@
 "count": 10
 },
 {
+"name": "Facebook",
+"url": "https://engineering.fb.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://engineering.fb.com/feed/",
+"count": 9
+},
+{
+"name": "Flickr",
+"url": "https://code.flickr.net/",
+"ok": true,
+"method": "cached",
+"feed": "https://code.flickr.net/feed/",
+"count": 10
+},
+{
+"name": "Etsy",
+"url": "https://www.etsy.com/codeascraft",
+"ok": true,
+"method": "cached",
+"feed": "https://www.etsy.com/codeascraft/rss",
+"count": 20
+},
+{
+"name": "Coinbase",
+"url": "https://www.coinbase.com/blog/landing/engineering",
+"ok": true,
+"method": "feed-service",
+"feed": "feed/https://status.coinbase.com/history.rss",
+"count": 30
+},
+{
 "name": "Groww",
 "url": "https://tech.groww.in/",
 "ok": true,
 "method": "cached",
 "feed": "https://tech.groww.in/feed",
-"count": 10
-},
-{
-"name": "Glance",
-"url": "https://engg.glance.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://engg.glance.com/feed",
-"count": 10
-},
-{
-"name": "GitHub",
-"url": "https://github.blog/engineering/",
-"ok": true,
-"method": "cached",
-"feed": "https://blog.github.com/feed/",
 "count": 10
 },
 {
@@ -480,32 +464,12 @@
 "count": 10
 },
 {
-"name": "Dunzo",
-"url": "https://medium.com/dunzo-tech",
-"ok": false,
-"error": "no feed (403x10, 200x2, 404x1, not-a-feedx1); scrape: 403 Client Error: Forbidden for url: https://medium.com/dunzo-tech; feed service: feed service has no feed for this site (tried 1)"
-},
-{
-"name": "Etsy",
-"url": "https://www.etsy.com/codeascraft",
+"name": "Apple Security",
+"url": "https://security.apple.com/blog/",
 "ok": true,
-"method": "cached",
-"feed": "https://www.etsy.com/codeascraft/rss",
-"count": 20
-},
-{
-"name": "Grab",
-"url": "https://engineering.grab.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://engineering.grab.com/feed.xml",
-"count": 10
-},
-{
-"name": "Delivery Hero",
-"url": "https://tech.deliveryhero.com/",
-"ok": false,
-"error": "no feed (403x11, 200x6); scrape: 403 Client Error: Forbidden for url: https://tech.deliveryhero.com/; feed service: feed service has no feed for this site (tried 5)"
+"method": "feed-service",
+"feed": "feed/https://security.apple.com/blog/feed.rss",
+"count": 14
 },
 {
 "name": "Google Research",
@@ -516,19 +480,35 @@
 "count": 30
 },
 {
+"name": "Glance",
+"url": "https://engg.glance.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://engg.glance.com/feed",
+"count": 10
+},
+{
+"name": "Grab",
+"url": "https://engineering.grab.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://engineering.grab.com/feed.xml",
+"count": 10
+},
+{
+"name": "GitHub",
+"url": "https://github.blog/engineering/",
+"ok": true,
+"method": "cached",
+"feed": "https://blog.github.com/feed/",
+"count": 10
+},
+{
 "name": "GitHub",
 "url": "https://githubengineering.com/",
 "ok": true,
 "method": "cached",
 "feed": "https://github.blog/engineering.atom",
-"count": 10
-},
-{
-"name": "Grafana",
-"url": "https://grafana.com/blog/",
-"ok": true,
-"method": "cached",
-"feed": "https://grafana.com/blog/index.xml",
 "count": 10
 },
 {
@@ -540,11 +520,23 @@
 "count": 10
 },
 {
+"name": "Delivery Hero",
+"url": "https://tech.deliveryhero.com/",
+"ok": false,
+"error": "no feed (403x11, 200x6); scrape: 403 Client Error: Forbidden for url: https://tech.deliveryhero.com/; feed service: feed service has no feed for this site (tried 5)"
+},
+{
 "name": "Cult Fit",
 "url": "https://blog.cult.fit/category/engineering",
 "ok": true,
 "method": "scraped",
 "count": 11
+},
+{
+"name": "Dunzo",
+"url": "https://medium.com/dunzo-tech",
+"ok": false,
+"error": "no feed (403x10, 200x2, 404x1, not-a-feedx1); scrape: 403 Client Error: Forbidden for url: https://medium.com/dunzo-tech; feed service: feed service has no feed for this site (tried 1)"
 },
 {
 "name": "Gusto",
@@ -555,12 +547,12 @@
 "count": 10
 },
 {
-"name": "Google Developers",
-"url": "https://developers.googleblog.com/",
+"name": "Grafana",
+"url": "https://grafana.com/blog/",
 "ok": true,
 "method": "cached",
-"feed": "https://developers.googleblog.com/feed",
-"count": 20
+"feed": "https://grafana.com/blog/index.xml",
+"count": 10
 },
 {
 "name": "Fly.io",
@@ -571,20 +563,20 @@
 "count": 30
 },
 {
-"name": "Hubspot",
-"url": "https://product.hubspot.com/blog/topic/engineering",
+"name": "Google Developers",
+"url": "https://developers.googleblog.com/",
 "ok": true,
 "method": "cached",
-"feed": "https://hubspot.engineering/rss.xml",
-"count": 30
+"feed": "https://developers.googleblog.com/feed",
+"count": 20
 },
 {
-"name": "Eventbrite",
-"url": "https://www.eventbrite.com/engineering/",
+"name": "Hulu",
+"url": "https://medium.com/hulu-tech-blog",
 "ok": true,
-"method": "feed-service",
-"feed": "feed/https://feedproxy.feedly.com/edc2c6ed-c7b9-459d-8170-68cec725b0bd",
-"count": 30
+"method": "cached",
+"feed": "https://medium.com/feed/hulu-tech-blog",
+"count": 10
 },
 {
 "name": "Hotstar",
@@ -595,19 +587,19 @@
 "count": 10
 },
 {
+"name": "Hubspot",
+"url": "https://product.hubspot.com/blog/topic/engineering",
+"ok": true,
+"method": "cached",
+"feed": "https://hubspot.engineering/rss.xml",
+"count": 30
+},
+{
 "name": "Google Project Zero",
 "url": "https://googleprojectzero.blogspot.com/",
 "ok": true,
 "method": "cached",
 "feed": "https://projectzero.google/feed.xml",
-"count": 10
-},
-{
-"name": "Hulu",
-"url": "https://medium.com/hulu-tech-blog",
-"ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/hulu-tech-blog",
 "count": 10
 },
 {
@@ -627,20 +619,20 @@
 "count": 20
 },
 {
+"name": "Eventbrite",
+"url": "https://www.eventbrite.com/engineering/",
+"ok": true,
+"method": "feed-service",
+"feed": "feed/https://feedproxy.feedly.com/edc2c6ed-c7b9-459d-8170-68cec725b0bd",
+"count": 30
+},
+{
 "name": "Google Security Blog",
 "url": "https://security.googleblog.com/",
 "ok": true,
 "method": "cached",
 "feed": "https://security.googleblog.com/rss.xml",
 "count": 25
-},
-{
-"name": "Intuit",
-"url": "https://medium.com/intuit-engineering",
-"ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/intuit-engineering",
-"count": 10
 },
 {
 "name": "Indeed",
@@ -659,12 +651,20 @@
 "count": 10
 },
 {
-"name": "Jane Street",
-"url": "https://blog.janestreet.com/",
+"name": "CrowdStrike",
+"url": "https://www.crowdstrike.com/en-us/blog/",
 "ok": true,
 "method": "cached",
-"feed": "https://blog.janestreet.com/feed.xml",
-"count": 30
+"feed": "https://www.crowdstrike.com/en-us/blog/feed",
+"count": 10
+},
+{
+"name": "Intuit",
+"url": "https://medium.com/intuit-engineering",
+"ok": true,
+"method": "cached",
+"feed": "https://medium.com/feed/intuit-engineering",
+"count": 10
 },
 {
 "name": "Instagram",
@@ -675,11 +675,27 @@
 "count": 9
 },
 {
-"name": "CrowdStrike",
-"url": "https://www.crowdstrike.com/en-us/blog/",
+"name": "Jane Street",
+"url": "https://blog.janestreet.com/",
 "ok": true,
 "method": "cached",
-"feed": "https://www.crowdstrike.com/en-us/blog/feed",
+"feed": "https://blog.janestreet.com/feed.xml",
+"count": 30
+},
+{
+"name": "JetBrains",
+"url": "https://blog.jetbrains.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://blog.jetbrains.com/feed/",
+"count": 12
+},
+{
+"name": "Khan Academy",
+"url": "https://blog.khanacademy.org/engineering/",
+"ok": true,
+"method": "cached",
+"feed": "https://blog.khanacademy.org/engineering/feed",
 "count": 10
 },
 {
@@ -691,12 +707,20 @@
 "count": 30
 },
 {
-"name": "JetBrains",
-"url": "https://blog.jetbrains.com/",
+"name": "Cloudera",
+"url": "https://blog.cloudera.com/",
+"ok": true,
+"method": "feed-service",
+"feed": "feed/https://blog.cloudera.com/feed/",
+"count": 30
+},
+{
+"name": "Klarna",
+"url": "https://engineering.klarna.com/",
 "ok": true,
 "method": "cached",
-"feed": "https://blog.jetbrains.com/feed/",
-"count": 12
+"feed": "https://engineering.klarna.com/feed",
+"count": 10
 },
 {
 "name": "ByteDance",
@@ -711,94 +735,11 @@
 "error": "no feed (200x18, not-a-feedx9); scrape: fewer than 2 dated posts found (2 links, 1 pages read, 1 without a date); feed service: feed service has no feed for this site (tried 5)"
 },
 {
-"name": "Khan Academy",
-"url": "https://blog.khanacademy.org/engineering/",
-"ok": true,
-"method": "cached",
-"feed": "https://blog.khanacademy.org/engineering/feed",
-"count": 10
-},
-{
-"name": "Klarna",
-"url": "https://engineering.klarna.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://engineering.klarna.com/feed",
-"count": 10
-},
-{
-"name": "Cloudera",
-"url": "https://blog.cloudera.com/",
-"ok": true,
-"method": "feed-service",
-"feed": "feed/https://blog.cloudera.com/feed/",
-"count": 30
-},
-{
-"name": "Licious",
-"url": "https://tech.licious.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://tech.licious.com/feed",
-"count": 10
-},
-{
 "name": "Heroku",
 "url": "https://blog.heroku.com/engineering",
 "ok": true,
 "method": "cached",
 "feed": "https://www.heroku.com/feed/",
-"count": 30
-},
-{
-"name": "Cerebras",
-"url": "https://www.cerebras.ai/blog",
-"ok": true,
-"method": "scraped",
-"count": 14
-},
-{
-"name": "Lyft",
-"url": "https://eng.lyft.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://eng.lyft.com/feed",
-"count": 10
-},
-{
-"name": "Getyourguide",
-"url": "https://www.getyourguide.careers/category/data-science",
-"ok": false,
-"error": "no feed (404x11, 200x6); scrape: 404 Client Error: Not Found for url: https://www.getyourguide.careers/category/data-scienc; feed service: feed service has no feed for this site (tried 5)"
-},
-{
-"name": "Inmobi",
-"url": "https://technology.inmobi.com/",
-"ok": false,
-"error": "no feed (403x11, 200x6); scrape: 403 Client Error: Forbidden for url: https://engg.inmobi.com/; feed service: feed service has no feed for this site (tried 5)"
-},
-{
-"name": "JP Morgan Chase",
-"url": "https://www.jpmorgan.com/technology/technology-blog",
-"ok": true,
-"method": "feed-service",
-"feed": "feed/http://feeds.feedburner.com/jpmorganinsights",
-"count": 30
-},
-{
-"name": "Mobikwik",
-"url": "https://blogs.mobikwik.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://blogs.mobikwik.com/feed",
-"count": 5
-},
-{
-"name": "LangChain",
-"url": "https://blog.langchain.dev/",
-"ok": true,
-"method": "cached",
-"feed": "https://blog.langchain.dev/rss.xml",
 "count": 30
 },
 {
@@ -810,10 +751,69 @@
 "count": 30
 },
 {
+"name": "Getyourguide",
+"url": "https://www.getyourguide.careers/category/data-science",
+"ok": false,
+"error": "no feed (404x11, 200x6); scrape: 404 Client Error: Not Found for url: https://www.getyourguide.careers/category/data-scienc; feed service: feed service has no feed for this site (tried 5)"
+},
+{
+"name": "Lyft",
+"url": "https://eng.lyft.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://eng.lyft.com/feed",
+"count": 10
+},
+{
+"name": "Licious",
+"url": "https://tech.licious.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://tech.licious.com/feed",
+"count": 10
+},
+{
+"name": "LangChain",
+"url": "https://blog.langchain.dev/",
+"ok": true,
+"method": "cached",
+"feed": "https://blog.langchain.dev/rss.xml",
+"count": 30
+},
+{
+"name": "Doyensec",
+"url": "https://blog.doyensec.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://blog.doyensec.com/atom.xml",
+"count": 30
+},
+{
+"name": "Mobikwik",
+"url": "https://blogs.mobikwik.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://blogs.mobikwik.com/feed",
+"count": 5
+},
+{
+"name": "Cerebras",
+"url": "https://www.cerebras.ai/blog",
+"ok": true,
+"method": "scraped",
+"count": 14
+},
+{
 "name": "MPL",
 "url": "https://techatmpl.com/",
 "ok": false,
 "error": "no feed (200x6, ConnectionErrorx2); scrape: HTTPSConnectionPool(host='techatmpl.com', port=443): Max retries exceeded with url: / (Cau; feed service: feed service has no feed for this site (tried 5)"
+},
+{
+"name": "Inmobi",
+"url": "https://technology.inmobi.com/",
+"ok": false,
+"error": "no feed (403x11, 200x6); scrape: 403 Client Error: Forbidden for url: https://engg.inmobi.com/; feed service: feed service has no feed for this site (tried 5)"
 },
 {
 "name": "Mindtickle",
@@ -832,11 +832,19 @@
 "count": 10
 },
 {
-"name": "Doyensec",
-"url": "https://blog.doyensec.com/",
+"name": "Microsoft Azure",
+"url": "https://azure.microsoft.com/en-us/blog/",
 "ok": true,
 "method": "cached",
-"feed": "https://blog.doyensec.com/atom.xml",
+"feed": "https://azure.microsoft.com/en-us/blog/feed/",
+"count": 10
+},
+{
+"name": "Kubernetes",
+"url": "https://kubernetes.io/blog/",
+"ok": true,
+"method": "cached",
+"feed": "https://kubernetes.io/feed.xml",
 "count": 30
 },
 {
@@ -844,14 +852,6 @@
 "url": "https://blog.lenskart.com/lenskart-product/home",
 "ok": false,
 "error": "no feed (403x11, 200x6); scrape: 403 Client Error: Forbidden for url: https://blog.lenskart.com/lenskart-product/home; feed service: feed service has no feed for this site (tried 5)"
-},
-{
-"name": "Microsoft Azure",
-"url": "https://azure.microsoft.com/en-us/blog/",
-"ok": true,
-"method": "cached",
-"feed": "https://azure.microsoft.com/en-us/blog/feed/",
-"count": 10
 },
 {
 "name": "Mercado Libre",
@@ -862,12 +862,20 @@
 "count": 10
 },
 {
-"name": "Kubernetes",
-"url": "https://kubernetes.io/blog/",
+"name": "LlamaIndex",
+"url": "https://www.llamaindex.ai/blog",
+"ok": true,
+"method": "feed-service",
+"feed": "feed/https://www.llamaindex.ai/blog/feed",
+"count": 30
+},
+{
+"name": "Myntra",
+"url": "https://medium.com/myntra-engineering",
 "ok": true,
 "method": "cached",
-"feed": "https://kubernetes.io/feed.xml",
-"count": 30
+"feed": "https://medium.com/feed/myntra-engineering",
+"count": 10
 },
 {
 "name": "Monzo",
@@ -886,65 +894,12 @@
 "count": 30
 },
 {
-"name": "Modal",
-"url": "https://modal.com/blog",
-"ok": true,
-"method": "cached",
-"feed": "https://modal.com/blog/atom.xml",
-"count": 30
-},
-{
 "name": "Miro",
 "url": "https://medium.com/miro-engineering",
 "ok": true,
 "method": "cached",
 "feed": "https://medium.com/feed/miro-engineering",
 "count": 10
-},
-{
-"name": "CockroachDB",
-"url": "https://www.cockroachlabs.com/blog/",
-"ok": true,
-"method": "scraped",
-"count": 10
-},
-{
-"name": "MakeMyTrip",
-"url": "https://tech.makemytrip.com/",
-"ok": false,
-"error": "no feed (200x6, ConnectionErrorx3); scrape: HTTPSConnectionPool(host='tech.makemytrip.com', port=443): Max retries exceeded with url: ; feed service: feed service has no feed for this site (tried 5)"
-},
-{
-"name": "Myntra",
-"url": "https://medium.com/myntra-engineering",
-"ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/myntra-engineering",
-"count": 10
-},
-{
-"name": "Mistral AI",
-"url": "https://mistral.ai/news/",
-"ok": true,
-"method": "cached",
-"feed": "https://mistral.ai/news/rss",
-"count": 30
-},
-{
-"name": "LlamaIndex",
-"url": "https://www.llamaindex.ai/blog",
-"ok": true,
-"method": "feed-service",
-"feed": "feed/https://www.llamaindex.ai/blog/feed",
-"count": 30
-},
-{
-"name": "Mozilla Hacks",
-"url": "https://hacks.mozilla.org/",
-"ok": true,
-"method": "cached",
-"feed": "https://hacks.mozilla.org/feed/",
-"count": 20
 },
 {
 "name": "LinkedIn",
@@ -955,12 +910,65 @@
 "count": 30
 },
 {
+"name": "JP Morgan Chase",
+"url": "https://www.jpmorgan.com/technology/technology-blog",
+"ok": true,
+"method": "feed-service",
+"feed": "feed/http://feeds.feedburner.com/jpmorganinsightsvideo",
+"count": 30
+},
+{
+"name": "Modal",
+"url": "https://modal.com/blog",
+"ok": true,
+"method": "cached",
+"feed": "https://modal.com/blog/atom.xml",
+"count": 30
+},
+{
+"name": "Mistral AI",
+"url": "https://mistral.ai/news/",
+"ok": true,
+"method": "cached",
+"feed": "https://mistral.ai/news/rss",
+"count": 30
+},
+{
+"name": "CockroachDB",
+"url": "https://www.cockroachlabs.com/blog/",
+"ok": true,
+"method": "scraped",
+"count": 10
+},
+{
+"name": "Doordash",
+"url": "https://careersatdoordash.com/career-areas/engineering/",
+"ok": true,
+"method": "feed-service",
+"feed": "feed/https://careersatdoordash.com/feed/",
+"count": 30
+},
+{
 "name": "Nobroker",
 "url": "https://medium.com/nobroker-engineering",
 "ok": true,
 "method": "cached",
 "feed": "https://medium.com/feed/nobroker-engineering",
 "count": 10
+},
+{
+"name": "Mozilla Hacks",
+"url": "https://hacks.mozilla.org/",
+"ok": true,
+"method": "cached",
+"feed": "https://hacks.mozilla.org/feed/",
+"count": 20
+},
+{
+"name": "MakeMyTrip",
+"url": "https://tech.makemytrip.com/",
+"ok": false,
+"error": "no feed (200x6, ConnectionErrorx3); scrape: HTTPSConnectionPool(host='tech.makemytrip.com', port=443): Max retries exceeded with url: ; feed service: feed service has no feed for this site (tried 5)"
 },
 {
 "name": "Netflix",
@@ -977,6 +985,14 @@
 "method": "cached",
 "feed": "https://engblog.nextdoor.com/feed",
 "count": 10
+},
+{
+"name": "Human",
+"url": "https://www.humansecurity.com/tech-engineering-blog/",
+"ok": true,
+"method": "feed-service",
+"feed": "feed/https://www.humansecurity.com/tech-engineering-blog/rss.xml",
+"count": 13
 },
 {
 "name": "NVIDIA",
@@ -1003,22 +1019,6 @@
 "count": 30
 },
 {
-"name": "Neon",
-"url": "https://neon.tech/blog",
-"ok": true,
-"method": "cached",
-"feed": "https://neon.com/blog/rss.xml",
-"count": 30
-},
-{
-"name": "Oyo",
-"url": "https://tech.oyorooms.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://tech.oyorooms.com/feed",
-"count": 10
-},
-{
 "name": "Microsoft Research",
 "url": "https://www.microsoft.com/en-us/research/blog/",
 "ok": true,
@@ -1027,19 +1027,11 @@
 "count": 10
 },
 {
-"name": "MongoDB",
-"url": "https://www.mongodb.com/blog",
+"name": "Neon",
+"url": "https://neon.tech/blog",
 "ok": true,
 "method": "cached",
-"feed": "https://www.mongodb.com/blog/rss",
-"count": 30
-},
-{
-"name": "Doordash",
-"url": "https://careersatdoordash.com/career-areas/engineering/",
-"ok": true,
-"method": "feed-service",
-"feed": "feed/https://careersatdoordash.com/feed/",
+"feed": "https://neon.com/blog/rss.xml",
 "count": 30
 },
 {
@@ -1051,12 +1043,12 @@
 "count": 30
 },
 {
-"name": "Kaspersky Securelist",
-"url": "https://securelist.com/",
+"name": "Oyo",
+"url": "https://tech.oyorooms.com/",
 "ok": true,
-"method": "feed-service",
-"feed": "feed/https://securelist.com/feed/",
-"count": 30
+"method": "cached",
+"feed": "https://tech.oyorooms.com/feed",
+"count": 10
 },
 {
 "name": "OLX",
@@ -1067,18 +1059,12 @@
 "count": 10
 },
 {
-"name": "Mixpanel",
-"url": "https://engineering.mixpanel.com/",
+"name": "MongoDB",
+"url": "https://www.mongodb.com/blog",
 "ok": true,
-"method": "feed-service",
-"feed": "feed/https://engineering.mixpanel.com/feed",
+"method": "cached",
+"feed": "https://www.mongodb.com/blog/rss",
 "count": 30
-},
-{
-"name": "Meesho",
-"url": "https://www.meesho.io/blog",
-"ok": false,
-"error": "no feed (200x11, 404x8, not-a-feedx1); scrape: fewer than 2 dated posts found (2 links, 2 pages read, 2 without a date); feed service: feed service has no feed for this site (tried 5)"
 },
 {
 "name": "Okta",
@@ -1089,19 +1075,20 @@
 "count": 20
 },
 {
-"name": "Airbyte",
-"url": "https://airbyte.com/blog",
+"name": "Mixpanel",
+"url": "https://engineering.mixpanel.com/",
 "ok": true,
-"method": "scraped",
-"count": 12
+"method": "feed-service",
+"feed": "feed/https://engineering.mixpanel.com/feed",
+"count": 30
 },
 {
-"name": "Physica Wallah",
-"url": "https://engineering-at-physics-wallah.medium.com/",
+"name": "Blinkit",
+"url": "https://blinkit.com/blog/category/all",
 "ok": true,
-"method": "cached",
-"feed": "https://engineering-at-physics-wallah.medium.com/feed",
-"count": 10
+"method": "feed-service",
+"feed": "feed/https://lambda.grofers.com/feed",
+"count": 30
 },
 {
 "name": "PhonePe",
@@ -1112,25 +1099,11 @@
 "count": 30
 },
 {
-"name": "NYT",
-"url": "https://open.nytimes.com/data/home",
-"ok": true,
-"method": "feed-service",
-"feed": "feed/http://open.blogs.nytimes.com/feed/",
-"count": 30
-},
-{
-"name": "Flow",
-"url": "https://flow.com/blog",
-"ok": false,
-"error": "no feed (200x29, 404x8, not-a-feedx1); scrape: fewer than 2 dated posts found (20 links, 20 pages read, 20 without a date); feed service: feed service has no feed for this site (tried 5)"
-},
-{
-"name": "Perfios",
-"url": "https://perfiostechblog.com/",
+"name": "Physica Wallah",
+"url": "https://engineering-at-physics-wallah.medium.com/",
 "ok": true,
 "method": "cached",
-"feed": "https://perfiostechblog.com/feed",
+"feed": "https://engineering-at-physics-wallah.medium.com/feed",
 "count": 10
 },
 {
@@ -1142,20 +1115,32 @@
 "count": 16
 },
 {
-"name": "PayPal",
-"url": "https://medium.com/paypal-tech",
+"name": "Perfios",
+"url": "https://perfiostechblog.com/",
 "ok": true,
 "method": "cached",
-"feed": "https://medium.com/feed/paypal-tech",
+"feed": "https://perfiostechblog.com/feed",
 "count": 10
 },
 {
-"name": "Blinkit",
-"url": "https://blinkit.com/blog/category/all",
+"name": "Flow",
+"url": "https://flow.com/blog",
+"ok": false,
+"error": "no feed (200x29, 404x8, not-a-feedx1); scrape: fewer than 2 dated posts found (20 links, 20 pages read, 20 without a date); feed service: feed service has no feed for this site (tried 5)"
+},
+{
+"name": "Kaspersky Securelist",
+"url": "https://securelist.com/",
 "ok": true,
 "method": "feed-service",
-"feed": "feed/https://lambda.grofers.com/feed",
+"feed": "feed/https://securelist.com/feed/",
 "count": 30
+},
+{
+"name": "Meesho",
+"url": "https://www.meesho.io/blog",
+"ok": false,
+"error": "no feed (200x11, 404x8, not-a-feedx1); scrape: fewer than 2 dated posts found (2 links, 2 pages read, 2 without a date); feed service: feed service has no feed for this site (tried 5)"
 },
 {
 "name": "Postman",
@@ -1166,11 +1151,35 @@
 "count": 12
 },
 {
+"name": "PayPal",
+"url": "https://medium.com/paypal-tech",
+"ok": true,
+"method": "cached",
+"feed": "https://medium.com/feed/paypal-tech",
+"count": 10
+},
+{
+"name": "OpenAI News",
+"url": "https://openai.com/news/",
+"ok": true,
+"method": "cached",
+"feed": "https://openai.com/news/rss.xml",
+"count": 30
+},
+{
 "name": "Palantir",
 "url": "https://blog.palantir.com/tech/home",
 "ok": true,
 "method": "cached",
 "feed": "https://blog.palantir.com/feed",
+"count": 10
+},
+{
+"name": "Pininterest",
+"url": "https://medium.com/@Pinterest_Engineering",
+"ok": true,
+"method": "cached",
+"feed": "https://medium.com/feed/@Pinterest_Engineering",
 "count": 10
 },
 {
@@ -1182,27 +1191,11 @@
 "count": 30
 },
 {
-"name": "Pininterest",
-"url": "https://medium.com/@Pinterest_Engineering",
-"ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/@Pinterest_Engineering",
-"count": 10
-},
-{
 "name": "Perplexity",
 "url": "https://www.perplexity.ai/hub",
 "ok": true,
 "method": "cached",
 "feed": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_perplexity_hub.xml",
-"count": 30
-},
-{
-"name": "OpenAI News",
-"url": "https://openai.com/news/",
-"ok": true,
-"method": "cached",
-"feed": "https://openai.com/news/rss.xml",
 "count": 30
 },
 {
@@ -1213,20 +1206,20 @@
 "count": 5
 },
 {
-"name": "Pinecone",
-"url": "https://www.pinecone.io/blog/",
-"ok": true,
-"method": "cached",
-"feed": "https://www.pinecone.io/blog/feed",
-"count": 30
-},
-{
 "name": "Rapido",
 "url": "https://medium.com/rapido-labs",
 "ok": true,
 "method": "cached",
 "feed": "https://medium.com/feed/rapido-labs",
 "count": 10
+},
+{
+"name": "NYT",
+"url": "https://open.nytimes.com/data/home",
+"ok": true,
+"method": "feed-service",
+"feed": "feed/http://open.blogs.nytimes.com/feed/",
+"count": 30
 },
 {
 "name": "PubNub",
@@ -1237,12 +1230,12 @@
 "count": 30
 },
 {
-"name": "Razorpay",
-"url": "https://engineering.razorpay.com/",
+"name": "Pinecone",
+"url": "https://www.pinecone.io/blog/",
 "ok": true,
 "method": "cached",
-"feed": "https://engineering.razorpay.com/feed",
-"count": 10
+"feed": "https://www.pinecone.io/blog/feed",
+"count": 30
 },
 {
 "name": "Red Hat",
@@ -1261,6 +1254,12 @@
 "count": 25
 },
 {
+"name": "LY Corporation",
+"url": "https://engineering.linecorp.com/en/blog",
+"ok": false,
+"error": "no feed (200x21, 403x8, not-a-feedx2); scrape: fewer than 2 dated posts found (10 links, 10 pages read, 10 without a date); feed service: feed service has no feed for this site (tried 6)"
+},
+{
 "name": "Palo Alto Networks",
 "url": "https://live.paloaltonetworks.com/t5/engineering-blogs/bg-p/Engineering-Blogs",
 "ok": true,
@@ -1269,12 +1268,10 @@
 "count": 30
 },
 {
-"name": "Rippibank",
-"url": "https://medium.com/@rappibank",
-"ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/@rappibank",
-"count": 9
+"name": "Quora",
+"url": "https://quoraengineering.quora.com/",
+"ok": false,
+"error": "no feed (403x11, 200x6); scrape: 403 Client Error: Forbidden for url: https://quoraengineering.quora.com/; feed service: feed service has no feed for this site (tried 5)"
 },
 {
 "name": "Quarkslab",
@@ -1285,26 +1282,12 @@
 "count": 15
 },
 {
-"name": "Redis",
-"url": "https://redis.io/blog/",
+"name": "Rippibank",
+"url": "https://medium.com/@rappibank",
 "ok": true,
 "method": "cached",
-"feed": "https://redis.io/blog/feed",
-"count": 30
-},
-{
-"name": "Quora",
-"url": "https://quoraengineering.quora.com/",
-"ok": false,
-"error": "no feed (403x11, 200x6); scrape: 403 Client Error: Forbidden for url: https://quoraengineering.quora.com/; feed service: feed service has no feed for this site (tried 5)"
-},
-{
-"name": "Robinhood",
-"url": "https://medium.com/robinhood-engineering",
-"ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/robinhood-engineering",
-"count": 10
+"feed": "https://medium.com/feed/@rappibank",
+"count": 9
 },
 {
 "name": "Red Hat",
@@ -1315,18 +1298,28 @@
 "count": 30
 },
 {
+"name": "Redis",
+"url": "https://redis.io/blog/",
+"ok": true,
+"method": "cached",
+"feed": "https://redis.io/blog/feed",
+"count": 30
+},
+{
+"name": "Robinhood",
+"url": "https://medium.com/robinhood-engineering",
+"ok": true,
+"method": "cached",
+"feed": "https://medium.com/feed/robinhood-engineering",
+"count": 10
+},
+{
 "name": "Pulumi",
 "url": "https://www.pulumi.com/blog/",
 "ok": true,
 "method": "cached",
 "feed": "https://www.pulumi.com/blog/rss.xml",
 "count": 30
-},
-{
-"name": "LY Corporation",
-"url": "https://engineering.linecorp.com/en/blog",
-"ok": false,
-"error": "no feed (200x21, 403x8, not-a-feedx2); scrape: fewer than 2 dated posts found (10 links, 10 pages read, 10 without a date); feed service: feed service has no feed for this site (tried 6)"
 },
 {
 "name": "Rust",
@@ -1337,12 +1330,41 @@
 "count": 10
 },
 {
+"name": "CapitalOne",
+"url": "https://www.capitalone.com/tech/",
+"ok": true,
+"method": "scraped",
+"count": 7
+},
+{
+"name": "Airbyte",
+"url": "https://airbyte.com/blog",
+"ok": true,
+"method": "scraped",
+"count": 6
+},
+{
 "name": "Replit",
 "url": "https://blog.replit.com/",
 "ok": true,
 "method": "cached",
 "feed": "https://replit.com/blog/feed.xml",
 "count": 30
+},
+{
+"name": "Grammarly",
+"url": "https://www.grammarly.com/blog/engineering/category/nlp-ml/",
+"ok": true,
+"method": "scraped",
+"count": 9
+},
+{
+"name": "Shiprocket",
+"url": "https://acme.shiprocket.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://acme.shiprocket.com/feed/",
+"count": 10
 },
 {
 "name": "Salesforce Engineering",
@@ -1360,27 +1382,12 @@
 "count": 10
 },
 {
-"name": "Grammarly",
-"url": "https://www.grammarly.com/blog/engineering/category/nlp-ml/",
-"ok": true,
-"method": "scraped",
-"count": 9
-},
-{
 "name": "Stackoverflow",
 "url": "https://stackoverflow.blog/",
 "ok": true,
 "method": "cached",
 "feed": "https://stackoverflow.blog/feed/",
 "count": 30
-},
-{
-"name": "Shiprocket",
-"url": "https://acme.shiprocket.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://acme.shiprocket.com/feed/",
-"count": 10
 },
 {
 "name": "Squarespace",
@@ -1391,26 +1398,18 @@
 "count": 20
 },
 {
-"name": "CapitalOne",
-"url": "https://www.capitalone.com/tech/",
+"name": "Amazon Science",
+"url": "https://www.amazon.science/blog",
 "ok": true,
 "method": "scraped",
-"count": 7
+"count": 2
 },
 {
-"name": "Slice",
-"url": "https://engineering.sliceit.com/",
+"name": "Stripe",
+"url": "https://stripe.com/blog/engineering",
 "ok": true,
 "method": "cached",
-"feed": "https://engineering.sliceit.com/feed",
-"count": 10
-},
-{
-"name": "Reddit",
-"url": "https://www.reddit.com/r/RedditEng/",
-"ok": true,
-"method": "feed-service",
-"feed": "feed/http://www.reddit.com/r/worldnews/.rss",
+"feed": "https://stripe.dev/blog/feed",
 "count": 30
 },
 {
@@ -1422,20 +1421,12 @@
 "count": 8
 },
 {
-"name": "Stripe",
-"url": "https://stripe.com/blog/engineering",
+"name": "Shopify",
+"url": "https://shopify.engineering/",
 "ok": true,
 "method": "cached",
-"feed": "https://stripe.dev/blog/feed",
+"feed": "https://shopify.engineering/blog.atom",
 "count": 30
-},
-{
-"name": "Spotify",
-"url": "https://engineering.atspotify.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://engineering.atspotify.com/feed",
-"count": 5
 },
 {
 "name": "Stichfix",
@@ -1446,27 +1437,20 @@
 "count": 10
 },
 {
-"name": "NCC Group Research",
-"url": "https://research.nccgroup.com/",
-"ok": true,
-"method": "scraped",
-"count": 20
-},
-{
-"name": "Shopify",
-"url": "https://shopify.engineering/",
+"name": "Spotify",
+"url": "https://engineering.atspotify.com/",
 "ok": true,
 "method": "cached",
-"feed": "https://shopify.engineering/blog.atom",
+"feed": "https://engineering.atspotify.com/feed",
+"count": 5
+},
+{
+"name": "Reddit",
+"url": "https://www.reddit.com/r/RedditEng/",
+"ok": true,
+"method": "feed-service",
+"feed": "feed/http://www.reddit.com/r/worldnews/.rss",
 "count": 30
-},
-{
-"name": "SANS Internet Storm Center",
-"url": "https://isc.sans.edu/",
-"ok": true,
-"method": "cached",
-"feed": "https://isc.sans.edu/rssfeed.xml",
-"count": 10
 },
 {
 "name": "Scribd",
@@ -1477,11 +1461,20 @@
 "count": 10
 },
 {
-"name": "Amazon Science",
-"url": "https://www.amazon.science/blog",
+"name": "SANS Internet Storm Center",
+"url": "https://isc.sans.edu/",
 "ok": true,
-"method": "scraped",
-"count": 2
+"method": "cached",
+"feed": "https://isc.sans.edu/rssfeed.xml",
+"count": 10
+},
+{
+"name": "Supabase",
+"url": "https://supabase.com/blog",
+"ok": true,
+"method": "cached",
+"feed": "https://supabase.com/rss.xml",
+"count": 30
 },
 {
 "name": "Snyk",
@@ -1492,11 +1485,18 @@
 "count": 30
 },
 {
-"name": "Supabase",
-"url": "https://supabase.com/blog",
+"name": "NCC Group Research",
+"url": "https://research.nccgroup.com/",
 "ok": true,
-"method": "cached",
-"feed": "https://supabase.com/rss.xml",
+"method": "scraped",
+"count": 20
+},
+{
+"name": "Algolia",
+"url": "https://www.algolia.com/blog",
+"ok": true,
+"method": "feed-service",
+"feed": "feed/https://hn.algolia.com/latest.atom",
 "count": 30
 },
 {
@@ -1508,6 +1508,14 @@
 "count": 30
 },
 {
+"name": "Snowflake",
+"url": "https://www.snowflake.com/en/engineering-blog/",
+"ok": true,
+"method": "feed-service",
+"feed": "feed/https://www.snowflake.net/feed/",
+"count": 30
+},
+{
 "name": "Stability AI",
 "url": "https://stability.ai/news",
 "ok": true,
@@ -1516,11 +1524,19 @@
 "count": 20
 },
 {
-"name": "Snowflake",
-"url": "https://www.snowflake.com/en/engineering-blog/",
+"name": "Suqare",
+"url": "https://developer.squareup.com/blog/",
+"ok": true,
+"method": "cached",
+"feed": "https://developer.squareup.com/blog/rss.xml",
+"count": 30
+},
+{
+"name": "Splunk",
+"url": "https://www.splunk.com/en_us/blog",
 "ok": true,
 "method": "feed-service",
-"feed": "feed/https://www.snowflake.net/feed/",
+"feed": "feed/http://www.splunk.com/page/release_rss",
 "count": 30
 },
 {
@@ -1532,67 +1548,12 @@
 "count": 10
 },
 {
-"name": "Suqare",
-"url": "https://developer.squareup.com/blog/",
-"ok": true,
-"method": "cached",
-"feed": "https://developer.squareup.com/blog/rss.xml",
-"count": 30
-},
-{
 "name": "Thumbtack",
 "url": "https://medium.com/thumbtack-engineering",
 "ok": true,
 "method": "cached",
 "feed": "https://medium.com/feed/thumbtack-engineering",
 "count": 10
-},
-{
-"name": "Timescale",
-"url": "https://www.timescale.com/blog",
-"ok": true,
-"method": "cached",
-"feed": "https://www.timescale.com/blog/feed",
-"count": 1
-},
-{
-"name": "Tinder",
-"url": "https://medium.com/tinder",
-"ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/tinder",
-"count": 10
-},
-{
-"name": "Twillio",
-"url": "https://www.twilio.com/en-us/blog",
-"ok": true,
-"method": "cached",
-"feed": "https://www.twilio.com/en-us/blog/feed",
-"count": 30
-},
-{
-"name": "Target",
-"url": "https://tech.target.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://tech.target.com/rss/feed.xml",
-"count": 30
-},
-{
-"name": "Splunk",
-"url": "https://www.splunk.com/en_us/blog",
-"ok": true,
-"method": "scraped",
-"count": 18
-},
-{
-"name": "Tailscale",
-"url": "https://tailscale.com/blog",
-"ok": true,
-"method": "cached",
-"feed": "https://tailscale.com/blog/index.xml",
-"count": 15
 },
 {
 "name": "Rapid",
@@ -1603,27 +1564,51 @@
 "count": 30
 },
 {
-"name": "The Guardian",
-"url": "https://www.theguardian.com/info/series/engineering-blog",
+"name": "Twillio",
+"url": "https://www.twilio.com/en-us/blog",
 "ok": true,
-"method": "feed-service",
-"feed": "feed/http://www.guardian.co.uk/info/developer-blog/rss",
+"method": "cached",
+"feed": "https://www.twilio.com/en-us/blog/feed",
 "count": 30
 },
 {
-"name": "Intercom",
-"url": "https://www.intercom.com/blog/engineering/",
+"name": "Timescale",
+"url": "https://www.timescale.com/blog",
 "ok": true,
-"method": "feed-service",
-"feed": "feed/https://www.intercom.com/blog/feed/",
+"method": "cached",
+"feed": "https://www.timescale.com/blog/feed",
+"count": 1
+},
+{
+"name": "Hasura",
+"url": "https://hasura.io/blog",
+"ok": true,
+"method": "cached",
+"feed": "https://hasura.io/blog/rss",
 "count": 30
 },
 {
-"name": "Algolia",
-"url": "https://www.algolia.com/blog",
+"name": "Tinder",
+"url": "https://medium.com/tinder",
 "ok": true,
-"method": "feed-service",
-"feed": "feed/https://hn.algolia.com/latest.atom",
+"method": "cached",
+"feed": "https://medium.com/feed/tinder",
+"count": 10
+},
+{
+"name": "Tailscale",
+"url": "https://tailscale.com/blog",
+"ok": true,
+"method": "cached",
+"feed": "https://tailscale.com/blog/index.xml",
+"count": 15
+},
+{
+"name": "Target",
+"url": "https://tech.target.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://tech.target.com/rss/feed.xml",
 "count": 30
 },
 {
@@ -1635,20 +1620,6 @@
 "count": 30
 },
 {
-"name": "Hasura",
-"url": "https://hasura.io/blog",
-"ok": true,
-"method": "cached",
-"feed": "https://hasura.io/blog/rss",
-"count": 30
-},
-{
-"name": "Twitter",
-"url": "https://blog.x.com/engineering/en_us",
-"ok": false,
-"error": "no feed (403x11, 200x6); scrape: 403 Client Error: Forbidden for url: https://blog.x.com/engineering/en_us; feed service: feed service has no feed for this site (tried 5)"
-},
-{
 "name": "Temporal",
 "url": "https://temporal.io/blog",
 "ok": true,
@@ -1657,36 +1628,18 @@
 "count": 30
 },
 {
-"name": "Urban Company",
-"url": "https://medium.com/uc-engineering",
+"name": "The Guardian",
+"url": "https://www.theguardian.com/info/series/engineering-blog",
 "ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/uc-engineering",
-"count": 10
+"method": "feed-service",
+"feed": "feed/http://www.guardian.co.uk/info/developer-blog/rss",
+"count": 30
 },
 {
-"name": "upstox",
-"url": "https://medium.com/upstox-engineering",
-"ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/upstox-engineering",
-"count": 10
-},
-{
-"name": "Udaan",
-"url": "https://medium.com/engineering-udaan",
-"ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/engineering-udaan",
-"count": 10
-},
-{
-"name": "Unit 42 (Palo Alto Networks)",
-"url": "https://unit42.paloaltonetworks.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://unit42.paloaltonetworks.com/feed/",
-"count": 15
+"name": "Twitter",
+"url": "https://blog.x.com/engineering/en_us",
+"ok": false,
+"error": "no feed (403x11, 200x6); scrape: 403 Client Error: Forbidden for url: https://blog.x.com/engineering/en_us; feed service: feed service has no feed for this site (tried 5)"
 },
 {
 "name": "The Go Blog",
@@ -1697,12 +1650,34 @@
 "count": 10
 },
 {
-"name": "LinkedIn",
-"url": "https://www.linkedin.com/blog/engineering",
+"name": "Intercom",
+"url": "https://www.intercom.com/blog/engineering/",
 "ok": true,
 "method": "feed-service",
-"feed": "feed/https://engineering.linkedin.com/blog.rss",
+"feed": "feed/https://www.intercom.com/blog/feed/",
 "count": 30
+},
+{
+"name": "Trail of Bits",
+"url": "https://blog.trailofbits.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://blog.trailofbits.com/index.xml",
+"count": 20
+},
+{
+"name": "Razorpay",
+"url": "https://engineering.razorpay.com/",
+"ok": true,
+"method": "feed-service",
+"feed": "feed/https://engineering.razorpay.com/feed",
+"count": 30
+},
+{
+"name": "Rebel Foods",
+"url": "https://www.rebelfoods.com/blogs/topics/technology",
+"ok": false,
+"error": "no feed (200x15, 404x8, not-a-feedx1); scrape: fewer than 2 dated posts found (6 links, 6 pages read, 6 without a date); feed service: feed service has no feed for this site (tried 5)"
 },
 {
 "name": "Toptal",
@@ -1713,25 +1688,18 @@
 "count": 30
 },
 {
-"name": "Snap",
-"url": "https://eng.snap.com/blog",
-"ok": true,
-"method": "feed-service",
-"feed": "feed/https://eng.snap.com/feed",
-"count": 30
-},
-{
-"name": "Rebel Foods",
-"url": "https://www.rebelfoods.com/blogs/topics/technology",
-"ok": false,
-"error": "no feed (200x15, 404x8, not-a-feedx1); scrape: fewer than 2 dated posts found (6 links, 6 pages read, 6 without a date); feed service: feed service has no feed for this site (tried 5)"
-},
-{
-"name": "Trail of Bits",
-"url": "https://blog.trailofbits.com/",
+"name": "Unit 42 (Palo Alto Networks)",
+"url": "https://unit42.paloaltonetworks.com/",
 "ok": true,
 "method": "cached",
-"feed": "https://blog.trailofbits.com/index.xml",
+"feed": "https://unit42.paloaltonetworks.com/feed/",
+"count": 15
+},
+{
+"name": "Honeycomb",
+"url": "https://www.honeycomb.io/blog",
+"ok": true,
+"method": "scraped",
 "count": 20
 },
 {
@@ -1743,6 +1711,12 @@
 "count": 30
 },
 {
+"name": "Snap",
+"url": "https://eng.snap.com/blog",
+"ok": false,
+"error": "no feed (200x12, 404x8, 429x2, not-a-feedx1); scrape: fewer than 2 dated posts found (5 links, 5 pages read, 5 without a date); feed service: feed service has no feed for this site (tried 5)"
+},
+{
 "name": "Vedantu",
 "url": "https://tech.vedantu.com/",
 "ok": true,
@@ -1751,18 +1725,28 @@
 "count": 3
 },
 {
-"name": "Walmart",
-"url": "https://medium.com/walmartglobaltech",
-"ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/walmartglobaltech",
-"count": 10
+"name": "Rippling",
+"url": "https://www.rippling.com/blog/topics?topics=engineering",
+"ok": false,
+"error": "no feed (404x11, 429x2, 200x1); scrape: 404 Client Error: Not Found for url: https://www.rippling.com/blog/topics?topics=engineeri; feed service: feed service has no feed for this site (tried 5)"
+},
+{
+"name": "SADA",
+"url": "https://sada.com/engineering-blog/",
+"ok": false,
+"error": "no feed (200x11, not-a-feedx9); scrape: no post links found on page (200x11, not-a-feedx9); feed service: feed service has no feed for this site (tried 5)"
+},
+{
+"name": "LinkedIn",
+"url": "https://www.linkedin.com/blog/engineering",
+"ok": false,
+"error": "no feed (200x27, 404x6, not-a-feedx3, 429x3); scrape: fewer than 2 dated posts found (20 links, 20 pages read, 20 without a date); feed service: feed service has no feed for this site (tried 6)"
 },
 {
 "name": "Gojek",
 "url": "https://www.gojek.io/blog/tag/data?p=1",
 "ok": false,
-"error": "no feed (200x29, not-a-feedx9); scrape: fewer than 2 dated posts found (12 links, 12 pages read, 12 without a date); feed service: feed service has no feed for this site (tried 5)"
+"error": "no feed (200x23, not-a-feedx9); scrape: fewer than 2 dated posts found (12 links, 12 pages read, 12 without a date); feed service: feed service has no feed for this site (tried 5)"
 },
 {
 "name": "Weights & Biases",
@@ -1773,19 +1757,17 @@
 "count": 30
 },
 {
-"name": "Honeycomb",
-"url": "https://www.honeycomb.io/blog",
+"name": "Twitch",
+"url": "https://blog.twitch.tv/en/tags/engineering/",
 "ok": true,
 "method": "scraped",
 "count": 20
 },
 {
-"name": "Wise",
-"url": "https://medium.com/wise-engineering",
-"ok": true,
-"method": "cached",
-"feed": "https://medium.com/feed/wise-engineering",
-"count": 10
+"name": "NetApp",
+"url": "https://community.netapp.com/t5/Tech-ONTAP-Blogs/bg-p/techontap_blog",
+"ok": false,
+"error": "no feed (404x8, 200x3, not-a-feedx1); scrape: no post links found on page (404x8, 200x3, not-a-feedx1); feed service: feed service has no feed for this site (tried 5)"
 },
 {
 "name": "xAI",
@@ -1796,13 +1778,6 @@
 "count": 30
 },
 {
-"name": "Juspay",
-"url": "https://juspay.io/blog",
-"ok": true,
-"method": "scraped",
-"count": 9
-},
-{
 "name": "Yelp",
 "url": "https://engineeringblog.yelp.com/",
 "ok": true,
@@ -1811,30 +1786,35 @@
 "count": 10
 },
 {
-"name": "Yahoo",
-"url": "https://yahooeng.tumblr.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://yahooeng.tumblr.com/rss",
-"count": 20
-},
-{
 "name": "Yubi",
 "url": "https://www.go-yubi.com/blog/yubi-technology/",
 "ok": false,
-"error": "no feed (403x11, 200x3, 429x3); scrape: 403 Client Error: Forbidden for url: https://www.go-yubi.com/blog/yubi-technology/; feed service: feed service has no feed for this site (tried 5)"
+"error": "no feed (403x11); scrape: 403 Client Error: Forbidden for url: https://www.go-yubi.com/blog/yubi-technology/; feed service: feed service has no feed for this site (tried 5)"
 },
 {
-"name": "Rippling",
-"url": "https://www.rippling.com/blog/topics?topics=engineering",
+"name": "Slice",
+"url": "https://engineering.sliceit.com/",
 "ok": false,
-"error": "no feed (404x11, 429x1); scrape: 404 Client Error: Not Found for url: https://www.rippling.com/blog/topics?topics=engineeri; feed service: feed service has no feed for this site (tried 5)"
+"error": "no feed (403x8, 429x4); scrape: 403 Client Error: Forbidden for url: https://engineering.slice.bank.in/; feed service: feed service has no feed for this site (tried 5)"
 },
 {
-"name": "SADA",
-"url": "https://sada.com/engineering-blog/",
+"name": "Thinking Machines",
+"url": "https://thinkingmachines.ai/blog/",
+"ok": true,
+"method": "scraped",
+"count": 13
+},
+{
+"name": "Typo",
+"url": "https://typoapp.io/blog/",
 "ok": false,
-"error": "no feed (200x14, not-a-feedx9, 429x4); scrape: no post links found on page (200x11, not-a-feedx9); feed service: feed service has no feed for this site (tried 6)"
+"error": "no feed (404x8, 200x3, not-a-feedx1); scrape: no post links found on page (404x8, 200x3, not-a-feedx1); feed service: feed service has no feed for this site (tried 5)"
+},
+{
+"name": "Sharechat",
+"url": "https://sharechat.com/blogs",
+"ok": false,
+"error": "no feed (200x16, not-a-feedx9); scrape: fewer than 2 dated posts found (5 links, 5 pages read, 5 without a date); feed service: feed service has no feed for this site (tried 5)"
 },
 {
 "name": "Weaviate",
@@ -1842,6 +1822,21 @@
 "ok": true,
 "method": "cached",
 "feed": "https://weaviate.io/blog/rss.xml",
+"count": 20
+},
+{
+"name": "Scale AI",
+"url": "https://scale.com/blog",
+"ok": true,
+"method": "scraped",
+"count": 4
+},
+{
+"name": "Yahoo",
+"url": "https://yahooeng.tumblr.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://yahooeng.tumblr.com/rss",
 "count": 20
 },
 {
@@ -1853,20 +1848,12 @@
 "count": 9
 },
 {
-"name": "Vimeo",
-"url": "https://medium.com/vimeo-engineering-blog",
-"ok": true,
-"method": "feed-service",
-"feed": "feed/https://medium.com/feed/vimeo-engineering-blog",
-"count": 30
-},
-{
-"name": "Zepto",
-"url": "https://blog.zeptonow.com/",
+"name": "Wiz",
+"url": "https://www.wiz.io/blog",
 "ok": true,
 "method": "cached",
-"feed": "https://blog.zeptonow.com/feed",
-"count": 10
+"feed": "https://www.wiz.io/blog/rss",
+"count": 30
 },
 {
 "name": "Zoom",
@@ -1874,21 +1861,6 @@
 "ok": true,
 "method": "cached",
 "feed": "https://developers.zoom.us/blog/rss.xml",
-"count": 30
-},
-{
-"name": "Twitch",
-"url": "https://blog.twitch.tv/en/tags/engineering/",
-"ok": true,
-"method": "scraped",
-"count": 20
-},
-{
-"name": "Wiz",
-"url": "https://www.wiz.io/blog",
-"ok": true,
-"method": "cached",
-"feed": "https://www.wiz.io/blog/rss",
 "count": 30
 },
 {
@@ -1900,18 +1872,11 @@
 "count": 25
 },
 {
-"name": "Zendesk",
-"url": "https://zendesk.engineering/",
+"name": "Juspay",
+"url": "https://juspay.io/blog",
 "ok": true,
-"method": "cached",
-"feed": "https://zendesk.engineering/feed",
-"count": 10
-},
-{
-"name": "NetApp",
-"url": "https://community.netapp.com/t5/Tech-ONTAP-Blogs/bg-p/techontap_blog",
-"ok": false,
-"error": "no feed (404x7, 200x3, not-a-feedx1); scrape: no post links found on page (404x7, 200x3, not-a-feedx1); feed service: feed service has no feed for this site (tried 5)"
+"method": "scraped",
+"count": 9
 },
 {
 "name": "Zoho",
@@ -1922,25 +1887,12 @@
 "count": 10
 },
 {
-"name": "Scale AI",
-"url": "https://scale.com/blog",
-"ok": true,
-"method": "scraped",
-"count": 4
-},
-{
-"name": "Sharechat",
-"url": "https://sharechat.com/blogs",
-"ok": false,
-"error": "no feed (200x16, not-a-feedx9); scrape: fewer than 2 dated posts found (5 links, 5 pages read, 5 without a date); feed service: feed service has no feed for this site (tried 5)"
-},
-{
-"name": "Joel on Software",
-"url": "https://www.joelonsoftware.com/",
+"name": "Zerodha",
+"url": "https://zerodha.tech/",
 "ok": true,
 "method": "cached",
-"feed": "https://www.joelonsoftware.com/feed/",
-"count": 10
+"feed": "https://zerodha.tech/index.xml",
+"count": 15
 },
 {
 "name": "Martin Fowler",
@@ -1951,64 +1903,12 @@
 "count": 30
 },
 {
-"name": "Zerodha",
-"url": "https://zerodha.tech/",
+"name": "Joel on Software",
+"url": "https://www.joelonsoftware.com/",
 "ok": true,
 "method": "cached",
-"feed": "https://zerodha.tech/index.xml",
-"count": 15
-},
-{
-"name": "UpGrad",
-"url": "https://engineering.upgrad.com/",
-"ok": false,
-"error": "no feed (ConnectTimeoutx3); scrape: HTTPSConnectionPool(host='engineering.upgrad.com', port=443): Max retries exceeded with ur; feed service: feed service has no feed for this site (tried 5)"
-},
-{
-"name": "Simon Willison",
-"url": "https://simonwillison.net/",
-"ok": true,
-"method": "cached",
-"feed": "https://simonwillison.net/atom/everything/",
-"count": 30
-},
-{
-"name": "Addy Osmani",
-"url": "https://addyosmani.com/blog/",
-"ok": true,
-"method": "cached",
-"feed": "https://addyosmani.com/rss.xml",
+"feed": "https://www.joelonsoftware.com/feed/",
 "count": 10
-},
-{
-"name": "Rachel by the Bay",
-"url": "https://rachelbythebay.com/w/",
-"ok": false,
-"error": "no feed (ConnectionErrorx4); scrape: HTTPSConnectionPool(host='rachelbythebay.com', port=443): Max retries exceeded with url: /; feed service: feed service has no feed for this site (tried 5)"
-},
-{
-"name": "Dan Abramov (Overreacted)",
-"url": "https://overreacted.io/",
-"ok": true,
-"method": "cached",
-"feed": "https://overreacted.io/atom.xml",
-"count": 30
-},
-{
-"name": "Julia Evans",
-"url": "https://jvns.ca/",
-"ok": true,
-"method": "cached",
-"feed": "https://jvns.ca/atom.xml",
-"count": 20
-},
-{
-"name": "Kent C. Dodds",
-"url": "https://kentcdodds.com/blog",
-"ok": true,
-"method": "cached",
-"feed": "https://kentcdodds.com/blog/rss.xml",
-"count": 30
 },
 {
 "name": "Coding Horror (Jeff Atwood)",
@@ -2019,12 +1919,87 @@
 "count": 15
 },
 {
-"name": "Brendan Gregg",
-"url": "https://www.brendangregg.com/blog/",
+"name": "Julia Evans",
+"url": "https://jvns.ca/",
 "ok": true,
 "method": "cached",
-"feed": "https://www.brendangregg.com/blog/rss.xml",
+"feed": "https://jvns.ca/atom.xml",
+"count": 20
+},
+{
+"name": "Vimeo",
+"url": "https://medium.com/vimeo-engineering-blog",
+"ok": false,
+"error": "no feed (403x10, 429x2); scrape: 403 Client Error: Forbidden for url: https://medium.com/vimeo-engineering-blog; feed service: feed service has no feed for this site (tried 1)"
+},
+{
+"name": "upstox",
+"url": "https://medium.com/upstox-engineering",
+"ok": false,
+"error": "no feed (403x10, 429x3); scrape: 403 Client Error: Forbidden for url: https://medium.com/upstox-engineering; feed service: feed service has no feed for this site (tried 1)"
+},
+{
+"name": "Urban Company",
+"url": "https://medium.com/uc-engineering",
+"ok": false,
+"error": "no feed (403x10, 429x3); scrape: 403 Client Error: Forbidden for url: https://medium.com/uc-engineering; feed service: feed service has no feed for this site (tried 1)"
+},
+{
+"name": "Udaan",
+"url": "https://medium.com/engineering-udaan",
+"ok": false,
+"error": "no feed (403x10, 429x3); scrape: 403 Client Error: Forbidden for url: https://medium.com/engineering-udaan; feed service: feed service has no feed for this site (tried 1)"
+},
+{
+"name": "Dan Abramov (Overreacted)",
+"url": "https://overreacted.io/",
+"ok": true,
+"method": "cached",
+"feed": "https://overreacted.io/atom.xml",
+"count": 30
+},
+{
+"name": "ThoughtWorks",
+"url": "https://www.thoughtworks.com/insights",
+"ok": true,
+"method": "scraped",
+"count": 3
+},
+{
+"name": "Rachel by the Bay",
+"url": "https://rachelbythebay.com/w/",
+"ok": false,
+"error": "no feed (ConnectionErrorx4); scrape: HTTPSConnectionPool(host='rachelbythebay.com', port=443): Max retries exceeded with url: /; feed service: feed service has no feed for this site (tried 5)"
+},
+{
+"name": "Addy Osmani",
+"url": "https://addyosmani.com/blog/",
+"ok": true,
+"method": "cached",
+"feed": "https://addyosmani.com/rss.xml",
 "count": 10
+},
+{
+"name": "Simon Willison",
+"url": "https://simonwillison.net/",
+"ok": true,
+"method": "cached",
+"feed": "https://simonwillison.net/atom/everything/",
+"count": 30
+},
+{
+"name": "UpGrad",
+"url": "https://engineering.upgrad.com/",
+"ok": false,
+"error": "no feed (ConnectTimeoutx3); scrape: HTTPSConnectionPool(host='engineering.upgrad.com', port=443): Max retries exceeded with ur; feed service: feed service has no feed for this site (tried 5)"
+},
+{
+"name": "Kent C. Dodds",
+"url": "https://kentcdodds.com/blog",
+"ok": true,
+"method": "cached",
+"feed": "https://kentcdodds.com/blog/rss.xml",
+"count": 30
 },
 {
 "name": "Josh W. Comeau",
@@ -2035,12 +2010,27 @@
 "count": 30
 },
 {
+"name": "Brendan Gregg",
+"url": "https://www.brendangregg.com/blog/",
+"ok": true,
+"method": "cached",
+"feed": "https://www.brendangregg.com/blog/rss.xml",
+"count": 10
+},
+{
 "name": "Lilian Weng",
 "url": "https://lilianweng.github.io/",
 "ok": true,
 "method": "cached",
 "feed": "https://lilianweng.github.io/index.xml",
 "count": 30
+},
+{
+"name": "Uniphore",
+"url": "https://www.uniphore.com/blog/",
+"ok": true,
+"method": "scraped",
+"count": 12
 },
 {
 "name": "Eugene Yan",
@@ -2051,10 +2041,12 @@
 "count": 30
 },
 {
-"name": "Typo",
-"url": "https://typoapp.io/blog/",
-"ok": false,
-"error": "no feed (404x8, 200x3, not-a-feedx1); scrape: no post links found on page (404x8, 200x3, not-a-feedx1); feed service: feed service has no feed for this site (tried 5)"
+"name": "Troy Hunt",
+"url": "https://www.troyhunt.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://www.troyhunt.com/rss/",
+"count": 15
 },
 {
 "name": "Jay Alammar",
@@ -2065,35 +2057,12 @@
 "count": 10
 },
 {
-"name": "Troy Hunt",
-"url": "https://www.troyhunt.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://www.troyhunt.com/rss/",
-"count": 15
-},
-{
 "name": "Will Larson (Irrational Exuberance)",
 "url": "https://lethain.com/",
 "ok": true,
 "method": "cached",
 "feed": "https://lethain.com/feeds.xml",
 "count": 11
-},
-{
-"name": "Hillel Wayne",
-"url": "https://www.hillelwayne.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://www.hillelwayne.com/index.xml",
-"count": 17
-},
-{
-"name": "Paytm",
-"url": "https://paytm.com/blog/engineering/",
-"ok": true,
-"method": "scraped",
-"count": 17
 },
 {
 "name": "Bruce Schneier",
@@ -2112,6 +2081,22 @@
 "count": 20
 },
 {
+"name": "Chip Huyen",
+"url": "https://huyenchip.com/blog/",
+"ok": true,
+"method": "cached",
+"feed": "https://huyenchip.com/feed.xml",
+"count": 10
+},
+{
+"name": "Hillel Wayne",
+"url": "https://www.hillelwayne.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://www.hillelwayne.com/index.xml",
+"count": 17
+},
+{
 "name": "Mitchell Hashimoto",
 "url": "https://mitchellh.com/writing",
 "ok": true,
@@ -2120,12 +2105,20 @@
 "count": 30
 },
 {
-"name": "Chip Huyen",
-"url": "https://huyenchip.com/blog/",
+"name": "Krebs on Security",
+"url": "https://krebsonsecurity.com/",
 "ok": true,
 "method": "cached",
-"feed": "https://huyenchip.com/feed.xml",
+"feed": "https://krebsonsecurity.com/feed/",
 "count": 10
+},
+{
+"name": "Zalando",
+"url": "https://engineering.zalando.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://engineering.zalando.com/atom.xml",
+"count": 30
 },
 {
 "name": "swyx",
@@ -2152,11 +2145,11 @@
 "count": 20
 },
 {
-"name": "Krebs on Security",
-"url": "https://krebsonsecurity.com/",
+"name": "Xe Iaso",
+"url": "https://xeiaso.net/blog/",
 "ok": true,
 "method": "cached",
-"feed": "https://krebsonsecurity.com/feed/",
+"feed": "https://xeiaso.net/blog.rss",
 "count": 10
 },
 {
@@ -2168,19 +2161,10 @@
 "count": 10
 },
 {
-"name": "Xe Iaso",
-"url": "https://xeiaso.net/blog/",
-"ok": true,
-"method": "cached",
-"feed": "https://xeiaso.net/blog.rss",
-"count": 10
-},
-{
-"name": "Thinking Machines",
-"url": "https://thinkingmachines.ai/blog/",
-"ok": true,
-"method": "scraped",
-"count": 13
+"name": "Zillow",
+"url": "https://www.zillow.com/tech/",
+"ok": false,
+"error": "no feed (403x7, 404x4); scrape: 403 Client Error: Forbidden for url: https://www.zillow.com/tech/; feed service: feed service has no feed for this site (tried 5)"
 },
 {
 "name": "Patrick McKenzie (Kalzumeus)",
@@ -2199,6 +2183,14 @@
 "count": 10
 },
 {
+"name": "Vicki Boykis",
+"url": "https://vickiboykis.com/",
+"ok": true,
+"method": "cached",
+"feed": "https://vickiboykis.com/index.xml",
+"count": 20
+},
+{
 "name": "Nikita Prokopov",
 "url": "https://tonsky.me/",
 "ok": true,
@@ -2215,36 +2207,19 @@
 "count": 20
 },
 {
-"name": "Vicki Boykis",
-"url": "https://vickiboykis.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://vickiboykis.com/index.xml",
-"count": 20
-},
-{
-"name": "Cindy Sridharan",
-"url": "https://copyconstruct.medium.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://copyconstruct.medium.com/feed",
-"count": 10
-},
-{
-"name": "Zalando",
-"url": "https://engineering.zalando.com/",
-"ok": true,
-"method": "cached",
-"feed": "https://engineering.zalando.com/atom.xml",
-"count": 30
-},
-{
 "name": "Andrej Karpathy",
 "url": "https://karpathy.github.io/",
 "ok": true,
 "method": "cached",
 "feed": "https://karpathy.github.io/feed.xml",
 "count": 10
+},
+{
+"name": "Paytm",
+"url": "https://paytm.com/blog/engineering/",
+"ok": true,
+"method": "scraped",
+"count": 17
 },
 {
 "name": "Thorsten Ball",
@@ -2255,13 +2230,6 @@
 "count": 20
 },
 {
-"name": "ThoughtWorks",
-"url": "https://www.thoughtworks.com/insights",
-"ok": true,
-"method": "scraped",
-"count": 3
-},
-{
 "name": "Murat Demirbas",
 "url": "https://muratbuffalo.blogspot.com/",
 "ok": true,
@@ -2270,11 +2238,10 @@
 "count": 25
 },
 {
-"name": "Uniphore",
-"url": "https://www.uniphore.com/blog/",
-"ok": true,
-"method": "scraped",
-"count": 12
+"name": "Walmart",
+"url": "https://medium.com/walmartglobaltech",
+"ok": false,
+"error": "no feed (403x10, 429x3); scrape: 403 Client Error: Forbidden for url: https://medium.com/walmartglobaltech; feed service: feed service has no feed for this site (tried 1)"
 },
 {
 "name": "Zynga",
@@ -2284,12 +2251,24 @@
 "count": 6
 },
 {
+"name": "Wise",
+"url": "https://medium.com/wise-engineering",
+"ok": false,
+"error": "no feed (403x10, 429x3); scrape: 403 Client Error: Forbidden for url: https://medium.com/wise-engineering; feed service: feed service has no feed for this site (tried 1)"
+},
+{
 "name": "ByteByteGo",
 "url": "https://blog.bytebytego.com/",
 "ok": true,
 "method": "cached",
 "feed": "https://blog.bytebytego.com/feed",
 "count": 20
+},
+{
+"name": "Velotio",
+"url": "https://www.velotio.com/engineering-blog",
+"ok": false,
+"error": "no feed (200x23, 404x8, not-a-feedx1); scrape: fewer than 2 dated posts found (20 links, 20 pages read, 20 without a date); feed service: feed service has no feed for this site (tried 5)"
 },
 {
 "name": "Marc Brooker",
@@ -2308,29 +2287,16 @@
 "count": 20
 },
 {
-"name": "Velotio",
-"url": "https://www.velotio.com/engineering-blog",
-"ok": false,
-"error": "no feed (200x23, 404x8, not-a-feedx1); scrape: fewer than 2 dated posts found (20 links, 20 pages read, 20 without a date); feed service: feed service has no feed for this site (tried 5)"
-},
-{
 "name": "Wayfair",
 "url": "https://www.aboutwayfair.com/careers/tech-blog",
 "ok": false,
 "error": "no feed (200x8, 404x8, not-a-feedx2); scrape: fewer than 2 dated posts found (4 links, 4 pages read, 4 without a date); feed service: feed service has no feed for this site (tried 5)"
 },
 {
-"name": "Walmart",
-"url": "https://tech.walmart.com/content/walmart-global-tech/en_us/blog.html",
-"ok": true,
-"method": "scraped",
-"count": 10
-},
-{
-"name": "Picnic",
-"url": "https://blog.picnic.nl/",
+"name": "Asana",
+"url": "https://blog.asana.com/category/eng/",
 "ok": false,
-"error": "no feed (200x22, 404x8, not-a-feedx1); scrape: fewer than 2 dated posts found (19 links, 19 pages read, 19 without a date); feed service: feed service has no feed for this site (tried 5)"
+"error": "no feed (200x28, not-a-feedx6, 404x4); scrape: fewer than 2 dated posts found (20 links, 20 pages read, 20 without a date); feed service: feed service has no feed for this site (tried 6)"
 },
 {
 "name": "Dan Luu",
@@ -2341,13 +2307,6 @@
 "count": 30
 },
 {
-"name": "Human",
-"url": "https://www.humansecurity.com/tech-engineering-blog/",
-"ok": true,
-"method": "scraped",
-"count": 17
-},
-{
 "name": "Wix",
 "url": "https://www.wix.engineering/blog",
 "ok": true,
@@ -2355,10 +2314,16 @@
 "count": 16
 },
 {
-"name": "Asana",
-"url": "https://blog.asana.com/category/eng/",
+"name": "Zendesk",
+"url": "https://zendesk.engineering/",
 "ok": false,
-"error": "no feed (200x27, not-a-feedx6, 404x4); scrape: fewer than 2 dated posts found (20 links, 19 pages read, 19 without a date); feed service: feed service has no feed for this site (tried 6)"
+"error": "no feed (403x8, 429x4); scrape: 403 Client Error: Forbidden for url: https://zendesk.engineering/; feed service: feed service has no feed for this site (tried 5)"
+},
+{
+"name": "Zepto",
+"url": "https://blog.zeptonow.com/",
+"ok": false,
+"error": "no feed (403x8, 429x4); scrape: 403 Client Error: Forbidden for url: https://blog.zepto.com/; feed service: feed service has no feed for this site (tried 5)"
 },
 {
 "name": "Figma",
@@ -2368,23 +2333,29 @@
 "count": 20
 },
 {
+"name": "Picnic",
+"url": "https://blog.picnic.nl/",
+"ok": false,
+"error": "no feed (200x22, 404x8, not-a-feedx1); scrape: fewer than 2 dated posts found (19 links, 19 pages read, 19 without a date); feed service: feed service has no feed for this site (tried 5)"
+},
+{
 "name": "Uber",
 "url": "https://www.uber.com/en-IN/blog/bangalore/engineering/",
 "ok": false,
 "error": "no feed (200x23, 404x9, not-a-feedx1); scrape: fewer than 2 dated posts found (20 links, 20 pages read, 20 without a date); feed service: feed service has no feed for this site (tried 6)"
 },
 {
-"name": "Zillow",
-"url": "https://www.zillow.com/tech/",
+"name": "Walmart",
+"url": "https://tech.walmart.com/content/walmart-global-tech/en_us/blog.html",
 "ok": true,
 "method": "scraped",
-"count": 20
+"count": 10
 },
 {
-"name": "Zomato",
-"url": "https://blog.zomato.com/category/technology",
+"name": "Cindy Sridharan",
+"url": "https://copyconstruct.medium.com/",
 "ok": false,
-"error": "no feed (200x27, not-a-feedx5, 404x4); scrape: fewer than 2 dated posts found (20 links, 20 pages read, 20 without a date); feed service: feed service has no feed for this site (tried 5)"
+"error": "no feed (403x8, 429x5); scrape: 403 Client Error: Forbidden for url: https://copyconstruct.medium.com/; feed service: feed service has no feed for this site (tried 1)"
 },
 {
 "name": "Riot Games",
@@ -2392,6 +2363,12 @@
 "ok": true,
 "method": "scraped",
 "count": 14
+},
+{
+"name": "Zomato",
+"url": "https://blog.zomato.com/category/technology",
+"ok": false,
+"error": "no feed (200x27, not-a-feedx5, 404x4); scrape: fewer than 2 dated posts found (20 links, 20 pages read, 20 without a date); feed service: feed service has no feed for this site (tried 5)"
 },
 {
 "name": "Microsoft Security Response Center",
@@ -2402,14 +2379,18 @@
 {
 "name": "Gurbhub",
 "url": "https://bytes.grubhub.com/",
-"ok": false,
-"error": "no feed (ConnectTimeoutx2); scrape: HTTPSConnectionPool(host='bytes.grubhub.com', port=443): Max retries exceeded with url: / ; feed service: feed service has no feed for this site (tried 5)"
+"ok": true,
+"method": "feed-service",
+"feed": "feed/https://bytes.grubhub.com/feed",
+"count": 30
 },
 {
 "name": "Swiggy",
 "url": "https://bytes.swiggy.com/",
-"ok": false,
-"error": "no feed (ConnectTimeoutx3, 429x3); scrape: HTTPSConnectionPool(host='bytes.swiggy.com', port=443): Max retries exceeded with url: / (; feed service: feed service has no feed for this site (tried 5)"
+"ok": true,
+"method": "feed-service",
+"feed": "feed/https://bytes.swiggy.com/rss",
+"count": 30
 }
 ]
 }

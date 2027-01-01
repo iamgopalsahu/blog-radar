@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-31T13:23:07.262057+00:00",
+"generated": "2027-01-01T13:54:08.920484+00:00",
 "posts": [
 {
 "id": "https://status.coinbase.com/incidents/9kzmw64rnx20",
@@ -7,7 +7,431 @@
 "title": "Scheduled System Maintenance — January 8",
 "summary": "THIS IS A SCHEDULED EVENT Jan 8 , 2027 , 18:00 - 22:00 PST Dec 28 , 14:40 PST Scheduled - Coinbase is set to undergo scheduled system maintenance on Friday, January 8 around 9pm ET, estimated to last up to 4 hours. This time is an estimate and is subject to change. During this…",
 "published": null,
-"first_seen": "2026-12-31T13:23:07.262057+00:00"
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146657",
+"source": "Algolia",
+"title": "Repairo – Zero-Commission Repair SaaS (Spring Boot, React, PostGIS)",
+"summary": "",
+"published": "2027-01-01T13:38:06+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146651",
+"source": "Algolia",
+"title": "Happy Super Prime 2027 New Year to All",
+"summary": "",
+"published": "2027-01-01T13:37:24+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146650",
+"source": "Algolia",
+"title": "Show HN: Jolt – Porting the IntelliJ Platform to Rust",
+"summary": "I’ve been working on Jolt, a free and open-source code editor for macOS, Windows and Linux.I’ve used JetBrains IDEs for years and wanted something with the same layout, shortcuts and editing workflow, but with a smaller footprint and updated for agentic development…",
+"published": "2027-01-01T13:37:06+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146627",
+"source": "Algolia",
+"title": "OoOpsie",
+"summary": "",
+"published": "2027-01-01T13:35:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146604",
+"source": "Algolia",
+"title": "Show HN: The night of the Binance hack: a news replay",
+"summary": "",
+"published": "2027-01-01T13:32:58+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146577",
+"source": "Algolia",
+"title": "Turkish poet turns Fazil Say's call to ban AI music into satirical song",
+"summary": "",
+"published": "2027-01-01T13:30:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146566",
+"source": "Algolia",
+"title": "The Out-of-Order Pipeline Simulator and Interactive Explorer",
+"summary": "",
+"published": "2027-01-01T13:29:19+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146525",
+"source": "Algolia",
+"title": "Malicious MCP packages on PyPI and NPM steal crypto wallets and secrets",
+"summary": "",
+"published": "2027-01-01T13:25:16+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146523",
+"source": "Algolia",
+"title": "Poldrix 2027.01 – Self-hosted lakehouse, data product governance and native BI",
+"summary": "",
+"published": "2027-01-01T13:25:09+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146504",
+"source": "Algolia",
+"title": "Zero-Bloat AI Harness",
+"summary": "",
+"published": "2027-01-01T13:23:34+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://isc.sans.edu/diary/rss/33666",
+"source": "SANS Internet Storm Center",
+"title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+"summary": "Introduction",
+"published": "2027-01-01T13:20:57+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146461",
+"source": "Algolia",
+"title": "A Year of Firsts",
+"summary": "",
+"published": "2027-01-01T13:19:30+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146448",
+"source": "Algolia",
+"title": "Explaining Models and Testing Fairness",
+"summary": "",
+"published": "2027-01-01T13:18:14+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146382",
+"source": "Algolia",
+"title": "The Importance of the Right Hook",
+"summary": "",
+"published": "2027-01-01T13:10:14+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146354",
+"source": "Algolia",
+"title": "Flight Map: Interactive Flight Routes and Connections",
+"summary": "",
+"published": "2027-01-01T13:07:50+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146337",
+"source": "Algolia",
+"title": "Planiato – Plan whole year on one page",
+"summary": "",
+"published": "2027-01-01T13:06:02+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146328",
+"source": "Algolia",
+"title": "Ask HN: What career will you switch to when AI replaces developers?",
+"summary": "Last time I posted this, 11\nmonths ago: https://news.ycombinator.com/item?id=46796779",
+"published": "2027-01-01T13:04:49+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146284",
+"source": "Algolia",
+"title": "Show HN: I Build a Framework over GPUI",
+"summary": "Seedx\nA lightweight, ergonomic Rust desktop application framework powered by GPUI.Seedx makes GPUI applications easier to structure, write and maintain without hiding GPUI or Rust from developers.Installation\ncargo install seedx-cliHere for some genuine feedback over it.",
+"published": "2027-01-01T12:59:50+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146280",
+"source": "Algolia",
+"title": "Construction of innovative Chinese nuclear project under way",
+"summary": "",
+"published": "2027-01-01T12:59:11+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146258",
+"source": "Algolia",
+"title": "My ears are getting worse and disk space is getting more expensive",
+"summary": "",
+"published": "2027-01-01T12:56:14+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146256",
+"source": "Algolia",
+"title": "Show HN: NoSleepAgent – Keep your Mac awake while your Agent works",
+"summary": "",
+"published": "2027-01-01T12:56:09+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146238",
+"source": "Algolia",
+"title": "Australian writer who won multiple prizes in debut year accused of use of gen AI",
+"summary": "",
+"published": "2027-01-01T12:54:23+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146227",
+"source": "Algolia",
+"title": "One in three older adults lack internet access",
+"summary": "",
+"published": "2027-01-01T12:52:27+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146224",
+"source": "Algolia",
+"title": "How small can a Kochen–Specker system be?",
+"summary": "",
+"published": "2027-01-01T12:52:10+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146222",
+"source": "Algolia",
+"title": "PewDiePie releases Ajax-9B on Hugging Face",
+"summary": "",
+"published": "2027-01-01T12:52:06+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146214",
+"source": "Algolia",
+"title": "The AI ecosystem only for business [video]",
+"summary": "",
+"published": "2027-01-01T12:50:30+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146188",
+"source": "Algolia",
+"title": "The lost memoir of a Hiroshima survivor",
+"summary": "",
+"published": "2027-01-01T12:46:47+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146184",
+"source": "Algolia",
+"title": "localhost has automatic subdomains",
+"summary": "",
+"published": "2027-01-01T12:46:10+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146154",
+"source": "Algolia",
+"title": "I no longer recommend Julia",
+"summary": "",
+"published": "2027-01-01T12:42:10+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146142",
+"source": "Algolia",
+"title": "Bing AI is saying I am a convicted pedo but I am not, what can I do about it?",
+"summary": "",
+"published": "2027-01-01T12:40:31+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://news.ycombinator.com/item?id=51146124",
+"source": "Algolia",
+"title": "Show HN: Face shape detector that runs in the browser and shows its method",
+"summary": "",
+"published": "2027-01-01T12:39:07+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://supabase.com/blog/five-minute-security-checks",
+"source": "Supabase",
+"title": "The attacks aren't slowing down. Five-minute security checks to do today",
+"summary": "Five-minute security checks to do today",
+"published": "2027-01-01T07:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
+"source": "Stackoverflow",
+"title": "Engineering coffee orders over GraphQL",
+"summary": "Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers to tame global multi-channel complexity.",
+"published": "2027-01-01T05:40:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/add-ons/connect-retirement#comment-36336",
+"source": "Atlassian",
+"title": "Comment on Beyond end of support: Planning for Connect’s retirement by Notion AI Jira Connector Deadline: January 25, 2027",
+"summary": "[…] page on Connect end of support puts the end of support on January 31, 2027. Atlassian’s December 14, 2026 retirement plan covers the steps after […]",
+"published": "2027-01-01T04:36:57+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+"source": "Simon Willison",
+"title": "Quoting Ben Collins",
+"summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It…",
+"published": "2027-01-01T01:39:12+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+"source": "Armin Ronacher",
+"title": "Agents Don’t Hallucinate",
+"summary": "“LLMs are bad at X” is a pretty common trope I see very often when it comes to\npeople talking about what LLMs can do.  I personally have adopted the view of\n“LLMs are good at everything that lends itself to in-context learning”, which\nturns out to be a ton. In-context learning…",
+"published": "2027-01-01T00:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://simonwillison.net/2026/Dec/31/unkernel/",
+"source": "Simon Willison",
+"title": "unkernel",
+"summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in…",
+"published": "2026-12-31T23:47:39+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+"source": "Simon Willison",
+"title": "Grok 5 and River-1-Base",
+"summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 .…",
+"published": "2026-12-31T23:33:36+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/rovo/ai-agents-in-jira#comment-36335",
+"source": "Atlassian",
+"title": "Comment on From agent sprawl to seamless alignment: Introducing agents in Jira by AI Agents in SaaS: 98 of 182 Tools Now Have Them",
+"summary": "[…] Jira, you can assign a work item to an agent the way you would to a colleague, mention it in a comment, or build it into a workflow. It works […]",
+"published": "2026-12-31T22:35:24+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/ai-at-work/ai-is-making-mistakes-at-work-no-ones-sure-who-is-on-the-hook#comment-36334",
+"source": "Atlassian",
+"title": "Comment on AI is making mistakes at work. No one’s sure who is on the hook. by AI Agent Mistake at Work: Who Gets Blamed, and Why?",
+"summary": "[…] Atlassian Teamwork Lab (2026). AI accountability: Who is responsible when AI gets it wrong? Published 8 December 2026, updated 10 December 2026. atlassian.com […]",
+"published": "2026-12-31T22:07:19+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/company-news/shareholder-letter-q1fy27#comment-36333",
+"source": "Atlassian",
+"title": "Comment on Our Q1 FY27 letter to shareholders by Beyond Workforce Transformation: The Rise of the Continuously Evolving Enterprise - I:DNA",
+"summary": "[…] (2026). \"Our Q1 FY27 Letter to Shareholders\" (https://www.atlassian.com/blog/company-news/shareholder-letter-q1fy27). 5 November […]",
+"published": "2026-12-31T21:33:53+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://www.zoho.com/blog/assist/recap-2026.html",
+"source": "Zoho",
+"title": "From far away, right on point: Our 2026 recap",
+"summary": "2026 changed what IT teams and MSPs expect from remote support. Security came under closer scrutiny, and AI went from a nice extra to something customers expect inside their tools.Zoho Assist spent the year answering both with stronger access controls, AI built into sessions,…",
+"published": "2026-12-31T19:35:08+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://www.atlassian.com/blog/company-news/the-new-jira#comment-36332",
+"source": "Atlassian",
+"title": "Comment on The *new* Jira is here by SaaS Product Marketing: Positioning, Launches & KPIs",
+"summary": "[…] Atlassian’s October 18, 2024 Jira announcement, Jira was presented as a shared work environment for a broader set of teams. Alongside the broader […]",
+"published": "2026-12-31T19:25:13+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+"source": "Kubernetes",
+"title": "Kubernetes v1.38: Reporting Node Drain Progress",
+"summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is\nvisible through the command's output. There are also signs that the Node is\ncordoned and that Pods are being evicted, but there is no clear signal showing\nwhen the command completes or whether a drain…",
+"published": "2026-12-31T18:30:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+"source": "Bruce Schneier",
+"title": "Dutch Court Bans Meta Smart Glasses",
+"summary": "A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds.",
+"published": "2026-12-31T17:03:09+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the",
+"source": "ByteByteGo",
+"title": "The Hidden Infrastructure of the Internet",
+"summary": "In this article, we’re going to look at this hidden layer in detail.",
+"published": "2026-12-31T16:31:08+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://www.netlify.com/blog/31-netlify-features-to-try-in-the-new-year/",
+"source": "Netlify",
+"title": "31 Netlify features to try in the new year",
+"summary": "One Netlify feature to try for each day of January 2027, from Agent Runners and AI Gateway to internal apps, the CLI, and deploys.",
+"published": "2026-12-31T16:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://www.troyhunt.com/weekly-update-536/",
+"source": "Troy Hunt",
+"title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+"summary": "We're ending the year in an extraordinary, unprecedented time for cybersecurity. Even since recording this video, there have been some gobsmackingly bad incidents, and I'll try and get one more video out from this end of the world with Scott so he can share the worst",
+"published": "2026-12-31T15:44:51+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/",
+"source": "Jeff Geerling",
+"title": "Wake-on-LAN on a Raspberry Pi 5 (macOS only)",
+"summary": "Pectin and Project Malum (which let you run macOS on a Pi 5) both added Sleep and Wake-on-LAN support. Wake-on-LAN (WoL) allows computers to be woken from sleep (or in some cases, booted from poweroff) when a 'magic packet' is sent to the computer's Ethernet port. The Raspberry…",
+"published": "2026-12-31T15:30:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+"source": "Unit 42 (Palo Alto Networks)",
+"title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+"summary": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42 .",
+"published": "2026-12-31T15:00:31+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
+"source": "Stackoverflow",
+"title": "Why demand for code is infinite: How AI creates more developer jobs",
+"summary": "Not only is there a future for software development, but we’re on the cusp of enormous demand for code developed by humans.",
+"published": "2026-12-31T15:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://insightsnow.podbean.com/e/market-lessons-to-carry-into-2027/",
+"source": "JP Morgan Chase",
+"title": "Market lessons to carry into 2027",
+"summary": "2026 was a year of shifting market views, from unexpected central bank moves to changing perceptions on the AI buildout and monetization. In this year-end edition of Insights Now, Gabriela Santos, Chief Market Strategist for the Americas, and Aashka Patel, Research Analyst, look…",
+"published": "2026-12-31T14:23:16+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://www.zoho.com/blog/lens/2026-recap.html",
+"source": "Zoho",
+"title": "Zoho Lens in 2026: Four themes that shaped the year",
+"summary": "Picture a customer standing in front of a stalled conveyor, phone in hand. They don’t want a new app, a login, or a ticket number. They want someone who can see the problem and tell them what to do next.That moment shaped most of what we built for Zoho Lens in 2026. We looked…",
+"published": "2026-12-31T14:22:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
 },
 {
 "id": "https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/",
@@ -298,6 +722,14 @@
 "first_seen": "2026-12-31T13:23:07.262057+00:00"
 },
 {
+"id": "https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/",
+"source": "Jeff Geerling",
+"title": "Windfall: AMD and Nvidia GPU Driver for Apple Silicon",
+"summary": "As part of my macOS on the 128-core Thelio Astra adventure, I worked on a macOS GPU driver for AMD graphics cards on arm64 systems (Pi 5 and Ampere Altra CPUs), starting with old Polaris-era cards. I wanted better graphics support for non-Apple Silicon arm64 macOS 27, and I got…",
+"published": "2026-12-31T08:40:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
 "id": "https://www.atlassian.com/blog/focus/evolution-of-spm-report#comment-36329",
 "source": "Atlassian",
 "title": "Comment on Atlassian research: Your strategy isn’t broken. Your organization just can’t move. by Strategic Growth Plan 2027: Vision to Measurable Results",
@@ -336,6 +768,14 @@
 "summary": "Explore ClickHouse’s 2026 releases in numbers, with interactive charts for new features, functions, bug fixes, performance optimizations, contributors, and release webinars.",
 "published": "2026-12-31T04:37:41+00:00",
 "first_seen": "2026-12-31T13:23:07.262057+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/engineering-leaders-roi",
+"source": "LangChain",
+"title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+"summary": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend.",
+"published": "2026-12-31T00:55:54+00:00",
+"first_seen": "2026-12-30T13:04:33.079097+00:00"
 },
 {
 "id": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
@@ -400,14 +840,6 @@
 "summary": "Well-Architected optimization, from AWS Support and integrated with AWS Ops Agent, continuously analyzes your accounts and delivers prioritized recommendations across cost, security, resilience, and performance. In this first post of a three-part series, learn how to design and…",
 "published": "2026-12-30T18:16:26+00:00",
 "first_seen": "2026-12-31T13:23:07.262057+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/engineering-leaders-roi",
-"source": "LangChain",
-"title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
-"summary": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend.",
-"published": "2026-12-30T18:09:04+00:00",
-"first_seen": "2026-12-30T13:04:33.079097+00:00"
 },
 {
 "id": "https://clickhouse.com/blog/a-database-written-in-blood",
@@ -544,6 +976,22 @@
 "summary": "Toggles is a game where the goal is to figure out the data behind a set of toggles (switches, number pickers, etc). The goal is to get all 21 of them right for 14 days in a row, thus proving you figured them out.I built the first version several years ago and it was fairly well…",
 "published": "2026-12-30T12:44:08+00:00",
 "first_seen": "2026-12-30T13:04:33.079097+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/machine-learning-eval-scores",
+"source": "LangChain",
+"title": "What classic machine learning finds in your eval scores",
+"summary": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.",
+"published": "2026-12-30T12:42:16+00:00",
+"first_seen": "2026-12-24T12:43:36.989474+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+"source": "LangChain",
+"title": "How we built raven-1 to evaluate million-token agent trajectories",
+"summary": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
+"published": "2026-12-30T12:42:16+00:00",
+"first_seen": "2026-12-18T10:31:25.313746+00:00"
 },
 {
 "id": "https://news.ycombinator.com/item?id=51118184",
@@ -850,6 +1298,14 @@
 "first_seen": "2026-12-31T13:23:07.262057+00:00"
 },
 {
+"id": "https://huggingface.co/blog/agentic-resource-discovery",
+"source": "Hugging Face",
+"title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+"summary": "",
+"published": "2026-12-30T00:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
 "id": "https://www.atlassian.com/blog/bitbucket/developer-experience-report-2025#comment-36296",
 "source": "Atlassian",
 "title": "Comment on Atlassian research: AI adoption is rising, but friction persists by The biggest bottleneck in software development | Omnify",
@@ -906,22 +1362,6 @@
 "first_seen": "2026-12-30T13:04:33.079097+00:00"
 },
 {
-"id": "https://www.langchain.com/blog/machine-learning-eval-scores",
-"source": "LangChain",
-"title": "What classic machine learning finds in your eval scores",
-"summary": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.",
-"published": "2026-12-29T17:45:37+00:00",
-"first_seen": "2026-12-24T12:43:36.989474+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
-"source": "LangChain",
-"title": "How we built raven-1 to evaluate million-token agent trajectories",
-"summary": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
-"published": "2026-12-29T17:40:51+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
 "id": "https://www.zoho.com/blog/workdrive/zoho-workdrive-2026-in-review.html",
 "source": "Zoho",
 "title": "Intelligence in every layer: Zoho WorkDrive's 2026 journey",
@@ -944,6 +1384,22 @@
 "summary": "",
 "published": "2026-12-29T15:39:31+00:00",
 "first_seen": "2026-12-30T13:04:33.079097+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
+"source": "LangChain",
+"title": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
+"summary": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
+"published": "2026-12-29T15:15:21+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
+},
+{
+"id": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+"source": "LangChain",
+"title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+"summary": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.",
+"published": "2026-12-29T15:15:21+00:00",
+"first_seen": "2026-12-29T13:48:26.391536+00:00"
 },
 {
 "id": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
@@ -1351,22 +1807,6 @@
 "title": "High Value Games",
 "summary": "this was written at a brief 2026 writing retreat with Sarah.",
 "published": "2026-12-29T03:39:20+00:00",
-"first_seen": "2026-12-29T13:48:26.391536+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
-"source": "LangChain",
-"title": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
-"summary": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
-"published": "2026-12-29T03:13:37+00:00",
-"first_seen": "2026-12-29T13:48:26.391536+00:00"
-},
-{
-"id": "https://www.langchain.com/blog/towards-automating-eval-engineering",
-"source": "LangChain",
-"title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
-"summary": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.",
-"published": "2026-12-29T03:12:48+00:00",
 "first_seen": "2026-12-29T13:48:26.391536+00:00"
 },
 {
@@ -4426,6 +4866,14 @@
 "first_seen": "2026-12-22T12:56:09.585441+00:00"
 },
 {
+"id": "https://www.snowflake.com/content/snowflake-site/global/ja/blog/ai-trends",
+"source": "Snowflake",
+"title": "2027年のAIトレンド：データチームが知っておくべきこと",
+"summary": "2026年のデータに裏付けられた2027年の6つのAIトレンドである、本番環境におけるエージェント、データ準備度（データレディネス）、データスタックの拡大、データチームの新たな役割、AIコスト、ランタイムガバナンスについて取り上げます。",
+"published": "2026-12-21T17:20:45+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
 "id": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
 "source": "Stackoverflow",
 "title": "So Your Agent Is Testing Its Own Assumptions",
@@ -4704,6 +5152,14 @@
 "summary": "Cortex AI Gateway brings governed MCP tools to CoCo, CoWork, Cortex Agents and Automations. Connect once, use everywhere with RBAC and tracing.",
 "published": "2026-12-21T08:00:00+00:00",
 "first_seen": "2026-12-22T12:56:09.585441+00:00"
+},
+{
+"id": "https://www.snowflake.com/content/snowflake-site/global/ja/blog/mcp-gateway-governed-tools-snowflake-ai",
+"source": "Snowflake",
+"title": "MCPゲートウェイ：一度接続すれば、どこでも利用可能 | Snowflake",
+"summary": "Cortex AIゲートウェイにより、ガバナンスの効いたMCPツールをCoCo、CoWork、Cortex Agents、Cortex Automationsで利用できます。RBACとトレーシングを備えており、一度接続すれば、どこでも利用できます。",
+"published": "2026-12-21T08:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
 },
 {
 "id": "https://www.atlassian.com/blog/loom/how-to-get-your-team-unstuck-from-constant-miscommunication#comment-36200",
@@ -8074,6 +8530,14 @@
 "first_seen": "2026-12-19T10:59:27.108876+00:00"
 },
 {
+"id": "https://www.snowflake.com/content/snowflake-site/global/ja/blog/ai-data-security-prevention-recovery-controls",
+"source": "Snowflake",
+"title": "AIデータセキュリティ：予防とリカバリ制御",
+"summary": "Snowflakeは、データ移動ポリシー、マルチパーティ承認、管理者の侵害に耐える普遍バックアップによって、AIデータセキュリティを強化します。ぜひ詳しくご覧ください。",
+"published": "2026-12-18T08:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
 "id": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
 "source": "Simon Willison",
 "title": "llm-openai-via-codex 0.1a1",
@@ -8524,7 +8988,7 @@
 {
 "id": "https://insightsnow.podbean.com/e/the-2027-alternatives-outlook-space-sports-and-the-future/",
 "source": "JP Morgan Chase",
-"title": "The 2027 Alternatives Outlook: Space, sports and the future",
+"title": "The Private Markets Shift Investors Should Know | 2027 Alternatives Outlook",
 "summary": "On today’s episode, Gabriela Santos, Chief Market Strategist for the Americas, is joined by Jed Laskowitz, Global Head of Private Markets and Customized Solutions and Anton Pil, Head of Global Alternatives Investment Solutions. Together, they explore J.P. Morgan’s 2027…",
 "published": "2026-12-17T21:20:41+00:00",
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
@@ -8752,6 +9216,14 @@
 "summary": "See how Ericsson Telco DataOps Platform and Snowflake turn fragmented telecom data into governed data products for analytics, AI and autonomous networks.",
 "published": "2026-12-17T17:00:00+00:00",
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
+},
+{
+"id": "https://www.snowflake.com/content/snowflake-site/global/ja/blog/ericsson-snowflake-telecom-data",
+"source": "Snowflake",
+"title": "EricssonとSnowflake：通信データの価値の最大化",
+"summary": "Ericsson Telco DataOps PlatformとSnowflakeが、断片化された通信データをガバナンスの効いたデータプロダクトへと変換し、アナリティクス、AI、自律型ネットワークに活用する方法をご紹介します。",
+"published": "2026-12-17T17:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
 },
 {
 "id": "https://live.paloaltonetworks.com/t5/early-access/iga-entitlement-agent/ta-p/1434382",
@@ -9922,6 +10394,30 @@
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
+"id": "https://www.snowflake.com/content/snowflake-site/global/ja/blog/multimodal-data-open-lakehouse",
+"source": "Snowflake",
+"title": "オープンレイクハウスにおけるマルチモーダルデータの統合",
+"summary": "Snowflakeは、ドキュメント、画像、音声、動画をガバナンスの効いたマルチモーダルレイクハウスへと統合し、Icebergテーブル向けのFILE型とVECTOR型のプレビューを開始しました。",
+"published": "2026-12-16T08:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://www.snowflake.com/content/snowflake-site/global/ja/blog/snowflake-core42-sovereign-ai-uae",
+"source": "Snowflake",
+"title": "SnowflakeとCore42によるUAEでのソブリン対応データソリューションの検討",
+"summary": "SnowflakeとCore42は、UAEの政府機関および規制産業向けにSnowflakeのAIデータクラウドをソブリン対応サービスとして提供することを検討する覚書を締結しました。",
+"published": "2026-12-16T08:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
+"id": "https://www.snowflake.com/content/snowflake-site/global/ja/blog/postgres-cdc-snowflake-data-mirroring",
+"source": "Snowflake",
+"title": "データミラーリングで実現する破綻したPostgres CDCの改善 | Snowflake",
+"summary": "従来のPostgres CDCは、スキーマ変更やWALの肥大化によって破綻しがちです。Snowflake Postgresのデータミラーリングが実現するサーバーレスなIcebergレプリケーションの仕組みをご紹介します。",
+"published": "2026-12-16T08:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
 "id": "https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/",
 "source": "JetBrains",
 "title": "Introducing Kotlin Long-Term Security Support",
@@ -10978,6 +11474,14 @@
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
+"id": "https://www.snowflake.com/content/snowflake-site/global/ja/blog/iceberg-tables-snowflake-storage",
+"source": "Snowflake",
+"title": "IcebergテーブルのためのSnowflakeストレージ：オープンテーブルをより管理しやすく、常に自社のもとに",
+"summary": "SnowflakeストレージでオープンなApache Icebergテーブルを実行できます。バケット管理は不要です。あらゆるIRCエンジンからのアクセスにガバナンスが適用され、自社ストレージへの移行パスも確保されます。",
+"published": "2026-12-15T08:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
 "id": "https://supabase.com/blog/supabase-plugin-antigravity-marketplace",
 "source": "Supabase",
 "title": "The Supabase plugin is in the Antigravity Marketplace",
@@ -11602,6 +12106,14 @@
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
 },
 {
+"id": "https://www.snowflake.com/content/snowflake-site/global/ja/blog/ai-in-travel-data-foundation",
+"source": "Snowflake",
+"title": "旅行業界のAI：ROIを牽引するのはモデルではなくデータ | Snowflake",
+"summary": "旅行業界におけるAIは、データの分断が解消されたときに初めて成果をもたらします。Marriott、Accor、Jet2、TUIがどのようにデータ基盤を構築し、AIをビジネス成果へと結びつけたのかをご覧ください。",
+"published": "2026-12-14T17:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
 "id": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
 "source": "Instagram",
 "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
@@ -12016,6 +12528,14 @@
 "summary": "Compare ETL, ELT and Zero-ETL for SAP data, and see how SAP BDC Connect for Snowflake reduces pipelines while preserving business context for AI.",
 "published": "2026-12-14T08:00:00+00:00",
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
+},
+{
+"id": "https://www.snowflake.com/content/snowflake-site/global/ja/blog/etl-vs-elt-vs-zero-etl-sap",
+"source": "Snowflake",
+"title": "ETL、ELT、ゼロETLの比較：SAPデータチームにもたらされる変化",
+"summary": "SAPデータのETL、ELT、ゼロETLを比較し、SAP BDC Connect for SnowflakeがAI向けのビジネスコンテキストを維持しながらパイプラインを削減する仕組みを解説します。",
+"published": "2026-12-14T08:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
 },
 {
 "id": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
@@ -12736,6 +13256,14 @@
 "summary": "Where should your AI strategy start? Snowflake Field CTO Anestis Pontikakis explains why the business plan comes first and what to prove in 90 days.",
 "published": "2026-12-11T08:00:00+00:00",
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
+},
+{
+"id": "https://www.snowflake.com/content/snowflake-site/global/ja/blog/ai-advantage-starts-business-question",
+"source": "Snowflake",
+"title": "ビジネス上の問いから始まるAIの優位性",
+"summary": "AI戦略はどこから始めるべきでしょうか。SnowflakeのフィールドCTOであるAnestis Pontikakisが、事業計画を最優先する理由と90日間で実証すべきことについて解説します。",
+"published": "2026-12-11T08:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
 },
 {
 "id": "https://supabase.com/blog/official-supabase-sdks",
@@ -24682,6 +25210,14 @@
 "first_seen": "2026-12-18T11:15:56.083191+00:00"
 },
 {
+"id": "https://airbyte.com/compare/fivetran-vs-airbyte",
+"source": "Airbyte",
+"title": "Airbyte vs Fivetran (2026): Pricing, MAR & Connectors",
+"summary": "Airbyte vs Fivetran compared after Fivetran's 2026 MAR changes and dbt merger. See why teams choose Airbyte's capacity-based pricing, open source and flexible deployment.",
+"published": "2026-10-20T12:00:00+00:00",
+"first_seen": "2027-01-01T13:54:08.920484+00:00"
+},
+{
 "id": "https://engineering.razorpay.com/how-we-deploy-reliably-at-razorpay-52ddf676caf8?source=rss----6407ad2e59af---4",
 "source": "Razorpay",
 "title": "How We Deploy Reliably at Razorpay",
@@ -28736,94 +29272,6 @@
 "summary": "As enterprise adoption of AI accelerates, it’s increasingly important for organizations to implement these tools thoughtfully and safely. At the same time, harnessing the full capabilities of large language models can unlock efficiencies and boost productivity. That’s why more…",
 "published": "2026-09-03T14:34:38+00:00",
 "first_seen": "2026-12-18T11:21:58.422498+00:00"
-},
-{
-"id": "https://openai.com/index/gpt-6-astra",
-"source": "OpenAI Research",
-"title": "GPT-6 Astra: A new generation of intelligence",
-"summary": "Introducing GPT-6 Astra, our most intelligent and aligned model yet, with state-of-the-art capabilities across computer use, coding, cybersecurity, and science.",
-"published": "2026-09-03T11:00:00+00:00",
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://engg.glance.com/building-resumable-real-time-llm-streaming-with-redis-streams-09cfa9e79358?source=rss----254f625bf63e---4",
-"source": "Glance",
-"title": "Building Resumable Real-Time LLM Streaming with Redis Streams",
-"summary": "A user asks an agent something that takes real work to answer. It reasons about the request, loads a skill, calls a tool, waits on the result, calls another, and eventually produces something worth putting on screen. Tens of seconds can go by while a connection stays open and…",
-"published": "2026-09-03T09:40:32+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://blog.zepto.com/right-people-right-shift-right-time-optimizing-workforce-planning-at-zepto-11a8e706c7c3?source=rss----bd632b1d570d---4",
-"source": "Zepto",
-"title": "Right People, Right Shift, Right Time: Optimizing Workforce Planning at Zepto",
-"summary": "In quick commerce, every minute matters and so does having the right number of people on the floor at the right time. At Zepto, workforce planning across a large and rapidly evolving network of dark stores and superstores across India is anything but static. Order volumes change…",
-"published": "2026-09-03T07:33:59+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://muratbuffalo.blogspot.com/2026/09/metastability-as-failed-conditional.html",
-"source": "Murat Demirbas",
-"title": "Metastability as a failed conditional discharge of rely-guarantee composition",
-"summary": "Last week I wrote about modular verification of systems through open TLA+ specs and rely-guarantee discharge. In this post, I apply the same approach to study the metastability mechanics of a retry storm. Through this modeling I show that when the system is metastable, it is due…",
-"published": "2026-09-03T01:03:24+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://fly.io/blog/sprites-mcp/",
-"source": "Fly.io",
-"title": "Your Agent Speaks MCP. Give It a Computer.",
-"summary": "Sprites are disposable cloud computers. They appear instantly, always include durable filesystems, and cost practically nothing when idle. They’re the best and safest place on the Internet to run agents and we want you to create dozens of them . Update, November 2026: the…",
-"published": "2026-09-03T00:00:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://x.ai/news/grok-bot-for-enterprise",
-"source": "xAI",
-"title": "Grok Bot for Enterprise",
-"summary": "Grok Bot is now available for enterprises. Grok and Cursor Enterprise customers have free usage for the next two weeks, and can invite their whole organization, including people without an existing seat.",
-"published": "2026-09-03T00:00:00+00:00",
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://x.ai/news/designing-grok-bot",
-"source": "xAI",
-"title": "Designing Grok Bot for a world of persistent agents",
-"summary": "How we designed Grok Bot for agents that persist beyond a single session — from a chat history to a Bot roster, presence, a computer of the Bot’s own, and work that starts without a prompt.",
-"published": "2026-09-03T00:00:00+00:00",
-"first_seen": "2026-12-18T11:15:56.083191+00:00"
-},
-{
-"id": "https://www.netlify.com/blog/build-with-netlify-came-to-atlanta/",
-"source": "Netlify",
-"title": "Build with Netlify came to Atlanta",
-"summary": "What happened when we brought Netlify to builders in Atlanta",
-"published": "2026-09-02T21:09:42+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://kubernetes.io/blog/2026/09/02/kubernetes-v1-37-hpa-scale-to-zero-beta/",
-"source": "Kubernetes",
-"title": "Kubernetes v1.37: Scale Workloads to Zero with HorizontalPodAutoscaler",
-"summary": "Kubernetes v1.37 includes API support for horizontal autoscaling of workloads down\nto zero replicas. This feature is now Beta and enabled by default. A HorizontalPodAutoscaler (HPA) that uses a suitable object metric or external metric can now scale a\nworkload to zero replicas,…",
-"published": "2026-09-02T18:30:00+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://medium.com/airtable-eng/supporting-realtime-query-updates-in-our-new-multi-threaded-backend-327259b2d019?source=rss----103630b30187---4",
-"source": "Airtable",
-"title": "Supporting Realtime Query Updates in Our New Multi-Threaded Backend",
-"summary": "Continuing in our series documenting Airtable’s move to our new proprietary Rust in-memory database ( [1] , [2] ), this post covers how we migrated our realtime engine to work on top of the new database and the multi-threaded request serving architecture it backs. Realtime…",
-"published": "2026-09-02T16:37:41+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
-},
-{
-"id": "https://shopify.engineering/river-vulnerability-remediation",
-"source": "Shopify",
-"title": "How River takes security work from a fix to merge",
-"summary": "River, Shopify’s AI agent in Slack, enables autonomous vulnerability remediation, not just detection.",
-"published": "2026-09-02T16:30:45+00:00",
-"first_seen": "2026-12-18T10:31:25.313746+00:00"
 }
 ]
 }
